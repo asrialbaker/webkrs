@@ -601,7 +601,49 @@ body.lb-open{overflow:hidden}
   .foot__main{grid-template-columns:1fr}
 }
 .faq-page{max-width:900px;margin-inline:auto}
-.faq-page h1{margin:.65rem 0 1rem}
+.faq-hero .phero__bg{object-position:78% center}
+.faq-hero::after{background:linear-gradient(180deg,rgba(251,249,244,.92),rgba(251,249,244,.78))}
+.faq-hero .phero__lede{max-width:42rem}
+@media(min-width:861px){
+  .faq-hero .phero__bg{left:auto;right:0;width:calc(100% + min(6vw,6rem))}
+  .faq-hero::after{background:linear-gradient(96deg,rgba(251,249,244,.8),rgba(251,249,244,.76) 42%,rgba(251,249,244,.2) 75%)}
+}
+#topik-faq{scroll-margin-top:8rem}
+.faq-marketing .rail__stick{display:grid;gap:.6rem}
+.fin-promo{
+  background:#fffdf6;color:var(--ink);border:1px solid #d4c69b;border-top:5px solid #ffce32;
+  border-radius:6px;padding:.95rem 1rem 1rem;box-shadow:0 12px 32px rgba(14,28,34,.16);
+}
+.fin-promo__brand{display:flex;align-items:center;gap:.45rem;color:var(--haram);font-size:.8rem;font-weight:700;margin:0 0 .5rem}
+.fin-promo__brand svg{width:24px;height:24px;flex:none;background:#ffce32;padding:4px;border-radius:50%}
+.fin-promo h2{font-size:1rem;line-height:1.28;margin:0 0 .4rem}
+.fin-promo__text{font-size:.85rem;line-height:1.45;margin:0 0 .8rem;color:var(--muted)}
+.fin-promo__cta{display:flex;min-height:44px;align-items:center;justify-content:center;gap:.5rem;background:#ffce32;color:var(--ink);padding:.5rem;border-radius:var(--r);font-size:.8rem;line-height:1.25;font-weight:700;text-align:center;text-decoration:none}
+.fin-promo__cta:hover{background:#f1be19}
+.fin-promo__cta:focus-visible{outline:2px solid var(--haram);outline-offset:2px}
+.faq-marketing .pgwrail{
+  background:var(--white);border:1px solid var(--line);border-radius:calc(var(--r) * 2);
+  padding:.8rem .85rem .85rem;box-shadow:0 12px 32px rgba(14,28,34,.16);
+}
+.pgwrail__ttl{
+  font-family:var(--ff-mono);font-size:.65rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--haram);margin:0 0 .6rem;
+}
+.pgwrail__list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.pgwrail__list li{display:flex;align-items:center;gap:.55rem}
+.pgwrail__list img{width:38px;height:38px;flex:none;border-radius:50%;object-fit:cover;background:var(--paper)}
+.pgwrail__nama{font-size:.85rem;font-weight:600;line-height:1.2;margin:0}
+.pgwrail__wa{margin-top:.25rem;font-size:.75rem;line-height:1.2;padding:.4rem .55rem}
+.pgwrail__wa svg{width:13px;height:13px}
+.pgwrail__wa:focus-visible{outline:2px solid var(--haram);outline-offset:2px}
+@media(max-width:860px){
+  .faq-marketing{display:block;margin-top:1.25rem}
+  .pgwrail__list{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr))}
+  .pgwrail__wa{min-height:44px}
+}
+@media(min-width:861px){
+  .faq-marketing .rail__stick{max-height:calc(100dvh - var(--floattop) - var(--floatgap));overflow:auto}
+}
 .faq-topics{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:1.25rem 0 0;list-style:none}
 .faq-topics .btn,.faq-source .btn{min-height:44px}
 .faq-topics .btn:focus-visible,.faq-source .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
@@ -771,11 +813,24 @@ body.lb-open{overflow:hidden}
   </div>
 </header>
 
-<main id="kandungan" class="sec">
+<main id="kandungan">
+  <section class="phero faq-hero" aria-labelledby="faq-hero-title">
+    <img class="phero__bg" src="images/faq/konsultasi-perjalanan.jpg"
+         alt="" width="2172" height="724" fetchpriority="high" decoding="async">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Jejak halaman"><a href="index.html">Utama</a> <span aria-hidden="true">/</span> <span aria-current="page">FAQ</span></nav>
+      <h1 id="faq-hero-title">Soalan Lazim KRS Travel</h1>
+      <p class="phero__lede">Cari jawapan tentang pakej umrah, haji dan pelancongan, termasuk tempahan tiket, dokumen visa dan pembiayaan.</p>
+      <div class="phero__cta">
+        <a class="btn btn--primary" href="#topik-faq">Lihat topik FAQ</a>
+        <a class="btn btn--on-dark" href="https://wa.me/60102790458" target="_blank" rel="noopener">Hubungi kami</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="sec">
   <div class="wrap"><div class="faq-page">
-    <nav class="crumb" aria-label="Jejak halaman"><a href="index.html">Utama</a> <span aria-hidden="true">/</span> <span aria-current="page">F.A.Q</span></nav>
-    <h1>F.A.Q</h1>
-    <nav aria-label="Topik soalan lazim"><ul class="faq-topics">
+    <nav id="topik-faq" aria-label="Topik soalan lazim"><ul class="faq-topics">
 <li><a class="btn btn--primary btn--sm" href="#umrah">Umrah</a></li>
 <li><a class="btn btn--primary btn--sm" href="#haji">Haji</a></li>
 <li><a class="btn btn--primary btn--sm" href="#pelancongan">Pelancongan</a></li>
@@ -784,6 +839,48 @@ body.lb-open{overflow:hidden}
 <li><a class="btn btn--primary btn--sm" href="#kempen">Kempen Umrah</a></li>
 <li><a class="btn btn--primary btn--sm" href="#pembiayaan">Pembiayaan Maybank</a></li>
     </ul></nav>
+    <aside class="rail faq-marketing" aria-label="Pembiayaan umrah dan pegawai pemasaran">
+      <div class="rail__stick">
+        <section class="fin-promo" aria-labelledby="faq-fin-promo-title">
+          <p class="fin-promo__brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18L12 3 3 9ZM5 9v10m5-10v10m4-10v10m5-10v10M3 21h18"/></svg>Maybank Islamic</p>
+          <h2 id="faq-fin-promo-title">Niat ke Tanah Suci.<br>Rancang langkah anda.</h2>
+          <p class="fin-promo__text">Sedang merancang bajet umrah? Kenali pilihan pembiayaan Maybank Islamic bersama KRS Travel.</p>
+          <a class="fin-promo__cta" href="kempen/pembiayaan-umrah-maybank.html">Lihat pembiayaan umrah <span aria-hidden="true">→</span></a>
+        </section>
+        <div class="pgwrail">
+          <h2 class="pgwrail__ttl">Pegawai Pemasaran</h2>
+          <ul class="pgwrail__list">
+            <li>
+              <img src="images/tentang/pegawai-muhammad-yusdi-wajah.webp" width="128" height="128" loading="lazy" decoding="async"
+                   alt="En. Muhammad Yusdi, pegawai pemasaran KRS Travel">
+              <div>
+                <p class="pgwrail__nama">Encik Yusdi</p>
+                <a class="btn btn--wa pgwrail__wa" href="https://wa.me/60162780458?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20perkhidmatan%20KRS%20Travel." target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp Encik Yusdi di 016-278 0458"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.8.8-.9 1.9-.2 3.1a10 10 0 0 0 4.3 4.1c1.6.7 2.5.6 3.2.4.5-.2 1.2-.8 1.3-1.3.1-.4.1-.8 0-.9z"/></svg>016-278 0458</a>
+              </div>
+            </li>
+            <li>
+              <img src="images/tentang/pegawai-noor-saidanatul-akmal-wajah.webp" width="128" height="128" loading="lazy" decoding="async"
+                   alt="Cik Noor Saidanatul Akmal, pegawai pemasaran KRS Travel">
+              <div>
+                <p class="pgwrail__nama">Cik Saida</p>
+                <a class="btn btn--wa pgwrail__wa" href="https://wa.me/60102790458?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20perkhidmatan%20KRS%20Travel." target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp Cik Saida di 010-279 0458"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.8.8-.9 1.9-.2 3.1a10 10 0 0 0 4.3 4.1c1.6.7 2.5.6 3.2.4.5-.2 1.2-.8 1.3-1.3.1-.4.1-.8 0-.9z"/></svg>010-279 0458</a>
+              </div>
+            </li>
+            <li>
+              <img src="images/tentang/pegawai-nur-aleia-qahirah-wajah.webp" width="128" height="128" loading="lazy" decoding="async"
+                   alt="Cik Nur Aleia Qahirah, pegawai pemasaran KRS Travel">
+              <div>
+                <p class="pgwrail__nama">Cik Qahirah</p>
+                <a class="btn btn--wa pgwrail__wa" href="https://wa.me/60102710458?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20perkhidmatan%20KRS%20Travel." target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp Cik Qahirah di 010-271 0458"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.8.8-.9 1.9-.2 3.1a10 10 0 0 0 4.3 4.1c1.6.7 2.5.6 3.2.4.5-.2 1.2-.8 1.3-1.3.1-.4.1-.8 0-.9z"/></svg>010-271 0458</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </aside>
 <section class="faq-topic" id="umrah">
 <h2>Umrah</h2>
 <h3>Pakej dan persediaan umrah</h3>
@@ -1378,6 +1475,7 @@ body.lb-open{overflow:hidden}
 </div>
 </section>
   </div></div>
+  </div>
 </main>
 
 <!-- ══ RAKAN & PENGIKTIRAFAN ═══════════════════════════════ -->
