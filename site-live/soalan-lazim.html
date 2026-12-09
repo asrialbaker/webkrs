@@ -603,12 +603,14 @@ body.lb-open{overflow:hidden}
 .faq-page{max-width:900px;margin-inline:auto}
 .faq-page h1{margin:.65rem 0 1rem}
 .faq-topics{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:1.25rem 0 0;list-style:none}
-.faq-topics a{display:block;border:1px solid var(--line);border-radius:4px;padding:.55rem .85rem;color:var(--haram)}
-.faq-topics a:hover,.faq-topics a:focus-visible{background:var(--limestone)}
+.faq-topics .btn,.faq-source .btn{min-height:44px}
+.faq-topics .btn:focus-visible,.faq-source .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .faq-topic{margin-top:3rem;scroll-margin-top:8rem}
 .faq-topic h3{margin:1.5rem 0 .3rem}
-.faq-source{margin:.5rem 0 .8rem;font-size:.9rem}
-.faq-source a,.faq a{text-decoration:underline;text-underline-offset:.2em}
+.faq-source{margin:.5rem 0 .8rem}
+.faq-source .btn{background:var(--limestone);border-color:var(--amber-deep);color:var(--maroon-deep)}
+.faq-source .btn:hover,.faq-source .btn:focus-visible{background:var(--amber);color:var(--ink)}
+.faq a{text-decoration:underline;text-underline-offset:.2em}
 .faq details>p{padding:0 2.4rem 1.2rem 0;color:var(--muted);margin:0}
 .faq summary:focus-visible{outline:2px solid var(--haram);outline-offset:2px}
 </style>
@@ -774,18 +776,18 @@ body.lb-open{overflow:hidden}
     <nav class="crumb" aria-label="Jejak halaman"><a href="index.html">Utama</a> <span aria-hidden="true">/</span> <span aria-current="page">F.A.Q</span></nav>
     <h1>F.A.Q</h1>
     <nav aria-label="Topik soalan lazim"><ul class="faq-topics">
-<li><a href="#umrah">Umrah</a></li>
-<li><a href="#haji">Haji</a></li>
-<li><a href="#pelancongan">Pelancongan</a></li>
-<li><a href="#tiket">Tiket Penerbangan</a></li>
-<li><a href="#visa">Visa</a></li>
-<li><a href="#kempen">Kempen Umrah</a></li>
-<li><a href="#pembiayaan">Pembiayaan Maybank</a></li>
+<li><a class="btn btn--primary btn--sm" href="#umrah">Umrah</a></li>
+<li><a class="btn btn--primary btn--sm" href="#haji">Haji</a></li>
+<li><a class="btn btn--primary btn--sm" href="#pelancongan">Pelancongan</a></li>
+<li><a class="btn btn--primary btn--sm" href="#tiket">Tiket Penerbangan</a></li>
+<li><a class="btn btn--primary btn--sm" href="#visa">Visa</a></li>
+<li><a class="btn btn--primary btn--sm" href="#kempen">Kempen Umrah</a></li>
+<li><a class="btn btn--primary btn--sm" href="#pembiayaan">Pembiayaan Maybank</a></li>
     </ul></nav>
 <section class="faq-topic" id="umrah">
 <h2>Umrah</h2>
 <h3>Pakej dan persediaan umrah</h3>
-<p class="faq-source"><a href="index.html">Lihat halaman Pakej dan persediaan umrah</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="umrah.html">Lihat halaman Pakej dan persediaan umrah</a></p>
 <div class="faq">
 <details>
         <summary>Apakah jenis pakej umrah yang ditawarkan?</summary>
@@ -894,7 +896,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Pakej Umrah KRS</h3>
-<p class="faq-source"><a href="umrah.html">Lihat halaman Pakej Umrah KRS</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="umrah.html">Lihat halaman Pakej Umrah KRS</a></p>
 <div class="faq">
 <details>
         <summary>Apakah jenis pakej umrah yang ditawarkan?</summary>
@@ -933,7 +935,7 @@ body.lb-open{overflow:hidden}
 </section>
 <section class="faq-topic" id="haji">
 <h2>Haji</h2>
-<p class="faq-source"><a href="haji.html">Lihat halaman Haji</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="haji.html">Lihat halaman Haji</a></p>
 <div class="faq">
 <details>
         <summary>Siapa yang layak menyertai pakej haji KRS?</summary>
@@ -983,7 +985,7 @@ body.lb-open{overflow:hidden}
 <section class="faq-topic" id="pelancongan">
 <h2>Pelancongan</h2>
 <h3>Balkan</h3>
-<p class="faq-source"><a href="destinasi/balkan.html">Lihat halaman Balkan</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/balkan.html">Lihat halaman Balkan</a></p>
 <div class="faq">
 <details>
         <summary>Negara mana yang dilawati?</summary>
@@ -1019,7 +1021,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Korea Selatan</h3>
-<p class="faq-source"><a href="destinasi/south-korea.html">Lihat halaman Korea Selatan</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/south-korea.html">Lihat halaman Korea Selatan</a></p>
 <div class="faq">
 <details>
         <summary>Berapa lama tempoh perjalanan?</summary>
@@ -1055,7 +1057,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Turkiye</h3>
-<p class="faq-source"><a href="destinasi/turkiye.html">Lihat halaman Turkiye</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/turkiye.html">Lihat halaman Turkiye</a></p>
 <div class="faq">
 <details>
         <summary>Berapa lama tempoh perjalanan?</summary>
@@ -1091,7 +1093,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Uzbekistan</h3>
-<p class="faq-source"><a href="destinasi/uzbekistan.html">Lihat halaman Uzbekistan</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/uzbekistan.html">Lihat halaman Uzbekistan</a></p>
 <div class="faq">
 <details>
         <summary>Berapa lama tempoh perjalanan?</summary>
@@ -1127,7 +1129,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Yunnan</h3>
-<p class="faq-source"><a href="destinasi/yunnan.html">Lihat halaman Yunnan</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/yunnan.html">Lihat halaman Yunnan</a></p>
 <div class="faq">
 <details>
         <summary>Dari lapangan terbang mana rombongan berlepas?</summary>
@@ -1163,7 +1165,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Pulau Perhentian</h3>
-<p class="faq-source"><a href="destinasi/pulau-perhentian.html">Lihat halaman Pulau Perhentian</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/pulau-perhentian.html">Lihat halaman Pulau Perhentian</a></p>
 <div class="faq">
 <details>
         <summary>Dari jeti mana pakej ini bertolak?</summary>
@@ -1199,7 +1201,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Pulau Redang</h3>
-<p class="faq-source"><a href="destinasi/pulau-redang.html">Lihat halaman Pulau Redang</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="destinasi/pulau-redang.html">Lihat halaman Pulau Redang</a></p>
 <div class="faq">
 <details>
         <summary>Dari jeti mana pakej ini bertolak?</summary>
@@ -1237,7 +1239,7 @@ body.lb-open{overflow:hidden}
 </section>
 <section class="faq-topic" id="tiket">
 <h2>Tiket Penerbangan</h2>
-<p class="faq-source"><a href="ticketing.html">Lihat halaman Tiket Penerbangan</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="ticketing.html">Lihat halaman Tiket Penerbangan</a></p>
 <div class="faq">
 <details>
         <summary>Adakah KRS Travel agensi berdaftar IATA?</summary>
@@ -1255,7 +1257,7 @@ body.lb-open{overflow:hidden}
 </section>
 <section class="faq-topic" id="visa">
 <h2>Visa</h2>
-<p class="faq-source"><a href="visa.html">Lihat halaman Visa</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="visa.html">Lihat halaman Visa</a></p>
 <div class="faq">
 <details>
         <summary>Berapa lama tempoh sah visa umrah?</summary>
@@ -1274,7 +1276,7 @@ body.lb-open{overflow:hidden}
 <section class="faq-topic" id="kempen">
 <h2>Kempen Umrah</h2>
 <h3>Umrah bersama YB Asna</h3>
-<p class="faq-source"><a href="kempen/umrah-yb-asna.html">Lihat halaman Umrah bersama YB Asna</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="kempen/umrah-yb-asna.html">Lihat halaman Umrah bersama YB Asna</a></p>
 <div class="faq">
 <details>
         <summary>Siapa yang boleh menyertai rombongan ini?</summary>
@@ -1310,7 +1312,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Umrah bersama YB Razi</h3>
-<p class="faq-source"><a href="kempen/umrah-yb-razi.html">Lihat halaman Umrah bersama YB Razi</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="kempen/umrah-yb-razi.html">Lihat halaman Umrah bersama YB Razi</a></p>
 <div class="faq">
 <details>
         <summary>Siapa yang boleh menyertai rombongan ini?</summary>
@@ -1338,7 +1340,7 @@ body.lb-open{overflow:hidden}
       </details>
 </div>
 <h3>Umrah bersama YB Zaidy</h3>
-<p class="faq-source"><a href="kempen/umrah-yb-zaidy.html">Lihat halaman Umrah bersama YB Zaidy</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="kempen/umrah-yb-zaidy.html">Lihat halaman Umrah bersama YB Zaidy</a></p>
 <div class="faq">
 <details>
         <summary>Siapa yang boleh menyertai rombongan ini?</summary>
@@ -1368,7 +1370,7 @@ body.lb-open{overflow:hidden}
 </section>
 <section class="faq-topic" id="pembiayaan">
 <h2>Pembiayaan Maybank</h2>
-<p class="faq-source"><a href="kempen/pembiayaan-umrah-maybank.html">Lihat halaman Pembiayaan Maybank</a></p>
+<p class="faq-source"><a class="btn btn--sm" href="kempen/pembiayaan-umrah-maybank.html">Lihat halaman Pembiayaan Maybank</a></p>
 <div class="faq">
 <details><summary>Adakah KRS agensi yang diluluskan Maybank?</summary><p>Ya. KRS Travel Sdn Bhd ialah salah satu daripada 14 agensi dalam <a href="https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/loans/personal/hajj-umrah.page" target="_blank" rel="noopener">senarai agensi diluluskan Maybank</a>.</p></details>
 <details><summary>Adakah pertanyaan kepada KRS merupakan permohonan bank?</summary><p>Tidak. WhatsApp KRS ialah saluran pertanyaan pakej dan sebut harga. Permohonan serta keputusan pembiayaan diuruskan oleh Maybank.</p></details>
