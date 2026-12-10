@@ -511,6 +511,19 @@ body.lb-lock{overflow:hidden}
 /* Pautan #seksyen (contohnya dari slaid hero di halaman utama) mesti
    berhenti di BAWAH .head yang sticky, bukan di belakangnya. */
 .sec[id],.pcard[id]{scroll-margin-top:72px}
+.umrah-seasons{background:var(--paper)}
+.umrah-seasons__tabs{display:flex;flex-wrap:wrap;gap:.45rem;padding:.5rem 0 .85rem;border-bottom:1px solid var(--line)}
+.umrah-seasons__tab{appearance:none;display:inline-flex;align-items:center;gap:.5rem;
+  padding:.66rem .95rem;background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+  color:var(--muted);cursor:pointer;font-family:var(--ff-mono);font-size:.72rem;font-weight:500;
+  letter-spacing:.11em;text-transform:uppercase}
+.umrah-seasons__tab:hover{border-color:var(--haram);color:var(--ink)}
+.umrah-seasons__tab:focus-visible{outline:2px solid var(--amber-deep);outline-offset:2px}
+.umrah-seasons__year{padding:.16rem .4rem;border-radius:2px;background:var(--limestone);
+  font-size:.58rem;letter-spacing:.1em;color:var(--muted)}
+.umrah-seasons__tab[aria-selected="true"]{background:var(--haram);border-color:var(--haram);
+  color:var(--white);box-shadow:inset 0 -3px 0 var(--amber)}
+.umrah-seasons__tab[aria-selected="true"] .umrah-seasons__year{background:var(--amber);color:var(--ink)}
 
 .nav__link[aria-current="page"]{color:var(--haram);box-shadow:inset 0 -2px 0 var(--amber)}
 .pitem[aria-current="page"]{background:var(--limestone)}
@@ -929,15 +942,32 @@ body.lb-lock{overflow:hidden}
       <nav class="crumb" aria-label="Laluan">
         <a href="index.html">Utama</a> <span aria-hidden="true">/</span> <span aria-current="page">Umrah</span>
       </nav>
-    <h1>Pakej Umrah 1447/1448 Hijrah (2026/2027)</h1>
+    <h1 id="umrah-page-title">Pakej Umrah 1447/1448 Hijrah (2026/2027)</h1>
     <p class="phero__lede">Penerbangan terus, hotel berdekatan Masjidil Haram, full board dan bimbingan mutawwif berpengalaman. Pilih pakej mengikut bajet dan tarikh anda.</p>
     <div class="phero__cta">
-      <a class="btn btn--primary" href="#pakej-umrah">Lihat pakej &amp; harga</a>
+      <a class="btn btn--primary" id="umrah-package-link" href="#pakej-umrah">Lihat pakej &amp; harga</a>
       <a class="btn btn--on-dark" href="https://wa.me/60102790458">WhatsApp Kami</a>
     </div>
     <div class="ribbon"><span><b>MOTAC</b> KPK/LKU 3590</span><span><b>PJH</b> Berlesen</span><span><b>IATA</b> Ahli</span><span><b>Hampir 30 tahun</b> pengalaman</span></div>
   </div>
 </section>
+
+<div class="umrah-seasons" id="umrah-seasons" hidden>
+  <div class="wrap">
+    <div class="umrah-seasons__tabs" role="tablist" aria-label="Pilih musim Umrah">
+      <button class="umrah-seasons__tab" type="button" role="tab" id="umrah-tab-1448"
+              aria-controls="umrah-pakej-panel" aria-selected="true"
+              data-hijrah="1447/1448" data-pakej="pakej-umrah">
+        Umrah 1447/1448 <span class="umrah-seasons__year">2026/2027</span>
+      </button>
+      <button class="umrah-seasons__tab" type="button" role="tab" id="umrah-tab-1449"
+              aria-controls="umrah-pakej-panel" aria-selected="false" tabindex="-1"
+              data-hijrah="1448/1449" data-pakej="umrah-jejak-kasih">
+        Umrah 1448/1449 <span class="umrah-seasons__year">2027/2028</span>
+      </button>
+    </div>
+  </div>
+</div>
 
 <!-- ══ KAD CTA TERAPUNG ════════════════════════════════════
      Kekal di lajur kanan sepanjang skrol (desktop sahaja). -->
@@ -1012,6 +1042,8 @@ body.lb-lock{overflow:hidden}
 </section>
 
 <!-- ══ PAKEJ UMRAH 1449H, JEJAK KASIH HAJI ════════════════════════ -->
+<div id="umrah-pakej-panel" role="tabpanel" aria-labelledby="umrah-tab-1448" tabindex="0">
+<div data-hijrah="1448/1449">
 <section class="sec" id="umrah-jejak-kasih" aria-labelledby="umrah-jejak-kasih-title">
   <div class="wrap">
     <div class="sec__bar">
@@ -1136,8 +1168,10 @@ body.lb-lock{overflow:hidden}
   </div>
 </section>
 
+</div>
+
+<div data-hijrah="1447/1448">
 <!-- ══ 01 · PAKEJ UMRAH RAMADHAN 1448H ═════════════════════ -->
-<!-- ══ 07 · PAKEJ UMRAH KHAS  (ikhlas: Ramadhan · Syawal) ══ -->
 <section class="sec sec--stone" id="umrah-khas">
   <div class="wrap">
     <div class="sec__bar">
@@ -1475,6 +1509,9 @@ body.lb-lock{overflow:hidden}
   </div>
 </section>
 
+</div>
+</div>
+
 <section class="sec" id="termasuk">
   <div class="wrap">
     <div class="sec__bar"><h2>Apa yang termasuk dalam pakej umrah</h2></div>
@@ -1694,6 +1731,59 @@ body.lb-lock{overflow:hidden}
 </div>
 
 <script>
+// Kedua-dua tab berkongsi senarai pakej Umrah.
+(() => {
+  const filters = document.getElementById('umrah-seasons');
+  const tabs = Array.from(filters.querySelectorAll('[role="tab"]'));
+  const panel = document.getElementById('umrah-pakej-panel');
+  const title = document.getElementById('umrah-page-title');
+  const packageLink = document.getElementById('umrah-package-link');
+
+  function select(index) {
+    tabs.forEach((tab, position) => {
+      const selected = position === index;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+    });
+    const tab = tabs[index];
+    panel.setAttribute('aria-labelledby', tab.id);
+    const year = tab.querySelector('.umrah-seasons__year').textContent;
+    title.textContent = `Pakej Umrah ${tab.dataset.hijrah} Hijrah (${year})`;
+    packageLink.hash = tab.dataset.pakej;
+  }
+
+  function seasonFromHash() {
+    const target = document.getElementById(window.location.hash.slice(1));
+    const season = target?.closest('#umrah-pakej-panel [data-hijrah]');
+    return tabs.findIndex(tab => tab.dataset.hijrah === season?.dataset.hijrah);
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => select(index));
+    tab.addEventListener('keydown', event => {
+      let next = index;
+      switch (event.key) {
+        case 'ArrowLeft': next = (index - 1 + tabs.length) % tabs.length; break;
+        case 'ArrowRight': next = (index + 1) % tabs.length; break;
+        case 'Home': next = 0; break;
+        case 'End': next = tabs.length - 1; break;
+        default: return;
+      }
+      event.preventDefault();
+      select(next);
+      tabs[next].focus();
+    });
+  });
+
+  const initialSeason = seasonFromHash();
+  select(initialSeason === -1 ? 0 : initialSeason);
+  filters.hidden = false;
+  window.addEventListener('hashchange', () => {
+    const index = seasonFromHash();
+    if (index !== -1) select(index);
+  });
+})();
+
 // Lightbox — butang .lbx (gambar hotel, risalah) dan poster img[data-zoom].
 // data-lb-group mengumpulkan imej: anak panah hanya melayari dalam kumpulan
 // yang sama, jadi poster umrah tidak tercampur dengan risalah haji.
