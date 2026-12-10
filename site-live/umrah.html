@@ -956,12 +956,12 @@ body.lb-lock{overflow:hidden}
   <div class="wrap">
     <div class="umrah-seasons__tabs" role="tablist" aria-label="Pilih musim Umrah">
       <button class="umrah-seasons__tab" type="button" role="tab" id="umrah-tab-1448"
-              aria-controls="umrah-pakej-panel" aria-selected="true"
+              aria-controls="umrah-musim-1448" aria-selected="true"
               data-hijrah="1447/1448" data-pakej="pakej-umrah">
         Umrah 1447/1448 <span class="umrah-seasons__year">2026/2027</span>
       </button>
       <button class="umrah-seasons__tab" type="button" role="tab" id="umrah-tab-1449"
-              aria-controls="umrah-pakej-panel" aria-selected="false" tabindex="-1"
+              aria-controls="umrah-musim-1449" aria-selected="false" tabindex="-1"
               data-hijrah="1448/1449" data-pakej="umrah-jejak-kasih">
         Umrah 1448/1449 <span class="umrah-seasons__year">2027/2028</span>
       </button>
@@ -1042,8 +1042,7 @@ body.lb-lock{overflow:hidden}
 </section>
 
 <!-- ══ PAKEJ UMRAH 1449H, JEJAK KASIH HAJI ════════════════════════ -->
-<div id="umrah-pakej-panel" role="tabpanel" aria-labelledby="umrah-tab-1448" tabindex="0">
-<div data-hijrah="1448/1449">
+<div id="umrah-musim-1449" role="tabpanel" aria-labelledby="umrah-tab-1449" tabindex="0">
 <section class="sec" id="umrah-jejak-kasih" aria-labelledby="umrah-jejak-kasih-title">
   <div class="wrap">
     <div class="sec__bar">
@@ -1170,7 +1169,7 @@ body.lb-lock{overflow:hidden}
 
 </div>
 
-<div data-hijrah="1447/1448">
+<div id="umrah-musim-1448" role="tabpanel" aria-labelledby="umrah-tab-1448" tabindex="0">
 <!-- ══ 01 · PAKEJ UMRAH RAMADHAN 1448H ═════════════════════ -->
 <section class="sec sec--stone" id="umrah-khas">
   <div class="wrap">
@@ -1510,7 +1509,6 @@ body.lb-lock{overflow:hidden}
 </section>
 
 </div>
-</div>
 
 <section class="sec" id="termasuk">
   <div class="wrap">
@@ -1731,11 +1729,11 @@ body.lb-lock{overflow:hidden}
 </div>
 
 <script>
-// Kedua-dua tab berkongsi senarai pakej Umrah.
+// Paparkan pakej musim aktif dan buka musim yang betul untuk pautan terus.
 (() => {
   const filters = document.getElementById('umrah-seasons');
   const tabs = Array.from(filters.querySelectorAll('[role="tab"]'));
-  const panel = document.getElementById('umrah-pakej-panel');
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
   const title = document.getElementById('umrah-page-title');
   const packageLink = document.getElementById('umrah-package-link');
 
@@ -1744,22 +1742,28 @@ body.lb-lock{overflow:hidden}
       const selected = position === index;
       tab.setAttribute('aria-selected', String(selected));
       tab.tabIndex = selected ? 0 : -1;
+      panels[position].hidden = !selected;
     });
     const tab = tabs[index];
-    panel.setAttribute('aria-labelledby', tab.id);
     const year = tab.querySelector('.umrah-seasons__year').textContent;
     title.textContent = `Pakej Umrah ${tab.dataset.hijrah} Hijrah (${year})`;
     packageLink.hash = tab.dataset.pakej;
   }
 
-  function seasonFromHash() {
-    const target = document.getElementById(window.location.hash.slice(1));
-    const season = target?.closest('#umrah-pakej-panel [data-hijrah]');
-    return tabs.findIndex(tab => tab.dataset.hijrah === season?.dataset.hijrah);
+  function hashTarget() {
+    return document.getElementById(window.location.hash.slice(1));
+  }
+
+  function selectTab(index) {
+    const target = hashTarget();
+    if (target?.closest('[role="tabpanel"]') && !panels[index].contains(target)) {
+      history.replaceState(history.state, '', window.location.pathname + window.location.search);
+    }
+    select(index);
   }
 
   tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => select(index));
+    tab.addEventListener('click', () => selectTab(index));
     tab.addEventListener('keydown', event => {
       let next = index;
       switch (event.key) {
@@ -1770,17 +1774,23 @@ body.lb-lock{overflow:hidden}
         default: return;
       }
       event.preventDefault();
-      select(next);
+      selectTab(next);
       tabs[next].focus();
     });
   });
 
-  const initialSeason = seasonFromHash();
+  const initialTarget = hashTarget();
+  const initialSeason = panels.findIndex(panel => panel.contains(initialTarget));
   select(initialSeason === -1 ? 0 : initialSeason);
   filters.hidden = false;
+  if (initialSeason !== -1) requestAnimationFrame(() => initialTarget.scrollIntoView());
+
   window.addEventListener('hashchange', () => {
-    const index = seasonFromHash();
-    if (index !== -1) select(index);
+    const target = hashTarget();
+    const index = panels.findIndex(panel => panel.contains(target));
+    if (index === -1 || !panels[index].hidden) return;
+    select(index);
+    target.scrollIntoView();
   });
 })();
 
