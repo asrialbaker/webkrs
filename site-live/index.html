@@ -216,6 +216,12 @@ p{margin:0 0 1em}
 .hsl__slide{position:relative;container-type:inline-size;flex:0 0 100%;min-width:100%;display:block;line-height:0}
 .hsl__slide:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
 .hsl__slide img{width:100%;height:auto;aspect-ratio:1600/428;object-fit:cover}
+.hsl__motac{
+  position:absolute;inset-inline-start:3.5%;top:7.65%;display:flex;align-items:center;
+  min-inline-size:26%;min-block-size:8.3%;padding-inline:1cqw;border-radius:.5cqw;
+  background:#efe2ce;color:#231918;font:700 max(7px,1.25cqw)/1 Arial,system-ui,sans-serif;
+  white-space:nowrap
+}
 /* Banner pakej yang sudah penuh: warna diredamkan + reben serong di penjuru.
    Reben hidup dalam kotak segi empat sama yang dipotong (overflow:hidden),
    jadi hujungnya terpotong kemas pada tepi banner. */
@@ -1057,16 +1063,19 @@ body.is-lbox-open{overflow:hidden}
       <a class="hsl__slide" href="umrah.html#umrah-jejak-kasih">
         <img src="images/slider/slaid-jejak-kasih-haji-09h07m-bilik-5-rm4955.webp?v=2" width="1600" height="428" fetchpriority="high" decoding="async"
              alt="PAKEJ UMRAH 1449H, JEJAK KASIH HAJI, 9 hari 7 malam tanpa makan, 3 hingga 10 Jun 2027 (+1). Harga bermula RM4,955 seorang untuk bilik ber-5. Pilihan tambah makan RM400. Lihat pakej.">
+        <span class="hsl__motac">No. Siri Kelulusan MOTAC: IU00631</span>
       </a>
 
       <a class="hsl__slide" href="umrah.html#umrah-jejak-kasih">
         <img src="images/slider/slaid-jejak-kasih-haji-12h10m-bilik-5-rm5955.webp?v=2" width="1600" height="428" loading="lazy" decoding="async"
              alt="PAKEJ UMRAH 1449H, JEJAK KASIH HAJI, 12 hari 10 malam fullboard, 3 hingga 13 Jun 2027 (+1). Harga bermula RM5,955 seorang untuk bilik ber-5. Percuma Taif. Lihat pakej.">
+        <span class="hsl__motac">No. Siri Kelulusan MOTAC: IU00631</span>
       </a>
 
       <a class="hsl__slide" href="umrah.html#umrah-jejak-kasih">
         <img src="images/slider/slaid-jejak-kasih-haji-19h17m-bilik-5-rm7355.webp?v=2" width="1600" height="428" loading="lazy" decoding="async"
              alt="PAKEJ UMRAH 1449H, JEJAK KASIH HAJI, 19 hari 17 malam fullboard, 3 hingga 20 Jun 2027 (+1). Harga bermula RM7,355 seorang untuk bilik ber-5. Percuma Taif. Lihat pakej.">
+        <span class="hsl__motac">No. Siri Kelulusan MOTAC: IU00631</span>
       </a>
 
       <a class="hsl__slide" href="umrah.html#umrah-khas">
@@ -1120,7 +1129,7 @@ body.is-lbox-open{overflow:hidden}
               <h3>PAKEJ UMRAH 1449H, JEJAK KASIH HAJI</h3>
               <div class="ejkad__split">
                 <div class="ejkad__media">
-                  <img data-zoom src="images/umrah/jejak-kasih-haji-semua-pakej.webp" width="1131" height="1600" loading="lazy" decoding="async"
+                  <img data-zoom src="images/umrah/jejak-kasih-haji-semua-pakej-1449h.png" width="1131" height="1600" loading="lazy" decoding="async"
                        alt="Poster PAKEJ UMRAH 1449H, JEJAK KASIH HAJI untuk 9, 12 dan 19 hari. Harga bermula RM4,955, RM5,955 dan RM7,355 seorang.">
                 </div>
                 <div class="ejkad__body">
@@ -1130,14 +1139,14 @@ body.is-lbox-open{overflow:hidden}
                   </p>
                   <h4>Butiran pakej</h4>
                   <ul class="ejkad__list">
-                    <li>Tiket penerbangan terus (Direct Flight) oleh AMAL by Malaysia Airlines</li>
-                    <li>Makkah: Wahat Deafah @ setaraf (650 meter)</li>
-                    <li>Madinah: Rua Al Deafah @ setaraf (400 meter)</li>
+                    <li>Tiket penerbangan terus tanpa transit oleh Amal by Malaysia Airlines</li>
+                    <li>Makkah: Wahat Daefah atau setaraf (650 meter)</li>
+                    <li>Madinah: Rua Al Daefah atau setaraf (400 meter)</li>
                     <li>Visa dan insurans kelompok</li>
                     <li>Mutawwif berpengalaman dan bimbingan Umrah 3 kali</li>
-                    <li>Ziarah Makkah dan Madinah</li>
+                    <li>Ziarah Makkah dan Madinah serta pengangkutan di Haramain</li>
                     <li>Air Zam-Zam</li>
-                    <li>Beg silang, beg galas, uncang kasut dan lanyard</li>
+                    <li>Percuma set kelengkapan umrah KRS. Set bagasi lengkap boleh ditambah dengan RM150.</li>
                   </ul>
                   <div class="ejkad__sum">
                     <p class="ejkad__sum-ttl">Harga bermula</p>
@@ -1152,10 +1161,10 @@ body.is-lbox-open{overflow:hidden}
             </article>
 
             <article class="ejkad">
-              <h3>Pakej Umrah Makkah Tower Awal Season 1449H</h3>
+              <h3>Jejak Kasih Haji Makkah Towers 1449H</h3>
               <div class="ejkad__split">
                 <div class="ejkad__media">
-                  <img data-zoom src="images/umrah/pakej-umrah-makkah-tower-1449h.png" width="1131" height="1600" loading="lazy" decoding="async"
+                  <img data-zoom src="images/umrah/pakej-umrah-makkah-tower-1449h-jejak-kasih.png" width="1131" height="1600" loading="lazy" decoding="async"
                        alt="Poster Pakej Umrah Makkah Towers 1449H, berlepas 3 Jun 2027. Pilihan 12 hari 10 malam dari RM7,550 dan 19 hari 17 malam dari RM9,750 seorang.">
                 </div>
                 <div class="ejkad__body">
@@ -1165,11 +1174,15 @@ body.is-lbox-open{overflow:hidden}
                   </p>
                   <h4>Butiran pakej</h4>
                   <ul class="ejkad__list">
-                    <li>Penerbangan terus (Direct Flight) oleh AMAL by Malaysia Airlines</li>
-                    <li>Hotel Makkah: Makkah Towers @ setaraf(50 meter)</li>
-                    <li>Hotel Madinah: Nusk Al Eman @ setaraf (80 meter)</li>
+                    <li>Penerbangan terus bersama AMAL by Malaysia Airlines</li>
+                    <li>12 hari 10 malam · 3–13 Jun 2027 · KUL–JED–KUL · dari RM7,550 seorang</li>
+                    <li>19 hari 17 malam · 3–20 Jun 2027 · KUL–JED, MED–KUL · dari RM9,750 seorang</li>
+                    <li>Harga bermula untuk bilik 5/6 orang</li>
                     <li>Makan fullboard</li>
-                    <li>Percuma 1 malam di Taif dan ziarah Taif</li>
+                    <li>Mekah: Makkah Tower atau setaraf (±50 meter dari Masjidil Haram)</li>
+                    <li>Madinah: Nusk Al Eiman atau setaraf (±80 meter dari Masjid Nabawi)</li>
+                    <li>Percuma bermalam di Taif</li>
+                    <li>Percuma set bagasi lengkap serta telekung atau kain ihram</li>
                   </ul>
                   <div class="ejkad__sum">
                     <p class="ejkad__sum-ttl">Harga bermula</p>

@@ -243,6 +243,16 @@ p{margin:0 0 1em}
 /* Poster pakej — nisbah 1:1, pelapik dikongsi dengan .pcard__media */
 .pcard__poster{display:block;width:auto;align-self:stretch;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center;background:var(--limestone);border:1px solid var(--line)}
 .pcard__poster--tall{aspect-ratio:99/140}
+.jejak-poster{
+  position:relative;container-type:inline-size;margin:var(--card-pad) var(--card-pad) 0
+}
+.jejak-poster .pcard__poster{width:100%;border-radius:var(--r)}
+.jejak-poster__number{
+  position:absolute;left:25.25%;top:1.81%;width:7.7%;height:1.62%;
+  display:grid;place-items:center;pointer-events:none;
+  background:linear-gradient(110deg,#e4e6e9,#e7e8ea);color:#161616;
+  font:800 1.75cqw/1 Arial,system-ui,sans-serif;white-space:nowrap
+}
 .pcard__ribbon{position:absolute;top:calc(var(--card-pad) + .6rem);left:calc(var(--card-pad) + .6rem);z-index:2;background:var(--haram);color:var(--white);font-family:var(--ff-mono);font-size:.6rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .55rem;border-radius:2px}
 .pcard__ribbon--hot{background:var(--amber);color:var(--ink)}
 .pcard__ribbon--off{background:rgba(176,32,32,.95);color:var(--white)}
@@ -296,6 +306,24 @@ span.pcard__price::after{display:none}
 @media(max-width:640px){
   .pcard--wide{grid-template-columns:minmax(0,1fr)}
   .pcard--wide > .pcard__media{max-width:19rem;justify-self:center}
+}
+.makkah-tower{grid-template-columns:minmax(0,min(40%,23rem)) minmax(0,1fr);gap:clamp(1rem,2.5vw,1.75rem)}
+.makkah-tower .pcard__body{gap:1rem}
+.makkah-tower__highlight{font-size:.9rem;font-weight:700;color:var(--haram);margin:0}
+.makkah-tower__details h3,.makkah-tower__prices h3{font-size:1rem;color:var(--ink)}
+.makkah-tower__details .pcard__feats{margin-top:.5rem;font-size:.9rem;line-height:1.5}
+.makkah-tower__prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.65rem}
+.makkah-tower__option{padding:.8rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.makkah-tower__option p{margin:.35rem 0 .65rem;color:var(--muted);font-size:.81rem}
+.makkah-tower__rates{margin:0;font-size:.84rem}
+.makkah-tower__rates div{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;padding:.27rem 0}
+.makkah-tower__rates div + div{border-top:1px solid var(--line)}
+.makkah-tower__rates dt{color:var(--muted)}
+.makkah-tower__rates dd{margin:0;color:var(--haram);font-weight:700;white-space:nowrap}
+.makkah-tower .pcard__summary{border-top:1px solid var(--line)}
+@media(max-width:640px){
+  .makkah-tower{grid-template-columns:minmax(0,1fr)}
+  .makkah-tower > .pcard__media{max-width:22rem}
 }
 .pcard__price::after{content:'→';margin-left:auto;font-family:var(--ff-mono);color:var(--amber)}
 .pcard__link{text-decoration:none}
@@ -449,9 +477,13 @@ img[data-zoom]{cursor:zoom-in}
 .lb__x:hover{border-color:var(--amber);color:var(--amber)}
 .lb__x svg{width:16px;height:16px}
 .lb__stage{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;gap:clamp(.5rem,2vw,1.25rem);padding-block:.75rem}
-.lb__frame{flex:1 1 auto;min-width:0;min-height:0;height:100%;display:flex;align-items:center;justify-content:center}
+.lb__frame{flex:1 1 auto;min-width:0;min-height:0;height:100%;display:flex;align-items:center;justify-content:center;position:relative}
 .lb__img{max-width:100%;max-height:100%;width:auto;height:auto;display:block;
   background:var(--white);border-radius:var(--r);box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.lb__motac{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:var(--poster-width);height:var(--poster-height);container-type:inline-size;pointer-events:none
+}
 .lb__nav{background:none;border:1px solid var(--line-dark);border-radius:50%;color:var(--white);
   width:46px;height:46px;display:grid;place-items:center;cursor:pointer;flex:none}
 .lb__nav:hover{border-color:var(--amber);color:var(--amber)}
@@ -1049,24 +1081,30 @@ body.lb-lock{overflow:hidden}
       <h2 id="umrah-jejak-kasih-title">Pakej Umrah 1449H, Jejak Kasih Haji</h2>
     </div>
 
+    <p class="prose">Ibu ayah sedang menunaikan ibadah Haji? Jom kita menyusul ke Tanah Suci, bertemu insan tersayang sambil menunaikan ibadah Umrah.</p>
+
     <div class="grid3">
       <article class="pcard">
-        <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom
-             src="images/umrah/jejak-kasih-haji-09h07m-rm4955.webp" width="1131" height="1600" loading="lazy" decoding="async"
-             alt="Poster PAKEJ UMRAH 1449H, JEJAK KASIH HAJI, 9 hari 7 malam, tanpa makan, dari RM4,955 seorang">
+        <div class="jejak-poster">
+          <img class="pcard__poster pcard__poster--tall" data-zoom data-motac="IU00631"
+               src="images/umrah/jejak-kasih-haji-09h07m-rm4955.webp" width="1131" height="1600" loading="lazy" decoding="async"
+               alt="Poster Jejak Kasih Haji 1449H, 9 hari 7 malam, bermula RM4,955 seorang. No. siri kelulusan MOTAC IU00631.">
+          <span class="jejak-poster__number" aria-hidden="true">IU00631</span>
+        </div>
         <div class="pcard__body">
           <h3>PAKEJ 9 HARI 7 MALAM</h3>
           <p class="pcard__tier">3–10 Jun 2027 (+1) · Tanpa makan</p>
           <ul class="pcard__feats">
-            <li>Tiket penerbangan terus (DIRECT FLIGHT) oleh AMAL by Malaysia Airlines</li>
-            <li>Pilihan tambah makan RM400</li>
-            <li>Makkah: Wahat Deafah @ setaraf (650 meter)</li>
-            <li>Madinah: Rua Al Deafah @ setaraf (400 meter)</li>
+            <li>Tanpa makan. Tambah makan RM400.</li>
+            <li>Makkah: Wahat Daefah atau setaraf (650 meter)</li>
+            <li>Madinah: Rua Al Daefah atau setaraf (400 meter)</li>
+            <li>Tiket penerbangan terus tanpa transit oleh Amal by Malaysia Airlines</li>
             <li>Visa dan insurans kelompok</li>
             <li>Mutawwif berpengalaman dan bimbingan Umrah 3 kali</li>
-            <li>Ziarah Makkah dan Madinah</li>
+            <li>Ziarah Makkah dan Madinah serta pengangkutan di Haramain</li>
             <li>Air Zam-Zam</li>
-            <li>Beg silang, beg galas, uncang kasut dan lanyard</li>
+            <li>Percuma set kelengkapan umrah KRS (beg galas, beg silang, uncang kasut, buku panduan umrah, tag bagasi dan tag nama)</li>
+            <li>Tambah RM150 untuk set bagasi lengkap (bagasi besar dan sederhana, beg silang, uncang kasut, kain ihram lelaki atau telekung wanita)</li>
           </ul>
           <span class="pcard__price"><span>Harga bermula</span><strong>RM 4,955</strong><em>/pax</em></span>
           <a class="btn btn--wa btn--block pcard__cta" href="https://wa.me/60102790458?text=Salam%2C%20saya%20berminat%20dengan%20PAKEJ%20UMRAH%201449H%2C%20JEJAK%20KASIH%20HAJI%20%E2%80%93%209%20Hari%207%20Malam." target="_blank" rel="noopener" aria-label="Saya berminat dengan pakej 9 hari 7 malam melalui WhatsApp">
@@ -1077,22 +1115,26 @@ body.lb-lock{overflow:hidden}
       </article>
 
       <article class="pcard">
-        <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom
-             src="images/umrah/jejak-kasih-haji-12h10m-rm5955.webp" width="1131" height="1600" loading="lazy" decoding="async"
-             alt="Poster PAKEJ UMRAH 1449H, JEJAK KASIH HAJI, 12 hari 10 malam, fullboard, dari RM5,955 seorang">
+        <div class="jejak-poster">
+          <img class="pcard__poster pcard__poster--tall" data-zoom data-motac="IU00631"
+               src="images/umrah/jejak-kasih-haji-12h10m-rm5955.webp" width="1131" height="1600" loading="lazy" decoding="async"
+               alt="Poster Jejak Kasih Haji 1449H, 12 hari 10 malam, bermula RM5,955 seorang. No. siri kelulusan MOTAC IU00631.">
+          <span class="jejak-poster__number" aria-hidden="true">IU00631</span>
+        </div>
         <div class="pcard__body">
           <h3>PAKEJ 12 HARI 10 MALAM</h3>
           <p class="pcard__tier">3–13 Jun 2027 (+1) · Fullboard</p>
           <ul class="pcard__feats">
-            <li>Tiket penerbangan terus (DIRECT FLIGHT) oleh AMAL by Malaysia Airlines</li>
-            <li>Makan disediakan dan percuma ziarah Taif</li>
-            <li>Makkah: Wahat Deafah @ setaraf (650 meter)</li>
-            <li>Madinah: Rua Al Deafah @ setaraf (400 meter)</li>
+            <li>Fullboard (termasuk makan) dan percuma ziarah Taif.</li>
+            <li>Makkah: Wahat Daefah atau setaraf (650 meter)</li>
+            <li>Madinah: Rua Al Daefah atau setaraf (400 meter)</li>
+            <li>Tiket penerbangan terus tanpa transit oleh Amal by Malaysia Airlines</li>
             <li>Visa dan insurans kelompok</li>
             <li>Mutawwif berpengalaman dan bimbingan Umrah 3 kali</li>
-            <li>Ziarah Makkah dan Madinah</li>
+            <li>Ziarah Makkah dan Madinah serta pengangkutan di Haramain</li>
             <li>Air Zam-Zam</li>
-            <li>Beg silang, beg galas, uncang kasut dan lanyard</li>
+            <li>Percuma set kelengkapan umrah KRS (beg galas, beg silang, uncang kasut, buku panduan umrah, tag bagasi dan tag nama)</li>
+            <li>Tambah RM150 untuk set bagasi lengkap (bagasi besar dan sederhana, beg silang, uncang kasut, kain ihram lelaki atau telekung wanita)</li>
           </ul>
           <span class="pcard__price"><span>Harga bermula</span><strong>RM 5,955</strong><em>/pax</em></span>
           <a class="btn btn--wa btn--block pcard__cta" href="https://wa.me/60102790458?text=Salam%2C%20saya%20berminat%20dengan%20PAKEJ%20UMRAH%201449H%2C%20JEJAK%20KASIH%20HAJI%20%E2%80%93%2012%20Hari%2010%20Malam." target="_blank" rel="noopener" aria-label="Saya berminat dengan pakej 12 hari 10 malam melalui WhatsApp">
@@ -1103,22 +1145,26 @@ body.lb-lock{overflow:hidden}
       </article>
 
       <article class="pcard">
-        <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom
-             src="images/umrah/jejak-kasih-haji-19h17m-rm7355.webp" width="1131" height="1600" loading="lazy" decoding="async"
-             alt="Poster PAKEJ UMRAH 1449H, JEJAK KASIH HAJI, 19 hari 17 malam, fullboard, dari RM7,355 seorang">
+        <div class="jejak-poster">
+          <img class="pcard__poster pcard__poster--tall" data-zoom data-motac="IU00631"
+               src="images/umrah/jejak-kasih-haji-19h17m-rm7355.webp" width="1131" height="1600" loading="lazy" decoding="async"
+               alt="Poster Jejak Kasih Haji 1449H, 19 hari 17 malam, bermula RM7,355 seorang. No. siri kelulusan MOTAC IU00631.">
+          <span class="jejak-poster__number" aria-hidden="true">IU00631</span>
+        </div>
         <div class="pcard__body">
           <h3>PAKEJ 19 HARI 17 MALAM</h3>
           <p class="pcard__tier">3–20 Jun 2027 (+1) · Fullboard</p>
           <ul class="pcard__feats">
-            <li>Tiket penerbangan terus (DIRECT FLIGHT) oleh AMAL by Malaysia Airlines</li>
-            <li>Makan disediakan dan percuma ziarah Taif</li>
-            <li>Makkah: Wahat Deafah @ setaraf (650 meter)</li>
-            <li>Madinah: Rua Al Deafah @ setaraf (400 meter)</li>
+            <li>Fullboard (termasuk makan) dan percuma ziarah Taif.</li>
+            <li>Makkah: Wahat Daefah atau setaraf (650 meter)</li>
+            <li>Madinah: Rua Al Daefah atau setaraf (400 meter)</li>
+            <li>Tiket penerbangan terus tanpa transit oleh Amal by Malaysia Airlines</li>
             <li>Visa dan insurans kelompok</li>
             <li>Mutawwif berpengalaman dan bimbingan Umrah 3 kali</li>
-            <li>Ziarah Makkah dan Madinah</li>
+            <li>Ziarah Makkah dan Madinah serta pengangkutan di Haramain</li>
             <li>Air Zam-Zam</li>
-            <li>Beg silang, beg galas, uncang kasut dan lanyard</li>
+            <li>Percuma set kelengkapan umrah KRS (beg galas, beg silang, uncang kasut, buku panduan umrah, tag bagasi dan tag nama)</li>
+            <li>Tambah RM150 untuk set bagasi lengkap (bagasi besar dan sederhana, beg silang, uncang kasut, kain ihram lelaki atau telekung wanita)</li>
           </ul>
           <span class="pcard__price"><span>Harga bermula</span><strong>RM 7,355</strong><em>/pax</em></span>
           <a class="btn btn--wa btn--block pcard__cta" href="https://wa.me/60102790458?text=Salam%2C%20saya%20berminat%20dengan%20PAKEJ%20UMRAH%201449H%2C%20JEJAK%20KASIH%20HAJI%20%E2%80%93%2019%20Hari%2017%20Malam." target="_blank" rel="noopener" aria-label="Saya berminat dengan pakej 19 hari 17 malam melalui WhatsApp">
@@ -1136,25 +1182,56 @@ body.lb-lock{overflow:hidden}
 <section class="sec" id="umrah-makkah-tower" aria-labelledby="umrah-makkah-tower-title">
   <div class="wrap">
     <div class="sec__bar">
-      <h2 id="umrah-makkah-tower-title">Pakej Umrah Makkah Tower Awal Season 1449H</h2>
+      <h2 id="umrah-makkah-tower-title">Jejak Kasih Haji Makkah Towers 1449H</h2>
     </div>
 
-    <article class="pcard pcard--wide">
-      <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom src="images/umrah/pakej-umrah-makkah-tower-1449h.png"
+    <article class="pcard pcard--wide makkah-tower">
+      <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom src="images/umrah/pakej-umrah-makkah-tower-1449h-jejak-kasih.png"
            width="1131" height="1600" loading="lazy" decoding="async"
            alt="Poster Pakej Umrah Makkah Towers 1449H, berlepas 3 Jun 2027. Pilihan 12 hari 10 malam dari RM7,550 dan 19 hari 17 malam dari RM9,750 seorang.">
       <div class="pcard__body">
-        <h3>Pakej Umrah Makkah Tower Awal Season</h3>
-        <p class="pcard__tier">1449H · 3 Jun 2027 · Penerbangan terus · Fullboard</p>
-        <ul class="pcard__feats">
-          <li>Tiket penerbangan terus (DIRECT FLIGHT) oleh AMAL by Malaysia Airlines</li>
-          <li>Hotel Makkah: Makkah Towers @ setaraf (50 meter)</li>
-          <li>Hotel Madinah: Nusk Al Eman @ setaraf (80 meter)</li>
-          <li>Makan fullboard</li>
-          <li>Percuma penginapan 1 malam di Taif dan ziarah Taif</li>
-          <li>Visa, insurans, mutawwif, pengangkutan serta ziarah Makkah dan Madinah</li>
-          <li>Set bagasi lengkap, termasuk kain ihram untuk lelaki atau kain telekung untuk wanita</li>
-        </ul>
+        <p class="makkah-tower__highlight">Percuma bermalam di Taif</p>
+        <div class="makkah-tower__prices" role="group" aria-label="Pilihan harga seorang">
+          <div class="makkah-tower__option">
+            <h3>12 hari 10 malam</h3>
+            <p>3–13 Jun 2027 · KUL–JED–KUL</p>
+            <dl class="makkah-tower__rates">
+              <div><dt>Bilik 5/6 orang</dt><dd>RM7,550</dd></div>
+              <div><dt>Bilik 4 orang</dt><dd>RM7,950</dd></div>
+              <div><dt>Bilik 3 orang</dt><dd>RM8,650</dd></div>
+              <div><dt>Bilik 2 orang</dt><dd>RM9,350</dd></div>
+            </dl>
+          </div>
+          <div class="makkah-tower__option">
+            <h3>19 hari 17 malam</h3>
+            <p>3–20 Jun 2027 · KUL–JED, MED–KUL</p>
+            <dl class="makkah-tower__rates">
+              <div><dt>Bilik 5/6 orang</dt><dd>RM9,750</dd></div>
+              <div><dt>Bilik 4 orang</dt><dd>RM10,150</dd></div>
+              <div><dt>Bilik 3 orang</dt><dd>RM10,850</dd></div>
+              <div><dt>Bilik 2 orang</dt><dd>RM11,550</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="makkah-tower__details">
+          <h3>Penerbangan dan hotel</h3>
+          <ul class="pcard__feats">
+            <li>Penerbangan terus bersama AMAL by Malaysia Airlines</li>
+            <li>Mekah: Makkah Tower atau setaraf, ±50 meter dari Masjidil Haram</li>
+            <li>Madinah: Nusk Al Eiman atau setaraf, ±80 meter dari Masjid Nabawi</li>
+          </ul>
+        </div>
+        <div class="makkah-tower__details">
+          <h3>Pakej termasuk</h3>
+          <ul class="pcard__feats">
+            <li>Penginapan hotel dan makan fullboard</li>
+            <li>Mutawwif berpengalaman dan bimbingan Umrah 3 kali</li>
+            <li>Ziarah sekitar Makkah dan Madinah</li>
+            <li>Visa, tiket penerbangan dan insurans berkumpulan</li>
+            <li>Percuma set bagasi lengkap serta telekung atau kain ihram</li>
+            <li>Air zam-zam</li>
+          </ul>
+        </div>
         <div class="pcard__summary">
           <span class="pcard__price"><span>Harga bermula</span><strong>RM 7,550</strong><em>/pax</em></span>
           <a class="btn btn--wa pcard__cta" href="https://wa.me/60102790458?text=Salam%2C%20saya%20berminat%20dengan%20Pakej%20Umrah%20Makkah%20Tower%20Awal%20Season%201449H." target="_blank" rel="noopener" aria-label="Saya berminat dengan pakej Makkah Tower melalui WhatsApp">
@@ -1719,7 +1796,10 @@ body.lb-lock{overflow:hidden}
     <button class="lb__nav" type="button" id="lb-prev" aria-label="Sebelumnya">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
     </button>
-    <span class="lb__frame"><img class="lb__img" id="lb-img" src="" alt=""></span>
+    <span class="lb__frame">
+      <img class="lb__img" id="lb-img" src="" alt="">
+      <span class="lb__motac" id="lb-motac" aria-hidden="true" hidden><span class="jejak-poster__number"></span></span>
+    </span>
     <button class="lb__nav" type="button" id="lb-next" aria-label="Seterusnya">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
     </button>
@@ -1814,6 +1894,12 @@ body.lb-lock{overflow:hidden}
       meta=document.getElementById('lb-meta'), count=document.getElementById('lb-count'),
       xBtn=document.getElementById('lb-close'), prev=document.getElementById('lb-prev'), next=document.getElementById('lb-next');
   var btns=all, i=0, opener=null, multi=false;
+  var motac=document.getElementById('lb-motac');
+  new ResizeObserver(function(entries){
+    var box=entries[0].contentRect;
+    motac.style.setProperty('--poster-width',box.width+'px');
+    motac.style.setProperty('--poster-height',box.height+'px');
+  }).observe(img);
 
   function isZoom(el){return el.hasAttribute('data-zoom');}
   function group(el){
@@ -1833,6 +1919,8 @@ body.lb-lock{overflow:hidden}
       if(d.h) img.height=d.h;
     }
     img.alt=thumb?thumb.alt:(d.title||'');
+    motac.hidden=!d.motac;
+    motac.firstElementChild.textContent=d.motac||'';
     title.textContent=isZoom(b)?'':(d.title||'');
     meta.textContent=isZoom(b)?(b.alt||''):(d.meta||'');
     count.textContent=multi?(i+1)+' / '+btns.length:'';
