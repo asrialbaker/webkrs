@@ -239,6 +239,13 @@ p{margin:0 0 1em}
 .pcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;overflow:hidden;position:relative;transition:border-color .18s,transform .18s}
 .pcard:hover{border-color:var(--haram);transform:translateY(-3px)}
 .sec--stone .pcard{background:var(--paper)}
+.sec.umrah-package-section{padding-block:clamp(1.6rem,4vw,3rem)}
+.umrah-package-section .sec__bar{margin-bottom:clamp(1rem,2.7vw,2rem)}
+.umrah-package-section .sec__bar h2{font-size:clamp(1.65rem,3.7vw,3rem)}
+.umrah-package-section .pcard{background:var(--white);border-color:var(--haram)}
+.umrah-package-section .pcard--wide{padding:clamp(.9rem,2vw,1.5rem)}
+.umrah-package-section .pcard:hover{transform:none}
+#pakej-umrah-musim-1449h{scroll-margin-top:72px}
 .pcard__media{aspect-ratio:3/2;margin:var(--card-pad) var(--card-pad) 0;border-radius:var(--r)}
 /* Poster pakej — nisbah 1:1, pelapik dikongsi dengan .pcard__media */
 .pcard__poster{display:block;width:auto;align-self:stretch;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center;background:var(--limestone);border:1px solid var(--line)}
@@ -312,19 +319,35 @@ span.pcard__price::after{display:none}
 .makkah-tower__highlight{font-size:.9rem;font-weight:700;color:var(--haram);margin:0}
 .makkah-tower__details h3,.makkah-tower__prices h3{font-size:1rem;color:var(--ink)}
 .makkah-tower__details .pcard__feats{margin-top:.5rem;font-size:.9rem;line-height:1.5}
+.makkah-tower__highlight > .pcard__feats{color:inherit}
 .makkah-tower__prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.65rem}
 .makkah-tower__option{padding:.8rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
 .makkah-tower__option p{margin:.35rem 0 .65rem;color:var(--muted);font-size:.81rem}
 .makkah-tower__rates{margin:0;font-size:.84rem}
+.makkah-tower__option h3 + .makkah-tower__rates{margin-top:.65rem}
 .makkah-tower__rates div{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;padding:.27rem 0}
 .makkah-tower__rates div + div{border-top:1px solid var(--line)}
 .makkah-tower__rates dt{color:var(--muted)}
 .makkah-tower__rates dd{margin:0;color:var(--haram);font-weight:700;white-space:nowrap}
+.new-season-prices{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(12rem,48%)),1fr))}
+.new-season-child-rates{width:100%;border-collapse:collapse;font-size:.84rem;line-height:1.45}
+.new-season-child-rates caption{text-align:left;margin-bottom:.65rem}
+.new-season-child-rates th,.new-season-child-rates td{padding:.27rem 0;vertical-align:baseline}
+.new-season-child-rates th{text-align:left;color:var(--muted);font-weight:400}
+.new-season-child-rates td{text-align:right;padding-left:.5rem;color:var(--haram);font-weight:700}
+.new-season-child-rates tr + tr{border-top:1px solid var(--line)}
+.new-season-child-rates small{display:block;font-size:.75rem}
 .makkah-tower .pcard__summary{border-top:1px solid var(--line)}
 @media(max-width:640px){
   .makkah-tower{grid-template-columns:minmax(0,1fr)}
   .makkah-tower > .pcard__media{max-width:22rem}
 }
+.umrah-season-card__lead{margin:.45rem 0 0;color:var(--muted);font-size:.92rem}
+.umrah-season-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.65rem;margin:0}
+.umrah-season-dates > div{padding:.75rem .85rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.umrah-season-dates dt{font-weight:700;color:var(--haram);font-size:.95rem;margin-bottom:.3rem}
+.umrah-season-dates dd{margin:0;padding:.22rem 0;font-size:.9rem;line-height:1.45;color:var(--ink);font-variant-numeric:tabular-nums}
+.umrah-season-dates dd + dd{border-top:1px solid var(--line)}
 .pcard__price::after{content:'→';margin-left:auto;font-family:var(--ff-mono);color:var(--amber)}
 .pcard__link{text-decoration:none}
 .pcard__link:hover{color:var(--haram)}
@@ -1179,7 +1202,7 @@ body.lb-lock{overflow:hidden}
 </section>
 
 <!-- ══ PAKEJ UMRAH MAKKAH TOWER AWAL SEASON 1449H ═══════════ -->
-<section class="sec" id="umrah-makkah-tower" aria-labelledby="umrah-makkah-tower-title">
+<section class="sec umrah-package-section" id="umrah-makkah-tower" aria-labelledby="umrah-makkah-tower-title">
   <div class="wrap">
     <div class="sec__bar">
       <h2 id="umrah-makkah-tower-title">Jejak Kasih Haji Makkah Towers 1449H</h2>
@@ -1243,6 +1266,183 @@ body.lb-lock{overflow:hidden}
     </article>
   </div>
 </section>
+
+<!-- ══ PAKEJ DAN TARIKH MUSIM 1449H ════════════════════════════ -->
+<div id="pakej-umrah-musim-1449h">
+<section class="sec umrah-package-section" id="umrah-new-season" aria-labelledby="umrah-new-season-title">
+  <div class="wrap">
+    <div class="sec__bar">
+      <h2 id="umrah-new-season-title">Pakej Umrah New Season 1449H</h2>
+    </div>
+    <article class="pcard pcard--wide makkah-tower">
+      <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom
+           src="images/umrah/umrah-new-season-1449h.png" width="1131" height="1600" loading="lazy" decoding="async"
+           alt="Poster New Season 1449H dengan pilihan Mandhi, Kabsah dan Maqlubah">
+      <div class="pcard__body">
+        <p class="pcard__tier">12 hari 10 malam · Fullboard</p>
+        <div class="makkah-tower__details makkah-tower__highlight">
+          <h3>Percuma</h3>
+          <ul class="pcard__feats">
+            <li>Ziarah Taif</li>
+            <li>Bermalam di Taif</li>
+            <li>Hidangan nasi Arab</li>
+          </ul>
+        </div>
+        <div class="makkah-tower__prices new-season-prices" role="group" aria-label="Harga pakej dan harga kanak-kanak">
+          <div class="makkah-tower__option">
+            <h3>Mandhi</h3>
+            <dl class="makkah-tower__rates">
+              <div><dt>Bilik 4 orang</dt><dd>RM7,950</dd></div>
+              <div><dt>Bilik 3 orang</dt><dd>RM8,650</dd></div>
+              <div><dt>Bilik 2 orang</dt><dd>RM9,450</dd></div>
+            </dl>
+          </div>
+          <div class="makkah-tower__option">
+            <h3>Kabsah</h3>
+            <dl class="makkah-tower__rates">
+              <div><dt>Bilik 4 orang</dt><dd>RM8,650</dd></div>
+              <div><dt>Bilik 3 orang</dt><dd>RM9,450</dd></div>
+              <div><dt>Bilik 2 orang</dt><dd>RM10,650</dd></div>
+            </dl>
+          </div>
+          <div class="makkah-tower__option">
+            <h3>Maqlubah</h3>
+            <dl class="makkah-tower__rates">
+              <div><dt>Bilik 4 orang</dt><dd>RM9,750</dd></div>
+              <div><dt>Bilik 3 orang</dt><dd>RM10,550</dd></div>
+              <div><dt>Bilik 2 orang</dt><dd>RM11,750</dd></div>
+            </dl>
+          </div>
+          <div class="makkah-tower__option">
+            <table class="new-season-child-rates">
+              <caption><h3>Harga kanak-kanak</h3></caption>
+              <tbody>
+                <tr><th scope="row">24 bulan ke bawah</th><td>RM2,100</td></tr>
+                <tr><th scope="row">2–6 tahun <small>Tanpa makan dan katil</small></th><td>RM5,690</td></tr>
+                <tr><th scope="row">6 tahun ke atas</th><td>Harga biasa</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="makkah-tower__details">
+          <h3>Penerbangan dan hotel</h3>
+          <ul class="pcard__feats">
+            <li>Penerbangan terus bersama AMAL by Malaysia Airlines, dua kali seminggu</li>
+            <li>Mandhi: Snood Ajyad atau Anwar Al Deafah di Makkah (±350 m)</li>
+            <li>Kabsah: Azka Al Safa atau Al Olayan Ajyad di Makkah (±150 m)</li>
+            <li>Maqlubah: Makkah Tower (±50 m)</li>
+            <li>Madinah, untuk ketiga-tiga pakej: Nusk Al Eiman atau Concorde Dar Al Khair (±80 m)</li>
+          </ul>
+          <p class="umrah-season-card__lead">Hotel yang disenaraikan boleh digantikan dengan hotel setaraf.</p>
+        </div>
+        <div class="makkah-tower__details">
+          <h3>Pakej termasuk</h3>
+          <ul class="pcard__feats">
+            <li>Penginapan dan makan fullboard.</li>
+            <li>Mutawwif berpengalaman, bimbingan Umrah 3 kali dan ziarah di Makkah serta Madinah.</li>
+            <li>Visa, tiket penerbangan, insurans kelompok, set telekung atau ihram, tag beg dan beg.</li>
+          </ul>
+        </div>
+        <div class="pcard__summary">
+          <span class="pcard__price"><span>Harga bermula</span><strong>RM7,950</strong><em>/pax</em></span>
+          <a class="btn btn--wa pcard__cta" href="https://wa.me/60102790458?text=Salam%2C%20saya%20berminat%20dengan%20Pakej%20Umrah%20New%20Season%201449H." target="_blank" rel="noopener" aria-label="Saya berminat dengan Pakej Umrah New Season melalui WhatsApp">Saya Berminat</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec umrah-package-section" id="umrah-bersama-1449h" aria-labelledby="umrah-bersama-1449h-title">
+  <div class="wrap">
+    <div class="sec__bar">
+      <h2 id="umrah-bersama-1449h-title">Pakej Umrah Bersama 1449H</h2>
+    </div>
+    <article class="pcard pcard--wide makkah-tower">
+      <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom
+           src="images/umrah/umrah-bersama-1449h.png" width="1131" height="1600" loading="lazy" decoding="async"
+           alt="Poster Pakej Umrah Bersama 1449H, bermula RM6,850 seorang">
+      <div class="pcard__body">
+        <p class="pcard__tier">12 hari 10 malam</p>
+        <div class="makkah-tower__details makkah-tower__highlight">
+          <h3>Percuma</h3>
+          <ul class="pcard__feats">
+            <li>Ziarah Taif</li>
+            <li>Bermalam di Taif</li>
+            <li>Hidangan nasi Arab</li>
+          </ul>
+        </div>
+        <div class="makkah-tower__prices">
+          <div class="makkah-tower__option">
+            <h3>Harga seorang</h3>
+            <dl class="makkah-tower__rates">
+              <div><dt>Bilik berkumpulan 4/5 orang</dt><dd>RM6,850</dd></div>
+              <div><dt>Bilik 3 orang</dt><dd>RM7,350</dd></div>
+              <div><dt>Bilik 2 orang</dt><dd>RM8,350</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="makkah-tower__details">
+          <h3>Penerbangan dan hotel</h3>
+          <ul class="pcard__feats">
+            <li>Penerbangan terus bersama AMAL by Malaysia Airlines, dua kali seminggu</li>
+            <li>Makkah · Hotel Dallah Ajyad atau Wahat Al Deafah, atau setaraf (±650 m).</li>
+            <li>Madinah · Hotel Rua Al Deafah atau setaraf (±350 m).</li>
+          </ul>
+        </div>
+        <div class="makkah-tower__details">
+          <h3>Pilihan tambahan</h3>
+          <ul class="pcard__feats">
+            <li>Tambah bagasi dengan RM150</li>
+            <li>Tambah makan dengan RM800</li>
+          </ul>
+        </div>
+        <div class="pcard__summary">
+          <span class="pcard__price"><span>Harga bermula</span><strong>RM6,850</strong><em>/pax</em></span>
+          <a class="btn btn--wa pcard__cta" href="https://wa.me/60102790458?text=Salam%2C%20saya%20berminat%20dengan%20Pakej%20Umrah%20Bersama%201449H." target="_blank" rel="noopener" aria-label="Saya berminat dengan Pakej Umrah Bersama melalui WhatsApp">Saya Berminat</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec umrah-package-section" id="tarikh-umrah-1449h" aria-labelledby="tarikh-umrah-1449h-title">
+  <div class="wrap">
+    <div class="sec__bar">
+      <h2 id="tarikh-umrah-1449h-title">Tarikh Umrah Musim 1449H</h2>
+    </div>
+    <article class="pcard pcard--wide makkah-tower">
+      <img class="pcard__media pcard__poster pcard__poster--tall" data-zoom
+           src="images/umrah/tarikh-umrah-1449h.png" width="1131" height="1600" loading="lazy" decoding="async"
+           alt="Poster jadual Umrah 1449H untuk Julai 2027 hingga Februari 2028">
+      <div class="pcard__body">
+        <p class="pcard__tier">2027/2028 · MOTAC IU00631</p>
+        <div class="makkah-tower__details">
+          <h3>Laluan penerbangan</h3>
+          <p class="umrah-season-card__lead"><strong>Pergi</strong> KUL → JED <span aria-hidden="true">·</span> <strong>Pulang</strong> MED → KUL</p>
+        </div>
+        <dl class="umrah-season-dates">
+          <div><dt>Julai 2027</dt><dd>7–17 Julai (+1)</dd><dd>29 Julai – 8 Ogos (+1)</dd></div>
+          <div><dt>Ogos 2027</dt><dd>12–22 Ogos (+1)</dd><dd>28 Ogos – 7 Sep (+1)</dd></div>
+          <div><dt>September 2027</dt><dd>2–12 Sep (+1)</dd><dd>16–26 Sep (+1)</dd></div>
+          <div><dt>Oktober 2027</dt><dd>6–16 Okt (+1)</dd><dd>20–30 Okt (+1)</dd></div>
+          <div><dt>November 2027</dt><dd>10–20 Nov (+1)</dd><dd>25 Nov – 5 Dis (+1)</dd></div>
+          <div><dt>Disember 2027</dt><dd>1–12 Dis</dd><dd>9–19 Dis (+1)</dd><dd>15–25 Dis (+1)</dd><dd>22 Dis – 1 Jan 2028 (+1)</dd></div>
+          <div><dt>Januari 2028</dt><dd>5–16 Jan</dd><dd>19–29 Jan (+1)</dd></div>
+          <div><dt>Februari 2028</dt><dd>2–12 Feb (+1)</dd></div>
+        </dl>
+        <div class="makkah-tower__details">
+          <h3>Caj tambahan musim puncak</h3>
+          <ul class="pcard__feats">
+            <li><strong>RM400</strong> untuk perjalanan 28 Ogos – 7 September 2027.</li>
+            <li><strong>RM1,500</strong> untuk pelepasan pada Disember 2027.</li>
+          </ul>
+          <p class="umrah-season-card__lead">Tarikh dan harga tertakluk kepada perubahan. Pilih poster untuk melihat nota penuh.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+</div>
 
 </div>
 
