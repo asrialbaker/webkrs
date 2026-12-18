@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentang Kami — KRS Travel Sdn Bhd</title>
+<link rel="icon" href="images/brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="images/brand/favicon.png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+
+<meta name="description" content="KRS Travel Sdn Bhd — syarikat milik penuh Bumiputera sejak 1999. Lebih 217,000 jemaah diuruskan. Berlesen MOTAC KPK/LKU 3590 dan Pengelola Jemaah Haji (PJH).">
+<link rel="canonical" href="https://krstravel.com.my/tentang-kami">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ms_MY">
+<meta property="og:title" content="Tentang Kami — KRS Travel Sdn Bhd">
+<meta property="og:description" content="Hampir 30 tahun membawa jemaah menuju Baitullah. Lebih 217,000 jemaah diuruskan sejak 1999.">
+<meta property="og:url" content="https://krstravel.com.my/tentang-kami">
+<meta property="og:image" content="https://krstravel.com.my/images/brand/og-image-v2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo KRS Travel">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@krstravelofficial">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..800;1,100..125,400..700&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════════════════════════
+   KRS TRAVEL — Tentang Kami
+   STRUCTURE  : modelled on ikhlas.com/ms/my/about-us
+                (tajuk besar bertengah + jarak huruf lebar,
+                 Kata CEO, Visi & Misi, baris teras berikon)
+   KANDUNGAN  : krstravel.com.my/tentang-krstravel
+   ═══════════════════════════════════════════════════════════ */
+:root{
+  --ink:#0E1C22; --ink-2:#16303A;
+  --haram:#10513E; --haram-lift:#177056;
+  --amber:#E0912C; --amber-deep:#9C6013;
+  --maroon:#7A1C27; --maroon-deep:#5C121B;
+  --limestone:#EDE6D8; --paper:#FBF9F4;
+  --line:#D3C9B6; --line-dark:#2A4650;
+  --muted:#52626A; --muted-on-dark:#9FB3B8; --white:#fff;
+
+  --ff-display:'Archivo',system-ui,sans-serif;
+  --ff-body:'Instrument Sans',system-ui,sans-serif;
+  --ff-mono:'IBM Plex Mono',ui-monospace,monospace;
+
+  --pad:clamp(1.25rem,4vw,4rem);
+  --maxw:1280px;
+  --r:3px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--ff-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit}
+p{margin:0 0 1em}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+/* ── Rata kiri sitewide ──────────────────────────────────────
+   Jika sesuatu blok tidak dipusatkan (.centered / text-align:center),
+   teksnya mesti rata kiri sebaris dengan tajuknya. Jangan biarkan
+   margin-inline:auto memusatkan perenggan di bawah tajuk rata kiri. */
+.sec__head:not(.centered),
+.sec__bar,
+.sec__bar h2,
+.sec__bar h3,
+.prose,
+.prose > *{text-align:left}
+.sec__head:not(.centered) > *,
+.sec__bar > *,
+.prose,
+.prose > *{margin-inline:0}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:999;background:var(--ink);color:var(--white);padding:.7rem 1rem}
+
+/* Tajuk seksyen — huruf besar berjarak lebar, mengikut rentak ikhlas */
+.dh{font-family:var(--ff-display);font-variation-settings:'wdth' 118;font-weight:600;
+    text-transform:uppercase;letter-spacing:.22em;line-height:1.15;margin:0;color:var(--ink)}
+.dh--xl{font-size:clamp(1.7rem,4.4vw,3.1rem);letter-spacing:.16em}
+.dh--lg{font-size:clamp(1.25rem,2.4vw,1.85rem)}
+.centered{text-align:center}
+/* Rata kiri ialah lalai: teks mesti sebaris dengan tajuk. Hanya blok .centered
+   yang dipusatkan (margin-inline:auto). */
+.lede{max-width:62ch;margin-inline:0;color:var(--muted);font-size:clamp(1rem,1.25vw,1.1rem)}
+.sub{font-family:var(--ff-body);text-transform:none;letter-spacing:0;color:var(--muted);
+     font-size:clamp(.98rem,1.2vw,1.08rem);max-width:56ch;margin:.9rem 0 0}
+.centered .lede,.centered .sub,
+.centered > .lede,.centered > .sub{margin-inline:auto}
+/* Perenggan hero: buang had 62ch supaya ia mengisi penuh lebar kandungan
+   .wrap — tepi kiri/kanannya jadi sebaris dengan bar header di atas dan
+   reben lesen di bawah. Dirata supaya tepinya betul-betul kena, baris
+   terakhir kekal di tengah.                                            */
+.lede--flush{max-width:none;text-align:justify;text-align-last:center}
+/* Skrin kecil: terlalu sedikit perkataan sebaris untuk dirata */
+@media(max-width:47.99em){.lede--flush{text-align:center}}
+.centered .sub{margin-top:.9rem}
+
+/* Placeholder foto & video */
+.ph{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;text-align:center;
+  background:repeating-linear-gradient(135deg,rgba(16,81,62,.055) 0 10px,transparent 10px 20px),var(--limestone);
+  border:1px dashed var(--line);border-radius:var(--r);color:var(--muted);
+  font-family:var(--ff-mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1rem;overflow:hidden}
+.ph b{display:block;font-weight:600;color:var(--haram);letter-spacing:.1em}
+.ph span{font-size:.6rem;opacity:.8}
+.fill{font-family:var(--ff-mono);font-size:.72rem;letter-spacing:.04em;color:var(--amber-deep);
+      background:rgba(224,145,44,.13);border:1px dashed var(--amber);border-radius:2px;padding:.1rem .4rem;display:inline-block;text-transform:none}
+
+/* ── Bar utiliti ─────────────────────────────────────────── */
+.util{background:var(--paper);color:var(--muted);border-bottom:1px solid var(--line);font-size:.78rem}
+.util .wrap{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;align-items:center;padding-block:.5rem}
+.util a{text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.util a:hover{color:var(--ink)}
+.util svg{width:13px;height:13px;opacity:.75}
+.util__motto{letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+.util__right{margin-left:auto;display:flex;gap:1.4rem;align-items:center}
+.util__tel{color:var(--ink);font-weight:600;letter-spacing:.04em}
+.util__count{display:inline-flex;align-items:center;gap:.4rem;letter-spacing:.04em;font-variant-numeric:tabular-nums}.util__count svg{opacity:.75}.util__count strong{font-weight:600}.util__count[hidden]{display:none}
+
+/* ── Header + navigasi ───────────────────────────────────── */
+.head{position:sticky;top:0;z-index:60;background:rgba(251,249,244,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;align-items:center;gap:1.25rem;padding-block:.8rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;flex:none}
+.brand__mark{height:42px;width:auto;flex:none;display:block}
+.brand__txt{display:flex;flex-direction:column;line-height:1.05;padding-left:.7rem;border-left:1px solid var(--line)}
+.brand__txt strong{font-family:var(--ff-display);font-variation-settings:'wdth' 120;font-size:1rem;letter-spacing:-.01em}
+.brand__txt small{font-family:var(--ff-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:520px){.brand__mark{height:34px}.brand__txt{display:none}}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav__link{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem .7rem;font-size:.9rem;font-weight:500;text-decoration:none;border-radius:var(--r);white-space:nowrap;background:none;border:none;color:inherit;cursor:pointer}
+.nav__link:hover{color:var(--haram)}
+.nav__link .chev{width:11px;height:11px;opacity:.6;transition:transform .2s}
+.nav__link[aria-expanded="true"]{color:var(--haram)}
+.nav__link[aria-expanded="true"] .chev{transform:rotate(180deg);opacity:1}
+.nav__link[aria-current="page"]{color:var(--haram);box-shadow:inset 0 -2px 0 var(--amber)}
+
+/* Kumpulan butang + panel: penambat untuk panel kecil */
+.nav__group{position:relative;display:inline-flex}
+.panel{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 18px 40px rgba(14,28,34,.10);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:70}
+.panel[data-open="true"]{opacity:1;visibility:visible;transform:none}
+.panel__inner{max-width:var(--maxw);margin-inline:auto;padding:clamp(1.75rem,3.5vw,2.5rem) var(--pad)}
+.panel__eyebrow{font-family:var(--ff-mono);font-size:.66rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--haram);display:flex;align-items:center;gap:.7rem;margin:0 0 1.35rem}
+.panel__eyebrow::after{content:'';flex:1;height:1px;background:var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.7rem 2.25rem}
+.pitem{display:grid;grid-template-columns:36px 1fr;gap:.95rem;align-items:start;padding:.6rem;margin:-.6rem;border-radius:var(--r);text-decoration:none;box-shadow:inset 0 0 0 1px transparent;transition:background .15s,box-shadow .15s}
+.pitem:hover,.pitem:focus-visible{background:var(--white);box-shadow:inset 0 0 0 1px rgba(16,81,62,.42)}
+/* Ikon duotone rata — sama bahasanya dengan ikon nilai di Tentang Kami.
+   .g2 = muka kedua · .gd = aksen emas · .gs = garis emas. Pada hover kedua-dua
+   warna bertukar tempat supaya ikon kekal dua tona, bukan jadi satu warna. */
+.pitem__ico{width:32px;height:32px;color:var(--haram);margin-top:.1rem;transition:color .15s;fill:currentColor}
+.pitem__ico .g2{fill:var(--haram-lift)}
+.pitem__ico .gd{fill:var(--amber);transition:fill .15s}
+.pitem__ico .gs{fill:none;stroke:var(--amber);stroke-width:1.7;transition:stroke .15s}
+.pitem:hover .pitem__ico{color:var(--amber-deep)}
+.pitem:hover .pitem__ico .gd{fill:var(--haram)}
+.pitem:hover .pitem__ico .gs{stroke:var(--haram)}
+.pitem h3{font-family:var(--ff-display);font-size:1.02rem;font-weight:600;font-variation-settings:'wdth' 108;margin:0 0 .3rem;line-height:1.2;transition:color .15s}
+.pitem:hover h3{color:var(--haram)}
+.pitem p{font-size:.83rem;line-height:1.5;color:var(--muted);margin:0;max-width:34ch}
+.pmore{display:flex;align-items:center;gap:.5rem;align-self:center;font-family:var(--ff-mono);font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;color:var(--haram);text-decoration:none;padding:.6rem;margin:-.6rem;border-radius:var(--r);box-shadow:inset 0 0 0 1px transparent;transition:background .15s,box-shadow .15s,color .15s}
+.pmore:hover{background:var(--white);color:var(--amber-deep);box-shadow:inset 0 0 0 1px rgba(16,81,62,.42)}
+.pmore::after{content:'→'}
+.pstrip{margin-top:2rem}
+.pstrip__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.7rem 1.75rem}
+.pstrip .pitem{grid-template-columns:46px 1fr;gap:.85rem}
+.pstrip .pitem__ico{width:23px;height:23px}
+.pitem__logo{width:46px;height:46px;object-fit:contain;object-position:left center;display:block;margin-top:.1rem}
+.pstrip .pitem h3{font-size:.92rem;margin-bottom:.2rem}
+.pstrip .pitem p{font-size:.78rem;max-width:28ch}
+.pitem--group{cursor:default}
+.pitem--group:hover,.pitem--group:focus-within{background:var(--white);box-shadow:inset 0 0 0 1px rgba(16,81,62,.42)}
+.pitem__title{text-decoration:none;color:inherit;display:inline-block}
+.pitem__title:hover h3,.pitem__title:focus-visible h3{color:var(--haram)}
+.pcontact{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.5rem}
+.pcontact a{display:inline-flex;align-items:center;gap:.3rem;font-size:.72rem;font-weight:600;line-height:1;letter-spacing:.01em;padding:.34rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--muted);text-decoration:none;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.pcontact svg{width:12px;height:12px;flex:none}
+.pcontact a:hover,.pcontact a:focus-visible{background:var(--haram);border-color:var(--haram);color:var(--white)}
+.pcontact .pc--wa{background:#0E7C3C;border-color:#0E7C3C;color:var(--white)}
+.pcontact .pc--wa:hover,.pcontact .pc--wa:focus-visible{background:#0A6531;border-color:#0A6531;color:var(--white)}
+.panel--sm{top:calc(100% + .8rem);left:0;right:auto;width:min(360px,calc(100vw - 2rem));border-radius:var(--r);border:1px solid var(--line)}
+.panel--sm .panel__inner{padding:1.1rem}
+.panel--sm .pgrid{grid-template-columns:1fr;gap:.35rem}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:var(--r);padding:.5rem .65rem;cursor:pointer}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);margin:3px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.78rem 1.35rem;border-radius:var(--r);text-decoration:none;font-weight:600;font-size:.88rem;border:1px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn--primary{background:var(--maroon);color:var(--white);border-color:var(--maroon)}
+.btn--primary:hover,.btn--primary:focus-visible{background:var(--white);border-color:var(--maroon);color:var(--maroon)}
+/* Sempadan guna slate gelap, bukan --line (#D3C9B6). Butang ini duduk di
+   atas foto hero yang dibasuh tudung kertas; di situ --line hanya mencapai
+   1.0:1 berbanding latar — sempadan pada dasarnya halimunan dan butang
+   nampak seperti teks biasa. WCAG 1.4.11 mahu >=3:1 untuk sempadan
+   komponen. #33424A diukur 3.9:1 pada latar paling gelap di sebalik butang
+   (hero umrah). Label kekal --ink. */
+.btn--on-dark{background:transparent;color:var(--ink);border-color:#33424A}
+.btn--on-dark:hover{border-color:var(--amber-deep);color:var(--amber-deep)}
+.btn--sm{padding:.52rem .95rem;font-size:.81rem}
+.head .btn{flex:none}
+
+/* ── Irama seksyen ───────────────────────────────────────── */
+.sec{padding-block:clamp(.85rem,1.8vw,1.3rem)}
+.sec--stone{background:var(--paper)}
+.sec__head{margin-bottom:clamp(1.4rem,2.8vw,2.1rem)}
+
+/* ── SIGNATURE · reben lesen ─────────────────────────────────
+   Bagi agensi haji, kelayakan yang boleh disemak ialah identiti.
+   Jadi hiasan hero di sini ialah fakta lesen itu sendiri.       */
+.ribbon{margin-top:2.25rem;border-block:1px solid var(--line);padding-block:1rem;
+        display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem 0}
+.ribbon span{font-family:var(--ff-mono);font-size:.7rem;font-weight:500;letter-spacing:.13em;
+             text-transform:uppercase;color:var(--muted);padding-inline:1rem;border-right:1px solid var(--line)}
+.ribbon span:last-child{border-right:none}
+.ribbon b{color:var(--haram);font-weight:600}
+
+/* ── Kisah Kami ──────────────────────────────────────────── */
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,4vw,3.5rem);align-items:start}
+/* Foto pejabat berformat landskap — bingkai mengikut nisbah asal supaya papan tanda tidak terpotong */
+.story__media{position:sticky;top:88px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.story__media img{width:100%;height:auto;aspect-ratio:942/707;object-fit:cover;display:block}
+.story__cap{margin:.75rem 0 0;font-family:var(--ff-mono);font-size:.66rem;letter-spacing:.1em;
+            text-transform:uppercase;color:var(--muted)}
+/* Teks dikecilkan supaya tinggi blok mendekati tinggi foto di sebelahnya */
+.story__body p{color:var(--muted);font-size:.875rem;line-height:1.62;margin-bottom:.9rem}
+.story__body p:last-child{margin-bottom:0}
+.story__body strong{color:var(--ink);font-weight:600}
+
+/* ── Kata CEO ────────────────────────────────────────────── */
+.ceo{display:grid;grid-template-columns:clamp(180px,20vw,240px) minmax(0,1fr);
+     gap:clamp(1.5rem,3.5vw,3rem);align-items:center}
+/* Potret dipotong latar, jadi cakera limestone mengisi ruang lutsinar di dalam bulatan */
+.ceo__media{aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--limestone);
+            border:1px solid var(--line)}
+.ceo__media img{width:100%;height:100%;object-fit:cover;object-position:50% 2%;display:block}
+/* Potret pengurusan berbingkai emas dengan latar lutsinar — jangan dikerat semula */
+.person__media img{width:100%;height:100%;object-fit:contain;display:block}
+.ceo blockquote{margin:1.5rem 0 0;font-family:var(--ff-display);font-variation-settings:'wdth' 108;
+                font-size:clamp(1.15rem,2vw,1.6rem);font-weight:400;line-height:1.45;letter-spacing:.02em;color:var(--ink)}
+.ceo__body{margin:1.25rem 0 0;max-width:none;color:var(--muted);line-height:1.75}
+.ceo__body + .ceo__body{margin-top:.9rem}
+.ceo__by{margin-top:1.4rem;font-family:var(--ff-mono);font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.ceo__by b{display:block;color:var(--haram);font-weight:600;margin-bottom:.25rem}
+
+/* ── Baris berikon (Visi & Misi · Nilai Teras) ───────────── */
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(2.25rem,4vw,3.5rem)}
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(2rem,3.5vw,3rem)}
+.tenet{text-align:center}
+/* Ikon besar mengikut rentak ikhlas. Duotone rata: bentuk pejal, tiada garisan
+   nipis — pada 104-168px glif bergaris nampak seperti lakaran teknikal.
+   Subjeknya simbol umrah & haji, bukan metafora am (glob, kompas, pingat).
+   .g2 = hijau cerah untuk muka kedua · .gd = aksen emas. */
+.tenet__ico{width:clamp(104px,11vw,144px);height:auto;aspect-ratio:1;color:var(--haram);
+            margin:0 auto 1.6rem;fill:currentColor}
+.trio .tenet__ico{width:clamp(120px,13vw,168px)}
+.tenet__ico .g2{fill:var(--haram-lift)}
+.tenet__ico .gd{fill:var(--amber)}
+.tenet h3{font-family:var(--ff-display);font-variation-settings:'wdth' 115;font-weight:700;
+          text-transform:uppercase;letter-spacing:.13em;font-size:.95rem;margin:0 0 .75rem;color:var(--ink)}
+.tenet p{font-size:.9rem;color:var(--muted);margin:0;max-width:32ch;margin-inline:auto}
+
+/* ── Pencapaian ──────────────────────────────────────────── */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark)}
+.stat{background:var(--ink);padding:2rem 1.25rem;text-align:center}
+.stat__n{font-family:var(--ff-display);font-variation-settings:'wdth' 118;font-weight:700;
+         font-size:clamp(2rem,4vw,3rem);line-height:1;color:var(--amber)}
+.stat__l{font-family:var(--ff-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-on-dark);margin-top:.75rem}
+
+/* ── Pasukan ─────────────────────────────────────────────── */
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,3vw,2.5rem)}
+.person{text-align:center}
+.person__media{aspect-ratio:1;width:100%;max-width:300px;margin:0 auto 1.15rem}
+.person h3{font-family:var(--ff-display);font-variation-settings:'wdth' 110;font-size:1rem;font-weight:600;margin:0 0 .35rem;line-height:1.3}
+.person p{font-family:var(--ff-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--haram);margin:0}
+
+/* ── Sijil ───────────────────────────────────────────────── */
+/* Dua baris lima lajur pada desktop — jubin lebih kecil, klik untuk besarkan. */
+.certs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.7rem,1.6vw,1.1rem);
+       max-width:1120px;margin-inline:auto;list-style:none;padding:0}
+.cert{width:100%;background:none;border:none;padding:0;cursor:zoom-in;text-align:center;font:inherit;color:inherit;display:block}
+.cert__frame{background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+             aspect-ratio:3/4;display:grid;place-items:center;padding:.55rem;overflow:hidden;
+             transition:border-color .18s,transform .18s}
+.cert:hover .cert__frame,.cert:focus-visible .cert__frame{border-color:var(--haram);transform:translateY(-3px)}
+.cert__frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.cert__cap{display:block;margin-top:.55rem;font-family:var(--ff-mono);font-size:.6rem;font-weight:500;
+           letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cert:hover .cert__cap{color:var(--haram)}
+
+/* ── Lightbox ────────────────────────────────────────────── */
+/* Rantaian flex dengan min-height:0 supaya imej sentiasa muat dalam skrin,
+   bukan mengembang ke saiz asalnya. */
+.lb{position:fixed;inset:0;z-index:200;background:rgba(14,28,34,.94);display:none;
+    flex-direction:column;padding:clamp(.75rem,2vw,1.5rem);overflow:hidden}
+.lb.is-open{display:flex}
+.lb[hidden]{display:none}
+.lb__bar{flex:none;display:flex;align-items:center;gap:1rem;color:var(--muted-on-dark)}
+.lb__count{font-family:var(--ff-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.lb__x{margin-left:auto;background:none;border:1px solid var(--line-dark);border-radius:var(--r);
+       color:var(--white);width:40px;height:40px;display:grid;place-items:center;cursor:pointer}
+.lb__x:hover{border-color:var(--amber);color:var(--amber)}
+.lb__x svg{width:16px;height:16px}
+.lb__stage{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;gap:clamp(.5rem,2vw,1.25rem);padding-block:.75rem}
+.lb__frame{flex:1 1 auto;min-width:0;min-height:0;height:100%;display:flex;align-items:center;justify-content:center}
+.lb__img{max-width:100%;max-height:100%;width:auto;height:auto;display:block;
+         background:var(--white);border-radius:var(--r);box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.lb__nav{background:none;border:1px solid var(--line-dark);border-radius:50%;color:var(--white);
+         width:46px;height:46px;display:grid;place-items:center;cursor:pointer;flex:none}
+.lb__nav[hidden]{display:none}
+.lb__nav:hover{border-color:var(--amber);color:var(--amber)}
+.lb__nav svg{width:16px;height:16px}
+.lb__cap{flex:none;text-align:center;color:var(--white);padding-top:.9rem;margin:0}
+.lb__cap b{display:block;font-family:var(--ff-display);font-variation-settings:'wdth' 112;font-size:1rem;font-weight:600}
+.lb__cap span{font-family:var(--ff-mono);font-size:.7rem;letter-spacing:.1em;color:var(--muted-on-dark)}
+body.lb-lock{overflow:hidden}
+
+/* ── Rakan ───────────────────────────────────────────────── */
+/* Logo rakan dinormalkan kepada kanvas 5:3 yang sama dengan luas dakwat yang sama —
+   jadi jubin tidak perlu padding tambahan. */
+.partners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;max-width:860px;margin-inline:auto}
+.partner{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.partner img{width:100%;height:auto;aspect-ratio:5/3;object-fit:contain;display:block}
+
+/* ── Pejabat HQ & cawangan ───────────────────────────────
+   Kad pejabat: peta Google di atas, alamat dan talian di bawah.
+   Tajuk didahulukan dalam markup supaya pembaca skrin membaca nama
+   cawangan sebelum peta; `order` sahaja yang menaikkan peta ke atas.
+   Iframe peta guna loading="lazy" — pelayar hanya menghubungi Google
+   apabila kad hampir masuk skrin, jadi tujuh peta tidak melambatkan
+   muat awal halaman. */
+.ofc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.2vw,1.5rem)}
+.ofc__card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+  padding:clamp(.75rem,1.5vw,1.25rem);
+  display:flex;flex-direction:column;overflow:hidden;transition:border-color .18s,transform .18s}
+.ofc__card:hover{border-color:var(--haram);transform:translateY(-3px)}
+.ofc__map{order:-1;position:relative;aspect-ratio:16/10;background:var(--limestone);
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.ofc__map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;
+  filter:grayscale(.4);transition:filter .25s}
+.ofc__card:hover .ofc__map iframe{filter:none}
+.ofc__body{padding:1.15rem;display:flex;flex-direction:column;flex:1}
+.ofc__kicker{font-family:var(--ff-mono);font-size:.62rem;font-weight:600;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--amber-deep);margin:0 0 .4rem}
+.ofc__card h3{font-family:var(--ff-display);font-variation-settings:'wdth' 112;font-weight:700;
+  font-size:1.02rem;line-height:1.28;letter-spacing:-.01em;margin:0 0 .5rem;color:var(--ink)}
+.ofc__addr{font-style:normal;font-size:.84rem;line-height:1.6;color:var(--muted);margin:0}
+.ofc__card .pcontact{margin-top:auto;padding-top:.9rem}
+.pcontact .pc--map{background:var(--limestone);border-color:var(--line);color:var(--muted)}
+.pcontact .pc--map:hover,.pcontact .pc--map:focus-visible{background:var(--haram);border-color:var(--haram);color:var(--white)}
+/* Ikon rangkaian sosial khusus cawangan (hanya cawangan yang ada akaun sendiri) */
+.ofc__soc{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.ofc__soc a{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--muted);
+  transition:background .18s,border-color .18s,color .18s}
+.ofc__soc svg{width:14px;height:14px;fill:currentColor;display:block}
+.ofc__soc a[data-net="fb"]:hover,.ofc__soc a[data-net="fb"]:focus-visible{background:#1877F2;border-color:#1877F2;color:var(--white)}
+.ofc__soc a[data-net="ig"]:hover,.ofc__soc a[data-net="ig"]:focus-visible{background:linear-gradient(45deg,#F9CE34,#EE2A7B 55%,#6228D7);border-color:#EE2A7B;color:var(--white)}
+.ofc__soc a[data-net="tt"]:hover,.ofc__soc a[data-net="tt"]:focus-visible{background:#000;border-color:#69C9D0;color:var(--white)}
+
+/* Kad ibu pejabat — merentang penuh, peta di sebelah kanan */
+.story__hq{margin-top:clamp(2rem,4vw,3rem)}
+.ofc__card--hq,.ofc__card--wide{grid-column:1/-1;display:grid;align-items:stretch;
+  gap:clamp(.75rem,1.5vw,1.25rem)}
+.ofc__card--hq{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ofc__card--wide{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr)}
+.ofc__card--hq .ofc__map,.ofc__card--wide .ofc__map{order:0;aspect-ratio:auto;min-height:300px}
+.ofc__map-open{position:absolute;z-index:1;top:10px;left:10px;display:inline-flex;align-items:center;gap:.4rem;
+  padding:.65rem .8rem;background:#fff;color:#1967d2;border:1px solid var(--line);border-radius:2px;
+  box-shadow:0 1px 4px rgba(0,0,0,.2);font:500 13px/1.2 Arial,sans-serif;text-decoration:none}
+.ofc__map-open:hover{background:#f5f8ff;color:#174ea6}
+.ofc__map-open:focus-visible{outline:3px solid var(--amber-deep);outline-offset:2px}
+.ofc__card--hq .ofc__body,.ofc__card--wide .ofc__body{padding:clamp(1.35rem,2.6vw,2.1rem)}
+.ofc__card--hq h3,.ofc__card--wide h3{font-size:clamp(1.15rem,1.9vw,1.45rem)}
+.ofc__card--wide h3{font-size:clamp(.95rem,1.3vw,1.18rem);line-height:1.3}
+.ofc__card--hq .ofc__addr,.ofc__card--wide .ofc__addr{font-size:.92rem}
+.ofc__card--hq:hover,.ofc__card--wide:hover{transform:none}
+.ofc__logo{width:clamp(92px,10.5vw,128px);height:auto;display:block;margin-bottom:.8rem}
+.ofc__shot{position:relative;margin:0;aspect-ratio:16/10;background:var(--limestone);
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.ofc__shot .lb-open{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.ofc__shot .lb-open:focus-visible{outline:3px solid var(--amber-deep);outline-offset:-3px}
+.ofc__shot img{transition:transform .3s}
+.ofc__shot .lb-open:hover img{transform:scale(1.04)}
+.ofc__card--wide .ofc__shot{aspect-ratio:auto;min-height:300px}
+.ofc__shot picture{display:block;width:100%;height:100%}
+.ofc__shot img{width:100%;height:100%;object-fit:cover;display:block}
+.ofc__card--wide h3+.ofc__trade{font-family:var(--ff-mono);font-size:.7rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--haram);margin:-.35rem 0 .6rem}
+.ofc__card--wide .ofc__body>.pcontact{margin-top:.95rem}
+.ofc__people{margin-top:auto;padding-top:.95rem}
+.ofc__people .ofc__kicker{margin-bottom:.5rem}
+.ofc__person+.ofc__person{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.ofc__person b{display:block;font-size:.86rem;font-weight:600;line-height:1.5;color:var(--ink)}
+.ofc__card .ofc__person .pcontact{margin-top:.35rem;padding-top:0}
+/* Tiga lajur hanya apabila lajur foto cukup lebar untuk papan tanda */
+@media(max-width:1100px){
+  .ofc__card--wide{grid-template-columns:1fr}
+  .ofc__card--wide .ofc__shot{order:-2;aspect-ratio:16/10;min-height:0}
+  .ofc__card--wide .ofc__map{order:-1;aspect-ratio:16/10;min-height:0}
+}
+@media(max-width:960px){
+  .ofc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ofc__card--hq{grid-template-columns:1fr}
+  .ofc__card--hq .ofc__map{order:-1;aspect-ratio:16/9;min-height:0}
+}
+@media(max-width:640px){
+  .ofc{grid-template-columns:1fr}
+}
+
+/* ── Hero bergambar: pejabat KRS Travel sebagai latar ──────
+   Tudung menegak kerana kandungan seksyen ini rata tengah.
+   object-position 20% mengekalkan papan tanda penuh dalam bingkai
+   apabila jalur hero dipotong daripada foto 4:3. */
+.sec--hero{position:relative;isolation:isolate;overflow:hidden;background:var(--paper)}
+.sec__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center 20%;z-index:-2}
+/* Papan tanda merah di belakang menembusi teks badan. Kaburkan sedikit
+   dan turunkan kesaturasian supaya foto kekal dikenali tetapi hurufnya
+   tidak lagi bersaing dengan kandungan. scale() menutup tepi lembut
+   yang ditinggalkan oleh blur. */
+.sec--hero .sec__bg{filter:blur(3px) saturate(.72);transform:scale(1.06)}
+.sec--hero::before{content:'';position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(251,249,244,.70) 0%,rgba(251,249,244,.86) 42%,
+    rgba(251,249,244,.86) 66%,rgba(251,249,244,.74) 100%)}
+.sec--hero .wrap{padding-block:clamp(1.6rem,4vw,3rem)}
+/* --muted terlalu cerah di atas foto yang dibasuh */
+.sec--hero .lede{color:var(--ink)}
+.sec--hero .ribbon span{color:var(--ink)}
+/* Hijau --haram hanya ~3.3:1 di atas foto yang kini lebih jelas — guna
+   hijau lebih pekat supaya aksen kekal dan kontras lulus AA. */
+.sec--hero .ribbon b{color:#0A3A2C}
+.sec--hero .ribbon{border-block-color:rgba(14,28,34,.28)}
+.sec--hero .ribbon span{border-right-color:rgba(14,28,34,.28)}
+
+/* ── Jalur nav di bawah hero: media · galeri foto · galeri video ──
+   Bahasa pil sama seperti .ytab dalam haji.html (mono, huruf besar,
+   pil putih di atas jalur batu kapur, hijau + garis amber apabila
+   aktif). Ini PAUTAN ke halaman lain, bukan tablist WAI-ARIA — jadi
+   <nav> dengan <a>, dan aria-current="page" menanda halaman semasa. */
+.ptabs{background:var(--limestone);border-bottom:1px solid var(--line)}
+.ptabs__list{display:flex;flex-wrap:wrap;gap:.45rem;padding-block:.85rem}
+.ptab{text-decoration:none;background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+  padding:.66rem .95rem;display:inline-flex;align-items:center;gap:.5rem;
+  font-family:var(--ff-mono);font-size:.72rem;font-weight:500;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);
+  transition:color .18s,background .18s,border-color .18s,transform .18s}
+.ptab:hover{color:var(--ink);border-color:var(--haram);transform:translateY(-1px)}
+.ptab:focus-visible{outline:2px solid var(--amber-deep);outline-offset:2px}
+.ptab[aria-current="page"]{background:var(--haram);border-color:var(--haram);color:var(--white);transform:none;
+  box-shadow:inset 0 -3px 0 var(--amber)}
+@media(max-width:560px){
+  /* Tiga tab sama lebar dalam satu baris, teks dipusatkan */
+  .ptabs__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
+  .ptab{justify-content:center;padding:.6rem .35rem;font-size:.63rem;letter-spacing:.04em;text-align:center}
+}
+
+/* ── Media arus perdana ── */
+/* Selebar .mgrid di bawahnya — tiada had 960px, supaya tepi video
+   sejajar dengan tepi grid liputan */
+/* Teks hanya untuk pembaca skrin (dipakai oleh cip "Tonton di YouTube") */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.media__hero{margin:0 0 clamp(1.5rem,3vw,2.25rem)}
+.media__hero .ph{aspect-ratio:16/9;font-size:.78rem}
+.media__hero .ph b{font-size:1.05rem}
+.media__hero-embed{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);
+                   border-radius:var(--r);background:var(--ink-2)}
+/* ── Grid mozek liputan media ───────────────────────────────
+   Jubin bergambar penuh dengan tajuk bertindih di atas foto.
+   Satu jubin besar (2 lajur × 2 baris), selebihnya jubin kecil segi empat
+   sama; jubin terakhir merentang penuh supaya baris akhir tidak tirus. */
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;grid-auto-flow:dense}
+.mcard{position:relative;aspect-ratio:1;background:var(--ink);border:1px solid var(--line);
+       border-radius:var(--r);overflow:hidden}
+.mcard__hit{display:block;width:100%;height:100%;padding:0;margin:0;border:0;background:none;
+            color:var(--white);text-align:left;cursor:pointer;font:inherit}
+.mcard__img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block;
+            transition:transform .5s ease}
+.mcard__hit:hover .mcard__img,
+.mcard__hit:focus-visible .mcard__img{transform:scale(1.035)}
+/* Tirai gelap supaya teks putih kekal terbaca di atas mana-mana foto */
+.mcard__scrim{position:absolute;inset:0;pointer-events:none;
+              background:linear-gradient(to top,
+                rgba(6,18,22,.92) 0%, rgba(6,18,22,.78) 22%,
+                rgba(6,18,22,.34) 48%, rgba(6,18,22,.06) 72%, rgba(6,18,22,0) 100%)}
+.mcard__cap{position:absolute;left:0;right:0;bottom:0;display:block;
+            padding:1rem .95rem 1.05rem;pointer-events:none}
+.mcard__kicker{display:block;font-family:var(--ff-mono);font-size:.6rem;letter-spacing:.16em;
+               text-transform:uppercase;color:var(--amber);margin:0 0 .35rem}
+.mcard__title{font-family:var(--ff-display);font-variation-settings:'wdth' 108;font-weight:700;
+              font-size:1.02rem;line-height:1.25;margin:0 0 .4rem;color:var(--white);
+              text-wrap:balance;text-shadow:0 1px 12px rgba(6,18,22,.5)}
+.mcard__meta{display:block;font-family:var(--ff-mono);font-size:.62rem;letter-spacing:.05em;
+             color:var(--muted-on-dark);margin:0}
+.mcard__excerpt{display:none;margin:0 0 .45rem}   /* kekal dalam HTML untuk carian, tidak dipapar pada jubin kecil */
+/* Lencana main untuk jubin video */
+.mcard__play{position:absolute;top:.85rem;left:.9rem;width:42px;height:42px;border-radius:50%;
+             display:grid;place-items:center;color:var(--white);pointer-events:none;
+             background:rgba(6,18,22,.55);border:1px solid rgba(255,255,255,.55);
+             backdrop-filter:blur(2px);transition:background .25s ease,transform .25s ease}
+.mcard__play svg{width:22px;height:22px}
+.mcard__hit:hover .mcard__play{background:var(--maroon);transform:scale(1.06)}
+/* Iframe menggantikan poster selepas diklik */
+.mcard__embed{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--ink-2)}
+
+/* Jubin besar */
+.mcard--lead{grid-column:span 2;grid-row:span 2;border-color:var(--amber)}
+.mcard--lead .mcard__img{object-position:50% 24%}
+.mcard--lead .mcard__cap{padding:clamp(1.1rem,2.2vw,1.8rem)}
+.mcard--lead .mcard__kicker{font-size:.7rem;margin-bottom:.5rem}
+.mcard--lead .mcard__title{font-size:clamp(1.35rem,2.5vw,2.1rem);line-height:1.18;margin-bottom:.6rem}
+.mcard--lead .mcard__excerpt{display:block;color:rgba(255,255,255,.9);
+                             font-size:clamp(.92rem,1.25vw,1.08rem);line-height:1.6;
+                             margin:0 0 .7rem;max-width:34em}
+.mcard--lead .mcard__meta{font-size:.7rem}
+/* Tirai jubin besar dihadkan pada jalur kapsyen sahaja — foto CEO berlatar
+   putih, jadi tirai yang panjang menggelapkan mukanya. Pudar habis pada 60%. */
+.mcard--lead .mcard__scrim{background:linear-gradient(to top,
+   rgba(6,18,22,.94) 0%, rgba(6,18,22,.90) 18%, rgba(6,18,22,.72) 30%,
+   rgba(6,18,22,.30) 40%, rgba(6,18,22,.06) 50%, rgba(6,18,22,0) 60%)}
+
+/* Jubin terakhir — merentang penuh, lebih rendah */
+.mcard--wide{grid-column:1/-1;aspect-ratio:3/1}
+.mcard--wide .mcard__cap{max-width:min(46ch,70%)}
+.mcard--wide .mcard__title{font-size:1.2rem}
+
+.mlogos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.75rem;margin-top:clamp(1.75rem,3vw,2.5rem)}
+.mlogos .ph{aspect-ratio:3/2;font-size:.58rem;padding:.5rem}
+.mlogo{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mlogo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;display:block;padding:.6rem}
+@media(max-width:900px){
+  /* 2 lajur: jubin besar 2×2, enam jubin kecil mengisi tiga baris penuh */
+  .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mlogos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .mcard--wide{grid-column:auto;aspect-ratio:1;min-height:0}
+  .mcard--wide .mcard__cap{max-width:none}
+  .mcard--wide .mcard__title{font-size:1.02rem}
+}
+
+/* ── CTA ─────────────────────────────────────────────────── */
+.cta{text-align:center}
+.cta__row{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.9rem}
+
+/* ── Footer ──────────────────────────────────────────────── */
+.foot{background:var(--paper);color:var(--muted);border-top:1px solid var(--line);font-size:.86rem}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--amber-deep)}
+.foot__main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem;padding-block:clamp(2.5rem,5vw,3.5rem)}
+.foot__brand{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1.1rem}
+.foot__logo{height:52px;width:auto;display:block}
+.foot__brand strong{font-family:var(--ff-display);font-variation-settings:'wdth' 120;font-size:1.05rem;color:var(--ink)}
+.foot address{font-style:normal;line-height:1.7;margin:0}
+.foot__co{color:var(--ink);font-weight:600;margin-bottom:.35rem;display:block}
+.foot h4{font-family:var(--ff-mono);font-size:.66rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--ink);margin:0 0 .5rem}
+.foot__sub{margin-bottom:1rem}
+.social{display:grid;grid-template-columns:repeat(3,max-content);align-items:center;gap:1.15rem 1.6rem}
+.social a{display:inline-flex;align-items:center;justify-self:start;color:var(--muted);font-size:.9rem;position:relative;cursor:pointer;transform:scale(1);transform-origin:center center;transition:transform .26s cubic-bezier(.22,.61,.36,1);will-change:transform}
+/* Logotaip rasmi setiap platform (PNG putih tulen dalam images/logo/social/).
+   Keadaan rehat: artwork ditapis jadi satu warna supaya footer kekal tenang.
+   Bila dihover: lapisan ::after bertopeng logotaip yang sama memudar masuk
+   dalam warna rasmi jenama — fail dan warna ditetapkan per pautan di bawah. */
+.social img{height:23px;width:auto;display:block;filter:brightness(0);opacity:.62;transition:opacity .18s ease}
+.social a[href*="facebook"]{--brand:#1877f2;--icon:url(images/logo/social/facebook.png)}
+.social a[href*="instagram"]{--brand:linear-gradient(45deg,#f58529,#dd2a7b 45%,#8134af 70%,#515bd4);--icon:url(images/logo/social/instagram.png)}
+.social a[href*="tiktok"]{--brand:#000;--icon:url(images/logo/social/tiktok.png)}
+.social a[href*="youtube"]{--brand:#f00;--icon:url(images/logo/social/youtube.png)}
+.social a[href*="wa.me"]{--brand:#25d366;--icon:url(images/logo/social/whatsapp.png)}
+.social a:hover img,.social a:focus-visible img{opacity:1}
+@supports((-webkit-mask-image:none) or (mask-image:none)){
+  .social a::after{content:"";position:absolute;inset:0;background:var(--brand);-webkit-mask:var(--icon) no-repeat center/contain;mask:var(--icon) no-repeat center/contain;opacity:0;transition:opacity .18s ease;pointer-events:none}
+  .social a:hover img,.social a:focus-visible img{opacity:0}
+  .social a:hover::after,.social a:focus-visible::after{opacity:1}
+  /* Jalur sian/magenta yang menjadi tanda logotaip TikTok. */
+  .social a[href*="tiktok"]:hover,.social a[href*="tiktok"]:focus-visible{filter:drop-shadow(-1px -1px 0 #25f4ee) drop-shadow(1px 1px 0 #fe2c55)}
+}
+@media(hover:hover){
+  .social a:hover{z-index:2;transform:scale(1.5)}
+}
+.social a:focus-visible{z-index:2;transform:scale(1.5)}
+@media(max-width:420px){.social img{height:20px}}
+
+.foot__legal{border-top:1px solid var(--line);padding-block:1.4rem;font-size:.77rem;line-height:1.7;max-width:110ch}
+.foot__legal a{color:var(--ink);border-bottom:1px solid var(--line)}
+.foot__legal a:hover{color:var(--amber-deep);border-color:var(--amber-deep)}
+
+.fab{position:fixed;right:1rem;bottom:1rem;z-index:80;display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.1rem;background:var(--haram);color:var(--white);text-decoration:none;border-radius:100px;font-weight:600;font-size:.86rem;box-shadow:0 8px 26px rgba(14,28,34,.28)}
+.fab:hover{background:var(--haram-lift)}
+.fab svg{width:18px;height:18px}
+
+/* ── Responsif ───────────────────────────────────────────── */
+@media(max-width:1080px){
+  .pgrid,.pstrip__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quad{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .certs{grid-template-columns:repeat(4,minmax(0,1fr));max-width:880px}
+}
+@media(max-width:960px){
+  .story,.ceo{grid-template-columns:1fr}
+  .story__media{position:static;max-width:560px}
+  .ceo__media{width:200px;margin-inline:auto}
+  .trio{grid-template-columns:1fr;gap:2.5rem}
+  .team{grid-template-columns:1fr;gap:2.5rem}
+  .person__media{max-width:240px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot__main{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .nav{display:none}
+  .burger{display:block}
+  .certs{grid-template-columns:repeat(3,minmax(0,1fr));max-width:620px}
+  .head .btn{display:none}
+  .nav.is-open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.7rem 0 1.2rem;gap:0;max-height:76vh;overflow:auto}
+  .nav.is-open .nav__link{padding:.75rem var(--pad);font-size:.98rem;justify-content:space-between;width:100%;border-radius:0}
+  .nav.is-open .panel{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;width:auto;display:none}
+  .nav.is-open .panel[data-open="true"]{display:block}
+  .nav.is-open .panel__inner{padding:.3rem var(--pad) 1.1rem}
+  .nav.is-open .pgrid,.nav.is-open .pstrip__grid{grid-template-columns:1fr;gap:.15rem}
+  .nav.is-open .pitem p{display:none}
+  .nav.is-open .pitem{padding:.6rem .3rem;margin:0}
+  .nav.is-open .pstrip{margin-top:1rem;padding-top:.9rem}
+  .nav.is-open .nav__group{display:block;width:100%;position:static}
+  .nav.is-open .panel--sm{top:auto;left:auto;right:auto;width:auto;border:none;border-radius:0}
+}
+@media(max-width:640px){
+  .quad{grid-template-columns:1fr}
+  .certs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+  .partners{grid-template-columns:1fr;max-width:320px}
+  .mgrid{grid-template-columns:1fr}
+  .mcard{aspect-ratio:4/3}
+  .mcard--lead{grid-column:auto;grid-row:auto;aspect-ratio:4/5}
+  .mcard--lead .mcard__title{font-size:1.45rem}
+  .mcard--wide{aspect-ratio:4/3}
+  .mlogos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lb__nav{width:38px;height:38px}
+  .lb__stage{gap:.35rem}
+  .ribbon span{border-right:none;padding-inline:.6rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+
+.nav__link[aria-current="page"]{color:var(--haram);box-shadow:inset 0 -2px 0 var(--amber)}
+.pitem[aria-current="page"]{background:var(--limestone)}
+.pitem[aria-current="page"] h3{color:var(--haram)}
+.ext{font-size:.78em;color:var(--amber-deep);opacity:.75;font-weight:400}
+
+/* ── CTA akhir halaman (sitewide) ─────────────────────────── */
+.sec--cta{background:var(--paper);border-top:1px solid var(--line)}
+.cta{text-align:center;background:var(--white);border:1px solid var(--line);border-radius:var(--r);
+  padding:clamp(1.9rem,4.5vw,3.1rem) clamp(1.25rem,4vw,2.5rem);box-shadow:0 12px 34px rgba(14,28,34,.07)}
+/* Buang had 26ch/60ch: tajuk & perenggan mengisi penuh lebar dalam kad,
+   jadi tepinya sebaris dengan kad itu sendiri. Had 26ch dulu memaksa tajuk
+   pecah awal kerana `ch` tidak mengira letter-spacing tajuk.            */
+.cta h2{max-width:none;margin:0 auto;color:var(--ink);text-wrap:balance}
+.cta__lede{color:var(--muted);max-width:none;margin:1rem auto 0;font-size:clamp(.95rem,1.2vw,1.05rem);line-height:1.65;
+  text-align:justify;text-align-last:center}
+/* Skrin kecil: terlalu sedikit perkataan sebaris untuk dirata */
+@media(max-width:47.99em){.cta__lede{text-align:center}}
+.cta__row{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.9rem}
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn--ghost:hover{border-color:var(--haram);color:var(--haram)}
+.btn--wa{background:#25D366;border-color:#25D366;color:#0B2E1B}
+.btn--wa:hover{background:#1EBE5B;border-color:#1EBE5B;color:var(--white)}
+.btn--wa svg{width:17px;height:17px;flex:none}
+@media(max-width:640px){.cta__row .btn{width:100%;justify-content:center}}
+
+/* ── Rakan & pengiktirafan ───────────────────────────────── */
+.rakan{border-top:1px solid var(--line);background:var(--white);padding:2.7rem 0 2.9rem;overflow:hidden}
+.rakan__label{font-family:var(--ff-mono);font-size:.67rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);text-align:center;margin:0 0 1.9rem}
+.rakan__band{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:1.9rem 1.25rem;margin:0;padding:0;list-style:none}
+.rakan__band li{display:flex;align-items:center;justify-content:center;width:100%;position:relative}
+.rakan__band img{display:block;height:46px;width:auto;max-width:100%;object-fit:contain;filter:grayscale(1);opacity:.75;transform:scale(1);transform-origin:center center;transition:filter .22s ease,opacity .22s ease,transform .26s cubic-bezier(.22,.61,.36,1);will-change:transform}
+@media(hover:hover){
+  .rakan__band li:hover{z-index:2}
+  .rakan__band li:hover img{filter:none;opacity:1;transform:scale(2)}
+}
+@media(max-width:1080px){.rakan__band{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:860px){.rakan{padding:2.1rem 0 2.3rem}.rakan__band{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 1rem}.rakan__band img{height:38px}}
+@media(max-width:560px){.rakan__band{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.35rem .9rem}.rakan__band img{height:30px}}
+.profile-section{padding-block:clamp(2rem,4vw,3.5rem)}
+.profile-section h3{font-family:var(--ff-display);font-size:clamp(1.8rem,3.4vw,3rem);line-height:1.15;margin:0 0 1.25rem;font-weight:700;letter-spacing:-.02em}
+.profile-section__description{max-width:none;color:var(--muted);font-size:1.1rem;margin:0;line-height:1.6}
+.profile-download{display:flex;align-items:center;gap:1.5rem;background:var(--maroon);color:var(--white);padding:2rem;margin-top:2rem;text-decoration:none;border:2px solid transparent;transition:background .15s,border-color .15s}
+.profile-download:hover{background:var(--maroon-deep);border-color:#ffce32}
+.profile-download:focus-visible{outline:3px solid var(--maroon);outline-offset:4px}
+.profile-download__icon{width:48px;height:48px;flex:0 0 48px;color:#ffce32}
+.profile-download__text{min-width:0}
+.profile-download strong{display:block;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.3;font-weight:700}
+.profile-download small{display:block;margin-top:.6rem;font-size:1rem;color:#f1dfe2}
+.profile-download__arrow{width:30px;height:30px;flex:0 0 30px;margin-left:auto;color:#ffce32}
+@media(max-width:600px){.profile-download{padding:1.3rem 1rem;gap:1rem}.profile-download__icon{width:36px;height:36px;flex-basis:36px}.profile-download__arrow{width:24px;height:24px;flex-basis:24px}.profile-download small{font-size:.85rem}}
+
+/* ── Cip "Tonton di YouTube" pada setiap kad video ──────────
+   YouTube kadangkala membalas embed dengan tapisan "Sign in to
+   confirm you're not a bot". Keputusan itu dibuat di pihak YouTube
+   mengikut sesi/kuki penonton (pelayar yang menyekat kuki pihak
+   ketiga paling kerap terkena) — bukan oleh laman ini. Cip ini
+   kekal di atas iframe supaya penonton yang terkena tapisan itu
+   masih boleh menonton dengan satu klik. */
+.ythost{position:relative}
+.ytesc{position:absolute;top:.55rem;right:.55rem;z-index:6;text-decoration:none;
+  display:inline-flex;align-items:center;gap:.32rem;padding:.32rem .54rem;border-radius:999px;
+  background:rgba(14,28,34,.82);border:1px solid rgba(255,255,255,.3);color:#fff;
+  font-family:var(--ff-mono);font-size:.55rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  transition:background .18s,border-color .18s}
+.ytesc:hover{background:#FF0000;border-color:#FF0000}
+.ytesc:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.ytesc svg{width:12px;height:12px;fill:currentColor;flex:none}
+
+/* ── Fasad video YouTube (poster → klik → pemain) ───────────
+   Iframe hanya wujud selepas klik, jadi YouTube tidak dihubungi
+   (dan tiada kuki ditetapkan) semasa halaman dibuka. */
+.ytfac{position:relative;display:block;width:100%;height:100%;margin:0;padding:0;border:0;
+  background:var(--ink-2);cursor:pointer;overflow:hidden;border-radius:var(--r)}
+.ytfac__poster{display:block;width:100%;height:100%;object-fit:cover;
+  transition:transform .35s ease,filter .35s ease}
+.ytfac:hover .ytfac__poster{transform:scale(1.03);filter:brightness(.85)}
+.ytfac:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.ytfac:hover .ytfac__poster{transform:none}}
+.ytfac__play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:62px;height:62px;display:inline-flex;align-items:center;justify-content:center;
+  border-radius:50%;background:rgba(14,28,34,.66);border:1px solid rgba(255,255,255,.34);color:#fff;
+  transition:background .18s,transform .18s}
+.ytfac__play svg{width:26px;height:26px;margin-left:2px}
+.ytfac:hover .ytfac__play{background:var(--haram);transform:translate(-50%,-50%) scale(1.08)}
+.media__hero .ytfac{aspect-ratio:16/9;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#kandungan">Langkau ke kandungan</a>
+
+<!-- ══ BAR UTILITI ═════════════════════════════════════════ -->
+<div class="util">
+  <div class="wrap">
+    <span class="util__motto">Kepuasan Anda Matlamat Kami</span>
+    <div class="util__right">
+      <a class="util__tel" href="tel:+6067613666">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        06-761 3666
+      </a>
+      <span class="util__count" id="util-count" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M1.5 12S5.2 5.5 12 5.5 22.5 12 22.5 12 18.8 18.5 12 18.5 1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+        <strong id="util-count-num">0</strong> pelawat
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HEADER ══════════════════════════════════════════════ -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="images/logo/krs-travel-mark.webp" width="830" height="475" loading="eager" decoding="async" alt="KRS Travel Sdn Bhd">
+      <span class="brand__txt"><strong>Umrah &amp; Haji</strong><small>Sejak 1999</small></span>
+    </a>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Buka menu"><span></span><span></span><span></span></button>
+
+    <nav class="nav" id="nav" aria-label="Navigasi utama">
+      <button class="nav__link" id="btn-produk" aria-expanded="false" aria-controls="panel-produk">
+        Perkhidmatan Kami
+        <svg class="chev" viewBox="0 0 12 7" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <div class="nav__group">
+        <button class="nav__link" id="btn-ejen" aria-expanded="false" aria-controls="panel-ejen">
+          Ejen
+          <svg class="chev" viewBox="0 0 12 7" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+
+        <!-- ══ PANEL: EJEN ══ -->
+        <div class="panel panel--sm" id="panel-ejen" data-open="false" role="region" aria-labelledby="btn-ejen">
+          <div class="panel__inner">
+            <div class="pgrid">
+
+              <a class="pitem" href="ejen-krs.html">
+                <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.2" cy="7.4" r="3.9"/><path d="M2 21.4c0-4 3.2-7.2 7.2-7.2s7.2 3.2 7.2 7.2Z"/><circle class="gd" cx="18.4" cy="8" r="4.6"/><path d="M17.6 5.4h1.6v5.2h-1.6Z"/><path d="M15.8 7.2h5.2v1.6h-5.2Z"/></svg>
+                <div><h3>Jadi Ejen KRS</h3><p>Sertai rangkaian ejen kami dan jana pendapatan bersama KRS Travel.</p></div>
+              </a>
+
+              <a class="pitem" href="ejen-krs.html">
+                <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8a7.6 7.6 0 0 0-7.6 7.6c0 5.9 7.6 12.6 7.6 12.6s7.6-6.7 7.6-12.6A7.6 7.6 0 0 0 12 1.8Z"/><circle class="gd" cx="12" cy="9.4" r="3.1"/></svg>
+                <div><h3>Cari Ejen Berdekatan</h3><p>Berurusan bersemuka dengan ejen KRS di kawasan anda.</p></div>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="nav__link" href="tentang-kami.html" aria-current="page">Tentang Kami</a>
+      <a class="nav__link" href="soalan-lazim.html">FAQ</a>
+
+      <!-- ══ PANEL: PRODUK ══ -->
+      <div class="panel" id="panel-produk" data-open="false" role="region" aria-labelledby="btn-produk">
+        <div class="panel__inner">
+
+          <p class="panel__eyebrow">Perjalanan &amp; Ibadah</p>
+          <div class="pgrid">
+            <a class="pitem" href="umrah.html">
+              <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><path class="g2" d="M12 2.2 21.4 6 12 9.8 2.6 6Z"/><path d="M2.6 6 12 9.8v11.9L2.6 17.9Z"/><path d="M21.4 6 12 9.8v11.9L21.4 17.9Z" opacity=".82"/><path class="gd" d="M2.6 10.5 12 14.3v2.3L2.6 12.8Z"/><path class="gd" d="M21.4 10.5 12 14.3v2.3l9.4-3.8Z"/></svg>
+              <div><h3>Umrah</h3><p>Pakej umrah penerbangan terus dengan hotel berdekatan Haramain dan bimbingan mutawwif berpengalaman.</p></div>
+            </a>
+            <a class="pitem" href="haji.html">
+              <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18 6.5 9 11 18Z"/><path class="g2" d="M13 18 17.5 9 22 18Z"/><path class="gd" d="M2 18h20v2.5H2Z"/></svg>
+              <div><h3>Haji</h3><p>Pakej haji di bawah lesen Pengelola Jemaah Haji (PJH), dibimbing ustaz dan pakar rujuk.</p></div>
+            </a>
+            <a class="pitem" href="pelancongan.html">
+              <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path class="gd" d="M2 11.1h20v1.8H2Z"/><ellipse class="gs" cx="12" cy="12" rx="4.5" ry="9.4"/></svg>
+              <div><h3>Pelancongan</h3><p>Pakej pelancongan mesra Muslim dalam dan luar negara untuk keluarga, sekolah dan syarikat.</p></div>
+            </a>
+            <a class="pitem" href="ticketing.html">
+              <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(13 8.6) rotate(32) scale(0.68) translate(-12 -12)"><path d="M12 1.8c1.15 0 2.1 1.9 2.1 4.2v2.9l7.6 4.5v2.6l-7.6-2.3v4.4l2.6 1.9v1.8L12 20.9l-4.7 1.2v-1.8l2.6-1.9v-4.4L2.3 16v-2.6l7.6-4.5V6c0-2.3.95-4.2 2.1-4.2Z"/></g><path class="gd" d="M2 20.2h16.5v2.3H2Z"/></svg>
+              <div><h3>Ticketing</h3><p>Tempahan tiket penerbangan domestik dan antarabangsa melalui agensi ahli IATA.</p></div>
+            </a>
+            <a class="pitem" href="kempen/pembiayaan-umrah-maybank.html">
+              <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22.6 7.4v2.2H1.4V7.4Z"/><path class="gd" d="M3.6 11.2h2.7v6.9H3.6Zm4.3 0h2.7v6.9H7.9Zm4.3 0h2.7v6.9h-2.7Zm4.3 0h2.7v6.9h-2.7Z"/><path d="M1.4 19.6h21.2v2.4H1.4Z"/></svg>
+              <div><h3>Pembiayaan Umrah Maybank</h3><p>Kelayakan, kelebihan dan panduan permohonan pembiayaan umrah Maybank Islamic.</p></div>
+            </a>
+            <a class="pitem" href="visa.html">
+              <svg class="pitem__ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.2"/><circle class="gd" cx="12" cy="9.6" r="3.2"/><path class="gd" d="M8.4 15.6h7.2v1.8H8.4Z"/></svg>
+              <div><h3>Visa</h3><p>Pengurusan permohonan visa umrah, pelancongan dan perniagaan untuk individu dan rombongan.</p></div>
+            </a>
+            <a class="pmore" href="umrah.html">Semua pakej &amp; harga</a>
+          </div>
+
+          <div class="pstrip">
+            <p class="panel__eyebrow">KRS Group</p>
+            <div class="pstrip__grid">
+              <div class="pitem pitem--group">
+                <a href="https://www.facebook.com/dewanperdanakrsn9" target="_blank" rel="noopener noreferrer" aria-label="Dewan Perdana KRS — buka Facebook dalam tab baharu"><img class="pitem__logo" src="images/logo/dewan-perdana-krs.webp" width="520" height="470" loading="lazy" decoding="async" alt="Logo Dewan Perdana KRS"></a>
+                <div>
+                  <a class="pitem__title" href="https://www.facebook.com/dewanperdanakrsn9" target="_blank" rel="noopener noreferrer"><h3>Dewan Perdana KRS <span class="ext" aria-hidden="true">↗</span></h3></a>
+                  <p>Ruang dewan untuk majlis perkahwinan, seminar dan program korporat.<span class="sr">— buka Facebook dalam tab baharu</span></p>
+                  <div class="pcontact">
+                    <a class="pc--wa" href="https://wa.me/60127094569" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Dewan Perdana KRS di 012-709 4569"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>012-709 4569</a>
+                    <a href="tel:+6067673434" aria-label="Telefon pejabat Dewan Perdana KRS di 06-767 3434"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>06-767 3434</a>
+                  </div>
+                </div>
+              </div>
+              <div class="pitem pitem--group">
+                <a href="https://maps.app.goo.gl/Vf8TVjfd41Wwr2iu7" target="_blank" rel="noopener noreferrer" aria-label="KRS Agro Tech — buka Google Maps dalam tab baharu"><img class="pitem__logo" src="images/logo/krs-agro-tech.webp" width="319" height="340" loading="lazy" decoding="async" alt="Logo KRS Agro Tech Sdn Bhd"></a>
+                <div>
+                  <a class="pitem__title" href="https://maps.app.goo.gl/Vf8TVjfd41Wwr2iu7" target="_blank" rel="noopener noreferrer"><h3>KRS Agro Tech <span class="ext" aria-hidden="true">↗</span></h3></a>
+                  <p>Projek pertanian dan teknologi agro di bawah kumpulan KRS.<span class="sr">— buka Google Maps dalam tab baharu</span></p>
+                  <div class="pcontact">
+                    <a class="pc--wa" href="https://wa.me/60127448055" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Agro Tech di 012-744 8055"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>012-744 8055</a>
+                    <a href="tel:+60177448155" aria-label="Telefon KRS Agro Tech di 017-744 8155"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>017-744 8155</a>
+                  </div>
+                </div>
+              </div>
+              <div class="pitem pitem--group">
+                <a href="https://maps.app.goo.gl/RTTF8JhdNqF7uSKd7" target="_blank" rel="noopener noreferrer" aria-label="KRS Guest House — buka Google Maps dalam tab baharu"><img class="pitem__logo" src="images/logo/krs-guest-house.webp" width="480" height="430" loading="lazy" decoding="async" alt="Logo KRS Guest House"></a>
+                <div>
+                  <a class="pitem__title" href="https://maps.app.goo.gl/RTTF8JhdNqF7uSKd7" target="_blank" rel="noopener noreferrer"><h3>KRS Guest House <span class="ext" aria-hidden="true">↗</span></h3></a>
+                  <p>Penginapan yang selesa untuk keluarga dan rombongan.<span class="sr">— buka Google Maps dalam tab baharu</span></p>
+                  <div class="pcontact">
+                    <a class="pc--wa" href="https://wa.me/60127094571" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Guest House di 012-709 4571"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>012-709 4571</a>
+                    <a href="tel:+60127094571" aria-label="Telefon KRS Guest House di 012-709 4571"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>012-709 4571</a>
+                  </div>
+                </div>
+              </div>
+              <div class="pitem pitem--group">
+                <a href="https://maps.app.goo.gl/MAGRWtALSJADbQTQ7" target="_blank" rel="noopener noreferrer" aria-label="Villa Merbah &amp; Cabin — buka Google Maps dalam tab baharu"><img class="pitem__logo" src="images/logo/merbah-villa-cabin.webp" width="384" height="424" loading="lazy" decoding="async" alt="Logo Villa Merbah"></a>
+                <div>
+                  <a class="pitem__title" href="https://maps.app.goo.gl/MAGRWtALSJADbQTQ7" target="_blank" rel="noopener noreferrer"><h3>Villa Merbah &amp; Cabin <span class="ext" aria-hidden="true">↗</span></h3></a>
+                  <p>Vila dan kabin percutian untuk keluarga dan retreat berkumpulan.<span class="sr">— buka Google Maps dalam tab baharu</span></p>
+                  <div class="pcontact">
+                    <a class="pc--wa" href="https://wa.me/60196398157" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Villa Merbah &amp; Cabin di 019-639 8157"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>019-639 8157</a>
+                    <a href="tel:+60196398157" aria-label="Telefon Villa Merbah &amp; Cabin di 019-639 8157"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>019-639 8157</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ══ PANEL: EJEN ══ -->
+          </nav>
+
+    <a class="btn btn--primary btn--sm" href="https://wa.me/60102790458">Tempah Sekarang</a>
+  </div>
+</header>
+
+<main id="kandungan">
+
+<!-- ══ 01 · MENGENAI KAMI ══════════════════════════════ -->
+<section class="sec sec--hero">
+  <img class="sec__bg" src="images/tentang/krstravel-hq.webp" width="1800" height="1350"
+       fetchpriority="high" decoding="async" alt="">
+  <div class="wrap centered">
+    <h1 class="dh dh--xl">Mengenai Kami</h1>
+    <p class="lede lede--flush" style="margin-top:2rem">
+      KRS Travel Sdn Bhd ialah syarikat milik penuh Bumiputera yang ditubuhkan pada 12 Februari 1999.
+      Selama hampir 30 tahun kami membawa jemaah dari seluruh Malaysia menunaikan Umrah dan Haji — lebih
+      217,000 orang setakat ini — dengan bimbingan profesional, penginapan yang dekat dengan Haramain,
+      dan layanan yang menjadikan perjalanan itu bermakna.
+    </p>
+
+    <!-- SIGNATURE: reben lesen — kelayakan yang boleh disemak ialah identiti syarikat ini -->
+    <div class="ribbon">
+      <span>SSM <b>477239-X</b></span>
+      <span>MOTAC <b>KPK/LKU 3590</b></span>
+      <span>Pengelola Jemaah Haji <b>PJH</b></span>
+      <span><b>MOF</b></span>
+      <span><b>IATA</b></span>
+      <span><b>BUMITRA</b></span>
+      <span><b>PAPUH</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ JALUR NAV: MEDIA · GALERI ═══════════════════════ -->
+<nav class="ptabs" aria-label="Media dan galeri KRS Travel">
+  <div class="wrap ptabs__list">
+    <a class="ptab" href="testimoni-jemaah-krs.html">Testimoni Jemaah KRS</a>
+    <a class="ptab" href="galeri-foto.html">Galeri Foto</a>
+    <a class="ptab" href="galeri-video.html">Galeri Video</a>
+  </div>
+</nav>
+
+<!-- ══ 02 · KISAH KAMI ═════════════════════════════════ -->
+<section class="sec sec--stone" id="kisah-kami">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Kisah Kami</h2>
+    </div>
+
+    <div class="story">
+      <figure style="margin:0">
+        <div class="story__media">
+          <img src="images/tentang/pejabat-krs-group.webp" width="942" height="707" loading="lazy" decoding="async"
+               alt="Bangunan ibu pejabat KRS Group di Seremban dengan papan tanda KRS Travel Sdn. Bhd., agensi pengembaraan umrah">
+        </div>
+        <figcaption class="story__cap">Ibu pejabat KRS Group · Seremban, Negeri Sembilan</figcaption>
+      </figure>
+      <div class="story__body">
+        <p>
+          KRS Travel Sdn Bhd merupakan sebuah syarikat milik penuh Bumiputera yang ditubuhkan dan
+          diperbadankan pada <strong>12 Februari 1999</strong> (No. 477239-X), serta berlesen di bawah
+          Kementerian Pelancongan Malaysia (No. Lesen KPK/LKU 3590). Sejak hampir 30 tahun lalu, KRS Travel
+          berdedikasi membantu umat Islam menunaikan ibadah Umrah dan Haji dengan tenang, selesa dan
+          penuh bimbingan. Sepanjang tempoh tersebut, kami telah menguruskan lebih
+          <strong>217,000 jemaah</strong> dari seluruh Malaysia.
+        </p>
+        <p>
+          Selain menyediakan Pakej Umrah, Haji, Visa dan Tiket, KRS Travel juga menawarkan pelbagai pakej
+          pelancongan domestik dan antarabangsa. Kami merupakan syarikat berdaftar dengan Kementerian
+          Kewangan (MOF), Persatuan Pengangkutan Udara Antarabangsa (IATA), Persatuan Francais Malaysia
+          (MFA), serta beberapa agensi kerajaan dan swasta. KRS Travel juga berdaftar di bawah Persatuan
+          Ejen-Ejen Pelancongan (ATA), Pengembaraan Bumiputera Malaysia (BUMITRA), Persatuan Agensi Umrah
+          dan Haji (PAPUH), serta Abacus Distribution System (M) Sdn. Bhd.
+        </p>
+        <p>
+          Dengan sokongan rangkaian cawangan di seluruh Malaysia, anak-anak syarikat kumpulan KRS, serta
+          kerjasama strategik bersama konsortium lain, KRS Travel terus memperkukuh kedudukan dalam
+          industri pelancongan. Kami komited memberikan pengalaman ibadah dan percutian terbaik melalui
+          pilihan pakej yang pelbagai, mutawwif berpengalaman, serta kemudahan penginapan dan pengangkutan
+          yang berkualiti — pada nilai yang kompetitif dan berpatutan.
+        </p>
+      </div>
+    </div>
+
+<section class="profile-section" id="profil-syarikat" aria-labelledby="profil-syarikat-title">
+  <div>
+    <h3 id="profil-syarikat-title">Muat Turun Profil Syarikat</h3>
+    <p class="profile-section__description">Kenali KRS Travel dengan lebih dekat melalui profil syarikat kami. Muat turun salinan edisi 2025 untuk rujukan anda dan ketahui lebih lanjut tentang latar belakang serta perkhidmatan kami.</p>
+    <a class="profile-download" href="downloads/krs-travel-company-profile-2025.pdf" download="KRS-Travel-Company-Profile-2025.pdf" type="application/pdf" aria-label="Muat turun KRS Travel Company Profile (2025), PDF, 5.2 MB">
+      <svg class="profile-download__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M12 11v7m-3-3 3 3 3-3"/></svg>
+      <span class="profile-download__text"><strong>KRS Travel Company Profile (2025)</strong><small>PDF · 5.2 MB · Edisi November 2025</small></span>
+      <svg class="profile-download__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4 13l8 8 8-8"/></svg>
+    </a>
+  </div>
+</section>
+
+    <div class="story__hq">
+      <!-- ── Ibu pejabat ── -->
+      <article class="ofc__card ofc__card--hq">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Ibu Pejabat</p>
+          <h3>KRS Travel Sdn Bhd</h3>
+          <address class="ofc__addr">
+            No. 513, Jalan Warisan Puteri,<br>
+            Bandar Warisan Puteri,<br>
+            70400 Seremban, Negeri Sembilan
+          </address>
+          <div class="pcontact">
+            <a href="tel:+6067613666" aria-label="Telefon ibu pejabat KRS Travel di 06-761 3666"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>06-761 3666</a>
+            <a class="pc--wa" href="https://wa.me/60102790458" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Travel di 010-279 0458"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>010-279 0458</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=KRS%20Travel%20Sdn%20Bhd%2C%20No.%20513%2C%20Jalan%20Warisan%20Puteri%2C%20Bandar%20Warisan%20Puteri%2C%2070400%20Seremban%2C%20Negeri%20Sembilan" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi ibu pejabat KRS Travel dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <a class="ofc__map-open" href="https://www.google.com/maps/search/?api=1&amp;query=KRS%20Travel%20Sdn%20Bhd%2C%20No.%20513%2C%20Jalan%20Warisan%20Puteri%2C%20Bandar%20Warisan%20Puteri%2C%2070400%20Seremban%2C%20Negeri%20Sembilan" target="_blank" rel="noopener noreferrer" aria-label="Open KRS Travel HQ in Google Maps (new tab)">Open in Maps <span aria-hidden="true">↗</span></a>
+          <iframe src="https://maps.google.com/maps?q=2.7480846%2C101.97722&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc="
+                  title="Peta lokasi ibu pejabat KRS Travel Sdn Bhd, Bandar Warisan Puteri, Seremban"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ 10 · PEJABAT HQ & CAWANGAN ══════════════════════ -->
+<section class="sec sec--stone" id="pejabat">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Cawangan KRS Travel Sdn Bhd</h2>
+      <p class="sub">Enam cawangan merentasi Semenanjung dan sebuah pejabat di Balikpapan, Indonesia — datang berjumpa kami, atau hubungi cawangan yang paling hampir dengan anda.</p>
+    </div>
+
+    <div class="ofc">
+
+      <!-- ── Cawangan: Ampang, Selangor ── -->
+      <article class="ofc__card">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Cawangan</p>
+          <h3>KRS Travel Ampang, Selangor</h3>
+          <address class="ofc__addr">
+            Block C-11-1, Pusat Perdagangan,<br>
+            Jalan Dagang Besar, Taman Dagang,<br>
+            68000 Ampang, Selangor
+          </address>
+          <div class="pcontact">
+            <a href="tel:+60342853277" aria-label="Telefon KRS Travel Ampang di 03-4285 3277"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>03-4285 3277</a>
+            <a class="pc--wa" href="https://wa.me/601113397467" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Travel Ampang di 011-1339 7467"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>011-1339 7467</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=KRS+Travel+Ampang" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi KRS Travel Ampang dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+          <div class="ofc__soc">
+            <a data-net="fb" href="https://www.facebook.com/profile.php?id=61578310342378" target="_blank" rel="noopener noreferrer" aria-label="Facebook KRS Travel Ampang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94"/></svg></a>
+            <a data-net="ig" href="https://www.instagram.com/krstravel.ampang/" target="_blank" rel="noopener noreferrer" aria-label="Instagram KRS Travel Ampang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9s.68.82.9 1.38c.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38s-.82.68-1.38.9c-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9s-.68-.82-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38s.82-.68 1.38-.9c.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38S.93 3.35.63 4.14c-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13s1.34 1.08 2.13 1.38c.76.3 1.64.5 2.91.56 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.72 2.13-1.38s1.08-1.34 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.72-1.46-1.38-2.13S20.65.93 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0m0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32M12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8m7.85-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0"/></svg></a>
+            <a data-net="tt" href="https://www.tiktok.com/@krstravel.ampang" target="_blank" rel="noopener noreferrer" aria-label="TikTok KRS Travel Ampang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.03-2.82h-3.1v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .77-5.06V9.69a5.71 5.71 0 0 0-.77-.06 5.68 5.68 0 1 0 5.68 5.68V8.98a7.35 7.35 0 0 0 4.29 1.37V7.25a4.29 4.29 0 0 1-3.25-1.43"/></svg></a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <iframe src="https://maps.google.com/maps?q=KRS%20Travel%20Ampang&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+                  title="Peta lokasi KRS Travel Ampang, Taman Dagang, Selangor"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <!-- ── Cawangan: Felda Pasir Besar, Negeri Sembilan ── -->
+      <article class="ofc__card">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Cawangan</p>
+          <h3>KRS Travel Felda Pasir Besar</h3>
+          <address class="ofc__addr">
+            Lot 4740, Bazar MARA,<br>
+            Taman Pasir Besar,<br>
+            73420 Pasir Besar, Negeri Sembilan
+          </address>
+          <div class="pcontact">
+            <a href="tel:+60198566210" aria-label="Telefon KRS Travel Felda Pasir Besar di 019-856 6210"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>019-856 6210</a>
+            <a class="pc--wa" href="https://wa.me/60198566210" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Travel Felda Pasir Besar di 019-856 6210"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>019-856 6210</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=Lot+4740+Bazar+MARA+Taman+Pasir+Besar+73420+Pasir+Besar+Negeri+Sembilan" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi KRS Travel Felda Pasir Besar dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+          <div class="ofc__soc">
+            <a data-net="fb" href="https://www.facebook.com/krstravel.pb" target="_blank" rel="noopener noreferrer" aria-label="Facebook KRS Travel Felda Pasir Besar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94"/></svg></a>
+            <a data-net="ig" href="https://www.instagram.com/krstravel.pb/" target="_blank" rel="noopener noreferrer" aria-label="Instagram KRS Travel Felda Pasir Besar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9s.68.82.9 1.38c.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38s-.82.68-1.38.9c-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9s-.68-.82-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38s.82-.68 1.38-.9c.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38S.93 3.35.63 4.14c-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13s1.34 1.08 2.13 1.38c.76.3 1.64.5 2.91.56 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.72 2.13-1.38s1.08-1.34 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.72-1.46-1.38-2.13S20.65.93 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0m0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32M12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8m7.85-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0"/></svg></a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <iframe src="https://maps.google.com/maps?q=4740%20taman%20pasir%20besar%2073420%20pasir%20besar&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+                  title="Peta lokasi KRS Travel Felda Pasir Besar, Negeri Sembilan"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <!-- ── Cawangan: Kota Bharu, Kelantan ── -->
+      <article class="ofc__card">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Cawangan</p>
+          <h3>KRS Travel Kota Bharu, Kelantan</h3>
+          <address class="ofc__addr">
+            Lot No. 841, Seksyen 11,<br>
+            Jalan Tok Hakim, Bandar Kota Bharu,<br>
+            15000 Kota Bharu, Kelantan
+          </address>
+          <div class="pcontact">
+            <a class="pc--wa" href="https://wa.me/601128942323" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Travel Kota Bharu di 011-2894 2323"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>011-2894 2323</a>
+            <a href="tel:+60179862342" aria-label="Telefon KRS Travel Kota Bharu di 017-986 2342"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>017-986 2342</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=KRS+Travel+Kota+Bharu+Kelantan" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi KRS Travel Kota Bharu dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <iframe src="https://maps.google.com/maps?q=KRS%20Travel%20Kelantan&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+                  title="Peta lokasi KRS Travel Kota Bharu, Kelantan"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <!-- ── Cawangan: Ipoh, Perak ── -->
+      <article class="ofc__card">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Cawangan</p>
+          <h3>KRS Travel Ipoh, Perak</h3>
+          <address class="ofc__addr">
+            Lot 11, Jalan Hadhari,<br>
+            Kg Tengku Hussin Baru,<br>
+            Ipoh, Perak
+          </address>
+          <div class="pcontact">
+            <a href="tel:+60162242708" aria-label="Telefon KRS Travel Ipoh di 016-224 2708"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>016-224 2708</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=Lot+11+Jalan+Hadhari+Kg+Tengku+Hussin+Baru+Ipoh" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi KRS Travel Ipoh dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <iframe src="https://maps.google.com/maps?q=Lot%2011%2C%20Jalan%20Hadhari%2C%20Kg%20Tengku%20Hussin%20Baru%2C%20Ipoh%2C%20Malaysia&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+                  title="Peta lokasi KRS Travel Ipoh, Perak"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <!-- ── Cawangan: Segamat, Johor ── -->
+      <article class="ofc__card">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Cawangan</p>
+          <h3>KRS Travel Segamat, Johor</h3>
+          <address class="ofc__addr">
+            No. 64D, Lorong Awang,<br>
+            Kampung Kenawar, Pogoh 2,<br>
+            85000 Segamat, Johor
+          </address>
+          <div class="pcontact">
+            <a href="tel:+60173547278" aria-label="Telefon KRS Travel Segamat di 017-354 7278"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>017-354 7278</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=No+64D+Lorong+Awang+Kampung+Kenawar+Pogoh+2+85000+Segamat+Johor" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi KRS Travel Segamat dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <iframe src="https://maps.google.com/maps?q=No%2064D%2C%20Lorong%20Awang%2C%20Kampung%20Kenawar%2C%20Pogoh%202%2C%2085000%20Segamat%2C%20Johor&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+                  title="Peta lokasi KRS Travel Segamat, Johor"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <!-- ── Cawangan: Butterworth, Pulau Pinang ── -->
+      <article class="ofc__card">
+        <div class="ofc__body">
+          <p class="ofc__kicker">Cawangan</p>
+          <h3>KRS Travel Butterworth, Pulau Pinang</h3>
+          <address class="ofc__addr">
+            No. 110, Lorong Merbau Jaya 1,<br>
+            Taman Seri Merbau,<br>
+            13800 Butterworth, Pulau Pinang
+          </address>
+          <div class="pcontact">
+            <a href="tel:+60164186519" aria-label="Telefon KRS Travel Butterworth di 016-418 6519"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>016-418 6519</a>
+            <a class="pc--wa" href="https://wa.me/60164186519" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KRS Travel Butterworth di 016-418 6519"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>016-418 6519</a>
+            <a class="pc--map" href="https://www.google.com/maps/search/?api=1&amp;query=No+110+Lorong+Merbau+Jaya+1+Taman+Seri+Merbau+13800+Butterworth+Pulau+Pinang" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi KRS Travel Butterworth dalam Google Maps"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="ofc__map">
+          <iframe src="https://maps.google.com/maps?q=KRS%20Travel%20pulau%20pinang&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+                  title="Peta lokasi KRS Travel Butterworth, Pulau Pinang"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <!-- ── Pejabat Indonesia: SWJP Tour &amp; Travel, Balikpapan ── -->
+      <article class="ofc__card ofc__card--wide">
+        <div class="ofc__body">
+          <img class="ofc__logo" src="images/logo/swjp-tour-travel.webp" width="800" height="800" loading="lazy" decoding="async"
+               alt="Logo SWJP Tour &amp; Travel — PT Syifa Wisata Jaya Persada">
+          <p class="ofc__kicker">Pejabat Indonesia</p>
+          <h3>PT Syifa Wisata Jaya Persada</h3>
+          <p class="ofc__trade">SWJP Tour &amp; Travel</p>
+          <address class="ofc__addr">
+            Kompleks Balikpapan Superblock (BSB),<br>
+            Blok C No. 39, Jl. Jend. Sudirman,<br>
+            Gn. Bahagia, Kecamatan Balikpapan Selatan,<br>
+            Kalimantan Timur, Indonesia
+          </address>
+          <div class="pcontact">
+            <a href="mailto:swjp_travel@yahoo.com" aria-label="E-mel SWJP Tour &amp; Travel di swjp_travel@yahoo.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m8 7.17L20 6.4V6H4v.4zM4 8.73V18h16V8.73l-8 4.77z"/></svg>swjp_travel@yahoo.com</a>
+          </div>
+          <div class="ofc__people">
+            <p class="ofc__kicker">Pegawai Perhubungan</p>
+            <div class="ofc__person">
+              <b>Muhammad Akasyah Bin Abdul Muhsin</b>
+              <div class="pcontact">
+                <a href="tel:+6282285122344" aria-label="Telefon Pak Akasyah, SWJP Tour &amp; Travel di +62 822-8512-2344"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>+62 822-8512-2344</a>
+                <a class="pc--wa" href="https://wa.me/6282285122344" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Pak Akasyah, SWJP Tour &amp; Travel di +62 822-8512-2344"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>+62 822-8512-2344</a>
+              </div>
+            </div>
+            <div class="ofc__person">
+              <b>Pak Aniq</b>
+              <div class="pcontact">
+                <a href="tel:+6285365344674" aria-label="Telefon Pak Aniq, SWJP Tour &amp; Travel di +62 853-6534-4674"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.56.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.23.2 2.44.57 3.56a1 1 0 0 1-.25 1.03z"/></svg>+62 853-6534-4674</a>
+                <a class="pc--wa" href="https://wa.me/6285365344674" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Pak Aniq, SWJP Tour &amp; Travel di +62 853-6534-4674"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 0 16.47m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.12-.56.13-.64.81-.79.98-.29.19-.54.06-1.05-.39-1.99-1.23c-.74-.66-1.24-1.47-1.38-1.72s-.02-.38.11-.51c.11-.11.25-.29.37-.44s.17-.25.25-.42.04-.31-.02-.44-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31s-.87.85-.87 2.08.9 2.41 1.02 2.58 1.76 2.69 4.27 3.77c.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.23-.19-.48-.31"/></svg>+62 853-6534-4674</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figure class="ofc__shot">
+          <button class="lb-open" type="button"
+                  data-full="images/tentang/swjp-balikpapan.webp" data-w="1200" data-h="750"
+                  data-title="SWJP Tour &amp; Travel, Balikpapan" data-meta="Kompleks Balikpapan Superblock · Jl. Jend. Sudirman"
+                  aria-label="Besarkan foto pejabat SWJP Tour &amp; Travel di Balikpapan">
+            <picture>
+              <source media="(min-width:1101px)" srcset="images/tentang/swjp-balikpapan-potret.webp" width="470" height="746">
+              <img src="images/tentang/swjp-balikpapan.webp" width="1200" height="750" loading="lazy" decoding="async"
+                   alt="Pejabat SWJP Tour &amp; Travel di Kompleks Balikpapan Superblock, Jalan Jend. Sudirman, Balikpapan">
+            </picture>
+          </button>
+        </figure>
+        <div class="ofc__map">
+          <a class="ofc__map-open" href="https://www.google.com/maps/search/?api=1&amp;query=Kompleks+Balikpapan+Superblock+Blok+C+No.+39+Jalan+Jend.+Sudirman+Gn.+Bahagia+Balikpapan+Selatan+Kalimantan+Timur" target="_blank" rel="noopener noreferrer" aria-label="Open SWJP Tour &amp; Travel in Google Maps (new tab)">Open in Maps <span aria-hidden="true">↗</span></a>
+          <iframe src="https://maps.google.com/maps?q=-1.2729659%2C116.8577334&amp;t=m&amp;z=17&amp;output=embed&amp;iwloc="
+                  title="Peta lokasi SWJP Tour &amp; Travel, Balikpapan Superblock, Kalimantan Timur"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </article>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ 03 · KRS TRAVEL DI MEDIA ARUS PERDANA ═══════════ -->
+
+
+<section class="sec" id="media">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">KRS Travel di Media Arus Perdana</h2>
+      <p class="sub">Liputan akhbar, televisyen dan portal berita nasional sepanjang perjalanan kami menguruskan jemaah umrah dan haji.</p>
+    </div>
+
+    <!-- Liputan utama / video pilihan -->
+    <div class="media__hero">
+      <button class="ytfac" type="button" data-yt="hldKSdex4Us" data-yt-params="start=3"
+              data-yt-class="media__hero-embed"
+              aria-label="Main video: Video korporat umrah dan haji KRS Travel Sdn Bhd 2025 / 1447H">
+        <img class="ytfac__poster" src="images/media/yt-video-korporat-krs-travel-1447h.webp"
+             width="1280" height="720" loading="lazy" decoding="async"
+             alt="Petugas KRS Travel berbual dengan bakal jemaah di meja pameran, dengan poster pakej pelancongan Surabaya dan Aceh di belakang">
+        <span class="ytfac__play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+      </button>
+    </div>
+
+    <!-- Grid liputan -->
+    <div class="mgrid" id="mgrid">
+
+      <article class="mcard mcard--lead">
+        <a class="mcard__hit" href="https://www.kosmo.com.my/2026/08/24/krs-travel-khidmat-dari-hati-untuk-ilahi/" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/kosmo-ceo-mohammad-ssunaibari.webp" width="855" height="1280" loading="eager" decoding="async" alt="Potret Hj Mohammad Ssunaibari Bin Mohd Khalil, Chief Executive Officer KRS Travel Sdn Bhd">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Wawancara</span>
+            <h3 class="mcard__title">KRS Travel khidmat dari hati untuk Ilahi</h3>
+            <p class="mcard__excerpt">&ldquo;JEMAAH adalah raja. Jaga dan bimbing mereka dengan penuh amanah. Jangan salah guna duit bayaran sehingga jemaah selamat pulang ke tanah air.&rdquo;</p>
+            <span class="mcard__meta">Kosmo! Online &middot; 24 Ogos 2026</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="mcard mcard--v">
+        <a class="mcard__hit" href="https://www.youtube.com/watch?v=mrBS1sP1YAk" data-yt="mrBS1sP1YAk" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/yt-bicara-pakej-umrah-haji.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Tn. Hj. Ssunaibari dan Ustaz Hj. Abu Huzaifa dalam rancangan Ikon Lokal membicarakan pakej umrah dan haji KRS Travel">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <span class="mcard__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Video</span>
+            <h3 class="mcard__title">Bicara pakej umrah &amp; haji bersama pengurusan KRS Travel</h3>
+            <p class="mcard__excerpt">Dapatkan informasi menarik dari Tn. Hj. Ssunaibari &amp; Ustaz Hj. Abu Huzaifa yang menceritakan tentang pakej-pakej umrah &amp; haji yang KRS tawarkan.</p>
+            <span class="mcard__meta">YouTube &middot; KRS Travel &middot; 24 November 2025</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="mcard mcard--p">
+        <a class="mcard__hit" href="https://www.mfa.org.my/krs-travel-hantar-80-mangsa-penipuan-tunai-umrah/" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/utusan-krs-tanggung-80-mangsa-umrah.webp" width="620" height="372" loading="lazy" decoding="async" alt="Sidang akhbar KRS Travel di Seremban menunjukkan dokumen berkaitan penghantaran 80 mangsa penyelewengan wang pakej umrah">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Akhbar Cetak</span>
+            <h3 class="mcard__title">KRS Travel hantar 80 mangsa penipuan tunai umrah</h3>
+            <p class="mcard__excerpt">&ldquo;KRS Travel Sdn. Bhd. telah menanggung kos penghantaran 80 peserta yang menjadi mangsa penyelewengan wang pakej umrah di Pahang baru-baru ini mengerjakan ibadat itu.&rdquo;</p>
+            <span class="mcard__meta">Utusan Malaysia &middot; Seremban, 7 Disember 2017</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="mcard mcard--v">
+        <a class="mcard__hit" href="https://www.youtube.com/watch?v=m3SgntmYQHA" data-yt="m3SgntmYQHA" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/yt-selamat-pagi-malaysia-tv1.webp" width="640" height="360" loading="lazy" decoding="async" alt="Rakaman temu bual KRS Travel dalam rancangan Selamat Pagi Malaysia di TV1 RTM">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <span class="mcard__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Video</span>
+            <h3 class="mcard__title">Selamat Pagi Malaysia @ TV1 RTM</h3>
+            <p class="mcard__excerpt">Tak sempat nak tonton temu bual bersama KRS Travel di rancangan &lsquo;Selamat Pagi Malaysia&rsquo;? Kami ada rakamannya di sini.</p>
+            <span class="mcard__meta">YouTube &middot; TV1 RTM &middot; 12 Julai 2023</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="mcard mcard--p">
+        <a class="mcard__hit" href="https://www.kosmo.com.my/2024/08/09/amal-lancar-program-umrah-hargai-kesetiaan-glc/" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/kosmo-amal-program-umrah-glc.webp" width="1200" height="658" loading="lazy" decoding="async" alt="Kru kabin dan juruterbang Amal by Malaysia Airlines di kaunter daftar masuk penerbangan umrah">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Berita Dalam Talian</span>
+            <h3 class="mcard__title">Amal lancar program umrah hargai kesetiaan GLC</h3>
+            <p class="mcard__excerpt">&ldquo;Amal by Malaysia Airlines menyasarkan untuk membawa lebih daripada empat kumpulan jemaah umrah dalam tempoh sebulan melalui program terbaharunya.&rdquo;</p>
+            <span class="mcard__meta">Kosmo! Online &middot; Sepang, 9 Ogos 2024</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="mcard mcard--v">
+        <a class="mcard__hit" href="https://www.youtube.com/watch?v=2DFxF5PvoJA" data-yt="2DFxF5PvoJA" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/yt-nlko-tv9.webp" width="640" height="360" loading="lazy" decoding="async" alt="Tuan Hj Ssunaibari dan Ustaz Hj Abu Huzaifa ditemu ramah dalam rancangan Nasi Lemak Kopi O di TV9">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <span class="mcard__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Wawancara</span>
+            <h3 class="mcard__title">KRS Travel di NLKO TV9</h3>
+            <p class="mcard__excerpt">Tuan Hj Ssunaibari dan Ustaz Hj Abu Huzaifa di dalam temu ramah oleh Nasi Lemak Kopi O (NLKO) di TV9.</p>
+            <span class="mcard__meta">YouTube &middot; NLKO TV9 &middot; 5 September 2025</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="mcard mcard--p">
+        <a class="mcard__hit" href="https://www.astroawani.com/berita-malaysia/krs-travel-amal-malaysia-airlines-meterai-perjanjian-konsortium-agensi-pelancongan-umrah-333587" target="_blank" rel="noopener noreferrer">
+          <img class="mcard__img" src="images/media/astroawani-konsortium-umrah.webp" width="590" height="400" loading="lazy" decoding="async" alt="Wakil KRS Travel dan Amal by Malaysia Airlines bertukar dokumen perjanjian konsortium agensi pelancongan umrah">
+          <span class="mcard__scrim" aria-hidden="true"></span>
+          <div class="mcard__cap">
+            <span class="mcard__kicker">Berita Dalam Talian</span>
+            <h3 class="mcard__title">KRS Travel &amp; Amal meterai perjanjian konsortium umrah</h3>
+            <p class="mcard__excerpt">&ldquo;KRS Travel Sdn Bhd memeterai perjanjian kontrak dan memorandum persefahaman (MoU) Konsortium Agensi Pelancongan Umrah bersama Amal by Malaysia Airlines.&rdquo;</p>
+            <span class="mcard__meta">Astro Awani &middot; Petaling Jaya, 29 November 2021</span>
+          </div>
+        </a>
+      </article>
+
+    </div>
+
+    <!-- Logo media -->
+    <div class="mlogos">
+      <div class="mlogo">
+        <img src="images/media/logo-tv1.webp" width="300" height="200" loading="lazy" decoding="async"
+             alt="Logo TV1 RTM">
+      </div>
+      <div class="mlogo">
+        <img src="images/media/logo-tv9.webp" width="300" height="200" loading="lazy" decoding="async"
+             alt="Logo TV9">
+      </div>
+      <div class="mlogo">
+        <img src="images/media/logo-utusan-malaysia.webp" width="300" height="200" loading="lazy" decoding="async"
+             alt="Logo Utusan Malaysia">
+      </div>
+      <div class="mlogo">
+        <img src="images/media/logo-astro-awani.webp" width="300" height="200" loading="lazy" decoding="async"
+             alt="Logo Astro Awani">
+      </div>
+      <div class="mlogo">
+        <img src="images/media/logo-kosmo.webp" width="300" height="200" loading="lazy" decoding="async"
+             alt="Logo Kosmo!">
+      </div>
+      <div class="mlogo">
+        <img src="images/media/logo-tv3.webp" width="300" height="200" loading="lazy" decoding="async"
+             alt="Logo TV3">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 04 · KATA CEO ═══════════════════════════════════ -->
+<section class="sec sec--stone">
+  <div class="wrap ceo">
+    <div class="ceo__media">
+      <img src="images/tentang/ceo-hj-mohammad-ssunaibari.webp" width="912" height="1200" loading="eager" decoding="async"
+           alt="Potret Hj Mohammad Ssunaibari Bin Mohd Khalil, Chief Executive Officer KRS Travel Sdn Bhd">
+    </div>
+    <div>
+      <h2 class="dh dh--lg">Kata CEO</h2>
+      <blockquote>
+        “Kepuasan anda adalah matlamat kami.”
+      </blockquote>
+      <p class="ceo__body">
+        Melaksanakan perkhidmatan yang terbaik, memuaskan dan memenuhi keperluan pelanggan kami. Konsep kami
+        adalah menjalankan amanah yang diberikan serta pelaksanaan rancangan demi perniagaan yang berterusan.
+        Harapan kami agar dapat memberikan perkhidmatan yang terbaik dan memuaskan pelanggan-pelanggan kami
+        selari dengan motto kami.
+      </p>
+      <p class="ceo__body">
+        KRS Travel Sdn. Bhd. sentiasa komited untuk mengendalikan semua perniagaan berkaitan pelancongan dan
+        perjalanan untuk anda dan seluruh ahli keluarga dengan sewajarnya, selesa dan selaras dengan keperluan Islam.
+      </p>
+      <p class="ceo__by">
+        <b>Hj Mohammad Ssunaibari Bin Mohd Khalil</b>
+        Chief Executive Officer
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 05 · VISI & MISI ════════════════════════════════ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Visi &amp; Misi</h2>
+      <p class="sub">Kepuasan anda, matlamat kami — dalam setiap pakej, setiap rombongan, setiap musim.</p>
+    </div>
+
+    <div class="trio">
+      <div class="tenet">
+        <!-- Kaabah — kiblat yang dituju setiap jemaah, matlamat syarikat -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <path class="g2" d="M32 4 58 14 32 24 6 14Z"/>
+          <path d="M6 14 32 24v34L6 48Z"/>
+          <path d="M58 14 32 24v34l26-10Z" opacity=".82"/>
+          <path class="gd" d="M6 27.6 32 37.6v6L6 33.6Z"/>
+          <path class="gd" d="M58 27.6 32 37.6v6l26-10Z"/>
+        </svg>
+        <h3>Visi</h3>
+        <p>Menjadi agensi Umrah &amp; Haji pilihan utama dengan reputasi global, membawa lebih ramai jemaah menunaikan ibadah dengan yakin.</p>
+      </div>
+
+      <div class="tenet">
+        <!-- Kubah & menara — perkhidmatan dan bimbingan di Tanah Suci -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <circle class="gd" cx="32" cy="6.4" r="2.7"/>
+          <path d="M32 10c8 6.5 12.5 12 12.5 17.5H19.5C19.5 22 24 16.5 32 10Z"/>
+          <path class="g2" d="M10 13l4.5 8.5V56h-9V21.5Z"/>
+          <path class="g2" d="M54 13l4.5 8.5V56h-9V21.5Z"/>
+          <path d="M17 27.5h30V56H17Z"/>
+          <path class="gd" d="M32 38c3.6 0 6.5 2.9 6.5 6.5V56h-13V44.5c0-3.6 2.9-6.5 6.5-6.5Z"/>
+          <path class="g2" d="M3 56h58v4H3Z"/>
+        </svg>
+        <h3>Misi</h3>
+        <p>Menyediakan pakej terbaik dengan layanan mesra, bimbingan menyeluruh, serta kemudahan selesa untuk setiap jemaah.</p>
+      </div>
+
+      <div class="tenet">
+        <!-- Al-Quran terbuka — sumber nilai yang memandu setiap urusan -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M6 15c7-3.2 14.5-3 24 2.4v37c-9.5-5.4-17-5.6-24-2.4Z"/>
+          <path class="g2" d="M58 15c-7-3.2-14.5-3-24 2.4v37c9.5-5.4 17-5.6 24-2.4Z"/>
+          <path class="gd" d="M30 17.4h4v37h-4Z"/>
+        </svg>
+        <h3>Nilai Teras</h3>
+        <p>Integriti, amanah, profesionalisme dan kesungguhan dalam memenuhi keperluan rohani jemaah.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 06 · EMPAT NILAI TERAS ══════════════════════════ -->
+<section class="sec sec--stone">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Empat Nilai Teras</h2>
+      <p class="sub">Nilai yang memandu setiap urusan kami dengan jemaah.</p>
+    </div>
+
+    <div class="quad">
+      <div class="tenet">
+        <!-- Mizan — harga dan butiran ditimbang adil, dinyatakan seperti adanya -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="9" r="4"/>
+          <path d="M29.8 11h4.4v39h-4.4Z"/>
+          <path d="M7 14.5h50v4.4H7Z"/>
+          <path d="M12.2 18h3.6v6.5h-3.6ZM48.2 18h3.6v6.5h-3.6Z"/>
+          <path class="gd" d="M2 24.5h24a12 12 0 0 1-24 0Z"/>
+          <path class="gd" d="M38 24.5h24a12 12 0 0 1-24 0Z"/>
+          <path class="g2" d="M24 48h16l8 12H16Z"/>
+        </svg>
+        <h3>Integriti</h3>
+        <p>Harga, tarikh dan jarak hotel dinyatakan seperti adanya — tiada kos tersembunyi selepas anda mendaftar.</p>
+      </div>
+
+      <div class="tenet">
+        <!-- Tangan menadah — wang, dokumen dan keselamatan jemaah dipegang sebagai amanah -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M20 12c1.6 0 2.6 1.2 2.6 2.8v14h2V10.5C24.6 9 25.7 8 27.2 8s2.6 1 2.6 2.5V28.8h2V12c0-1.6 1.1-2.6 2.6-2.6S37 10.4 37 12v16.8h2V16.6c0-1.6 1-2.6 2.5-2.6s2.5 1 2.5 2.6V37c0 10.5-5.3 19-12 19s-14.6-8.5-14.6-19V14.8c0-1.6 1-2.8 2.6-2.8Z"/>
+          <g class="gd" transform="translate(18.5 29.5) scale(1.02)"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></g>
+        </svg>
+        <h3>Amanah</h3>
+        <p>Wang, dokumen dan keselamatan jemaah adalah amanah yang kami pegang dari pendaftaran hingga pulang.</p>
+      </div>
+
+      <div class="tenet">
+        <!-- Payung mutawwif — rombongan yang sentiasa ada orang bertauliah di hadapannya -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M7 29.5C8 17.6 18.7 8 32 8s24 9.6 25 21.5q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0q-3.125 3.5-6.25 0Z"/>
+          <path d="M30.8 29.5h2.4v13h-2.4Z"/>
+          <g class="gd">
+            <circle cx="17" cy="46" r="4"/><path d="M10 60c0-3.9 3.1-7 7-7s7 3.1 7 7Z"/>
+            <circle cx="32" cy="46" r="4"/><path d="M25 60c0-3.9 3.1-7 7-7s7 3.1 7 7Z"/>
+            <circle cx="47" cy="46" r="4"/><path d="M40 60c0-3.9 3.1-7 7-7s7 3.1 7 7Z"/>
+          </g>
+        </svg>
+        <h3>Profesionalisme</h3>
+        <p>Mutawwif bertauliah, petugas berpengalaman dan pengurusan berlesen di setiap peringkat perjalanan.</p>
+      </div>
+
+      <div class="tenet">
+        <!-- Safa & Marwah — sa'i, usaha berulang sehingga jemaah selamat pulang -->
+        <svg class="tenet__ico" viewBox="0 0 64 64" aria-hidden="true">
+          <path class="gd" d="M17 21h30v5.5H17Z"/>
+          <path class="gd" d="M6 23.75 17 17.5v12.5Z"/>
+          <path class="gd" d="M58 23.75 47 17.5v12.5Z"/>
+          <path d="M2 52a14.5 14.5 0 0 1 29 0Z"/>
+          <path class="g2" d="M33 52a14.5 14.5 0 0 1 29 0Z"/>
+          <path d="M2 52h60v5.5H2Z"/>
+        </svg>
+        <h3>Kesungguhan</h3>
+        <p>Kursus pra-berlepas, bimbingan ibadah dan sokongan 24 jam di Tanah Suci — bukan sekadar tiket dan hotel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 07 · PENCAPAIAN KAMI ════════════════════════════ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Pencapaian Kami</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="stat__n" data-count="28" data-suffix="+">28+</div><div class="stat__l">Tahun Pengalaman</div></div>
+      <div class="stat"><div class="stat__n" data-count="300" data-suffix="k+">300k+</div><div class="stat__l">Jemaah Diuruskan</div></div>
+      <div class="stat"><div class="stat__n" data-count="100" data-suffix="%">100%</div><div class="stat__l">Berlesen &amp; Diiktiraf</div></div>
+      <div class="stat"><div class="stat__n" data-count="6">6</div><div class="stat__l">Cawangan Seluruh Negara</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 08 · PASUKAN PENGURUSAN ═════════════════════════ -->
+<section class="sec sec--stone">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Pasukan Pengurusan</h2>
+      <p class="sub">Dipimpin oleh pengurusan berpengalaman.</p>
+    </div>
+
+    <div class="team">
+      <div class="person">
+        <div class="person__media">
+          <img src="images/tentang/ceo-mohammad-ssunaibari.webp" width="900" height="900" loading="lazy" decoding="async"
+               alt="Potret Hj Mohammad Ssunaibari Bin Mohd Khalil">
+        </div>
+        <h3>Hj Mohammad Ssunaibari Bin Mohd Khalil</h3>
+        <p>Chief Executive Officer</p>
+      </div>
+      <div class="person">
+        <div class="person__media">
+          <img src="images/tentang/director-mohammad-yusoff-khalili.webp" width="900" height="900" loading="lazy" decoding="async"
+               alt="Potret Mohammad Yusoff Khalili Bin Hj. Mohammad Ssunaibari">
+        </div>
+        <h3>Mohammad Yusoff Khalili Bin Hj. Mohammad Ssunaibari</h3>
+        <p>Director</p>
+      </div>
+      <div class="person">
+        <div class="person__media">
+          <img src="images/tentang/director-ahmad-ridhwan.webp" width="900" height="900" loading="lazy" decoding="async"
+               alt="Potret Ahmad Ridhwan Bin Hj. Mohammad Ssunaibari">
+        </div>
+        <h3>Ahmad Ridhwan Bin Hj. Mohammad Ssunaibari</h3>
+        <p>Director</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 09 · SIJIL & RAKAN STRATEGIK ════════════════════ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head centered">
+      <h2 class="dh dh--lg">Sijil &amp; Pengiktirafan</h2>
+      <p class="sub">Setiap lesen dan pendaftaran boleh disemak. Klik mana-mana sijil untuk melihat salinan penuh.</p>
+    </div>
+
+    <ul class="certs" id="certs">
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/motac.webp" data-w="1296" data-h="1800"
+                data-title="Lesen MOTAC" data-meta="Akta Industri Pelancongan 1992 · No. Lesen 3590">
+          <span class="cert__frame"><img src="images/sijil/motac-thumb.webp" width="547" height="760" loading="lazy" decoding="async" alt="Lesen Kementerian Pelancongan Malaysia (MOTAC) No. 3590"></span>
+          <span class="cert__cap">MOTAC</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/mof.webp" data-w="1391" data-h="1800"
+                data-title="Sijil Akuan Pendaftaran Syarikat Bumiputera" data-meta="Kementerian Kewangan Malaysia (MOF)">
+          <span class="cert__frame"><img src="images/sijil/mof-thumb.webp" width="587" height="760" loading="lazy" decoding="async" alt="Sijil Akuan Pendaftaran Syarikat Bumiputera, Kementerian Kewangan Malaysia"></span>
+          <span class="cert__cap">Kewangan MOF</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/papuh.webp" data-w="1241" data-h="1755"
+                data-title="Sijil Keahlian PAPUH" data-meta="Persatuan Agensi Pelancongan Umrah &amp; Haji · No. Ahli PP 496">
+          <span class="cert__frame"><img src="images/sijil/papuh-thumb.webp" width="537" height="760" loading="lazy" decoding="async" alt="Sijil Keahlian Persatuan Agensi Pelancongan Umrah dan Haji (PAPUH)"></span>
+          <span class="cert__cap">PAPUH</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/iata.webp" data-w="1800" data-h="1273"
+                data-title="IATA Certificate of Accreditation" data-meta="Kod IATA 20321140 · GoStandard">
+          <span class="cert__frame"><img src="images/sijil/iata-thumb.webp" width="760" height="538" loading="lazy" decoding="async" alt="Sijil Akreditasi IATA untuk KRS Travel Sdn Bhd"></span>
+          <span class="cert__cap">IATA</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/bumitra.webp" data-w="1273" data-h="1800"
+                data-title="Sijil Keahlian BUMITRA Malaysia" data-meta="Persatuan Syarikat Pengendalian Pelancongan Bumiputera · No. BM 414">
+          <span class="cert__frame"><img src="images/sijil/bumitra-thumb.webp" width="538" height="760" loading="lazy" decoding="async" alt="Sijil Keahlian BUMITRA Malaysia"></span>
+          <span class="cert__cap">BUMITRA</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/pjh-1448h.webp" data-w="1244" data-h="1800"
+                data-title="Lesen Pengelola Jemaah Haji 1448H" data-meta="Lembaga Tabung Haji &middot; No. Lesen PJH 22/1448H &middot; 1 September 2026">
+          <span class="cert__frame"><img src="images/sijil/pjh-1448h-thumb.webp" width="525" height="760" loading="lazy" decoding="async" alt="Lesen Pengelola Jemaah Haji 1448H daripada Lembaga Tabung Haji"></span>
+          <span class="cert__cap">PJH 1448H</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/pjh.webp" data-w="1291" data-h="1800"
+                data-title="Lesen Pengelola Jemaah Haji 1447H" data-meta="Lembaga Tabung Haji · No. Lesen PJH 20/1447H">
+          <span class="cert__frame"><img src="images/sijil/pjh-thumb.webp" width="545" height="760" loading="lazy" decoding="async" alt="Lesen Pengelola Jemaah Haji 1447H daripada Lembaga Tabung Haji"></span>
+          <span class="cert__cap">PJH 1447H</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/pjh-1446h.webp" data-w="1273" data-h="1800"
+                data-title="Lesen Pengelola Jemaah Haji 1446H" data-meta="Lembaga Tabung Haji &middot; No. Lesen PJH 23/1446H">
+          <span class="cert__frame"><img src="images/sijil/pjh-1446h-thumb.webp" width="538" height="760" loading="lazy" decoding="async" alt="Lesen Pengelola Jemaah Haji 1446H daripada Lembaga Tabung Haji"></span>
+          <span class="cert__cap">PJH 1446H</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/amal-1447h.webp" data-w="1800" data-h="1208"
+                data-title="Amal Strategic Umrah Partners 1447H" data-meta="Amal by Malaysia Airlines &middot; 15 Mei 2025, Mercure Living Putrajaya">
+          <span class="cert__frame"><img src="images/sijil/amal-1447h-thumb.webp" width="760" height="510" loading="lazy" decoding="async" alt="Sijil perjanjian Amal Strategic Umrah Partners 1447H antara Amal by Malaysia Airlines dan KRS Travel"></span>
+          <span class="cert__cap">AMAL 1447H</span>
+        </button>
+      </li>
+      <li>
+        <button class="cert" type="button"
+                data-full="images/sijil/usec-2022.webp" data-w="1281" data-h="1800"
+                data-title="Sijil Penyertaan USEC" data-meta="Kursus Pemantapan Pengendalian Umrah &middot; Kolej Profesional Baitulmal KL &middot; 17 &amp; 18 Disember 2022">
+          <span class="cert__frame"><img src="images/sijil/usec-2022-thumb.webp" width="541" height="760" loading="lazy" decoding="async" alt="Sijil Penyertaan Kursus Pemantapan Pengendalian Umrah (USEC), Kolej Profesional Baitulmal Kuala Lumpur"></span>
+          <span class="cert__cap">USEC 2022</span>
+        </button>
+      </li>
+    </ul>
+
+    <div class="sec__head centered" style="margin-top:clamp(1.6rem,3.2vw,2.2rem);margin-bottom:1.2rem">
+      <h2 class="dh dh--lg">Rakan Strategik</h2>
+    </div>
+    <div class="partners">
+      <div class="partner">
+        <img src="images/rakan/rakan-amal-malaysia-airlines.webp" width="1200" height="720" loading="lazy" decoding="async"
+             alt="Amal by Malaysia Airlines">
+      </div>
+      <div class="partner">
+        <img src="images/rakan/rakan-saudia.webp" width="1200" height="720" loading="lazy" decoding="async"
+             alt="Saudia — Saudi Arabian Airlines">
+      </div>
+      <div class="partner">
+        <img src="images/rakan/rakan-oman-air.webp" width="1200" height="720" loading="lazy" decoding="async"
+             alt="Oman Air">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CTA SITEWIDE · di atas footer ═══════════════════════ -->
+<section class="sec sec--cta" id="hubungi">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Bincang perjalanan anda dengan kami</h2>
+      <p class="cta__lede">Semak tarikh, ketersediaan tempat dan sebut harga rombongan — atau tanya apa sahaja tentang umrah, haji, tiket penerbangan dan visa. Pasukan Seremban kami menjawab setiap hari bekerja, 9 pagi – 6 petang.</p>
+      <div class="cta__row">
+        <a class="btn btn--wa" href="https://wa.me/60102790458" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.8.8-.9 1.9-.2 3.1a10 10 0 0 0 4.3 4.1c1.6.7 2.5.6 3.2.4.5-.2 1.2-.8 1.3-1.3.1-.4.1-.8 0-.9z"/></svg>
+          WhatsApp 010-279 0458
+        </a>
+        <a class="btn btn--ghost" href="tel:+6067613666">Telefon 06-761 3666</a>
+        <a class="btn btn--ghost" href="ejen-krs.html">Cari Ejen Berdekatan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ RAKAN & PENGIKTIRAFAN ═══════════════════════════════ -->
+<section class="rakan" aria-label="Rakan strategik dan pengiktirafan">
+  <div class="wrap">
+    <p class="rakan__label">Rakan Strategik &amp; Pengiktirafan</p>
+    <ul class="rakan__band">
+        <li><img src="images/rakan/malaysia-airlines.webp" width="288" height="140" loading="lazy" decoding="async" alt="Malaysia Airlines"></li>
+        <li><img src="images/rakan/saudia.webp" width="283" height="140" loading="lazy" decoding="async" alt="Saudia"></li>
+        <li><img src="images/rakan/oman-air.webp" width="288" height="140" loading="lazy" decoding="async" alt="Oman Air"></li>
+        <li><img src="images/rakan/skyteam.webp" width="133" height="140" loading="lazy" decoding="async" alt="SkyTeam"></li>
+        <li><img src="images/rakan/iata.webp" width="186" height="140" loading="lazy" decoding="async" alt="IATA"></li>
+        <li><img src="images/rakan/matta.webp" width="148" height="140" loading="lazy" decoding="async" alt="MATTA — Persatuan Agensi Pelancongan Malaysia"></li>
+        <li><img src="images/rakan/tourism-malaysia.webp" width="219" height="140" loading="lazy" decoding="async" alt="Tourism Malaysia"></li>
+        <li><img src="images/rakan/papuh.webp" width="205" height="140" loading="lazy" decoding="async" alt="PAPUH — Persatuan Agensi Pelancongan Umrah &amp; Haji"></li>
+        <li><img src="images/rakan/mfa.webp" width="138" height="140" loading="lazy" decoding="async" alt="MFA — Persatuan Francais Malaysia"></li>
+        <li><img src="images/rakan/bumitra.webp" width="85" height="140" loading="lazy" decoding="async" alt="BUMITRA Malaysia"></li>
+        <li><img src="images/rakan/flynas.webp" width="250" height="140" loading="lazy" decoding="async" alt="flynas"></li>
+        <li><img src="images/rakan/emirates.webp" width="304" height="140" loading="lazy" decoding="async" alt="Emirates"></li>
+        <li><img src="images/rakan/aroya-cruises.webp" width="282" height="140" loading="lazy" decoding="async" alt="AROYA Cruises"></li>
+        <li><img src="images/rakan/volten.webp" width="277" height="140" loading="lazy" decoding="async" alt="VOLTEN International"></li>
+        <li><img src="images/rakan/salam-baitullah.webp" width="179" height="140" loading="lazy" decoding="async" alt="Salam Baitullah"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════ -->
+<footer class="foot">
+  <div class="wrap foot__main">
+    <div>
+      <a class="foot__brand" href="index.html">
+        <img class="foot__logo" src="images/logo/krs-travel-mark.webp" width="830" height="475" loading="lazy" decoding="async" alt="KRS Travel Sdn Bhd">
+      </a>
+      <address>
+        <span class="foot__co">KRS Travel Sdn Bhd (477239-X)</span>
+        No. 513, Jalan Warisan Puteri<br>
+        Bandar Warisan Puteri<br>
+        70400 Seremban<br>
+        Negeri Sembilan
+      </address>
+    </div>
+
+    <div>
+      <h4>Ikuti kami</h4>
+      <p class="foot__sub">Dapatkan kemas kini terkini, promosi dll</p>
+      <div class="social">
+        <a href="https://www.facebook.com/krstravelofficial" target="_blank" rel="noopener noreferrer"><img src="images/logo/social/facebook.png" alt="Facebook" height="23" loading="lazy" decoding="async"></a>
+        <a href="https://www.instagram.com/krstravelofficial" target="_blank" rel="noopener noreferrer"><img src="images/logo/social/instagram.png" alt="Instagram" height="23" loading="lazy" decoding="async"></a>
+        <a href="https://www.tiktok.com/@krstravelofficial" target="_blank" rel="noopener noreferrer"><img src="images/logo/social/tiktok.png" alt="TikTok" height="23" loading="lazy" decoding="async"></a>
+        <a href="https://www.youtube.com/@krstravelofficial" target="_blank" rel="noopener noreferrer"><img src="images/logo/social/youtube.png" alt="YouTube" height="23" loading="lazy" decoding="async"></a>
+        <a href="https://wa.me/60102790458" target="_blank" rel="noopener noreferrer"><img src="images/logo/social/whatsapp.png" alt="WhatsApp" height="23" loading="lazy" decoding="async"></a>
+      </div>
+    </div>
+
+</div>
+
+  <div class="wrap foot__legal">
+    ©2026 KRS Travel Sdn Bhd. Laman web ini dikendalikan oleh KRS Travel Sdn Bhd (477239-X), sebuah agensi
+    pelancongan berdaftar (<a href="tentang-kami.html">No. Lesen KPK/LKU: 3590</a>) dan pemegang lesen
+    Pengelola Jemaah Haji (PJH). Penggunaan laman web ini oleh anda menunjukkan bahawa anda bersetuju untuk
+    terikat dengan <a href="legal/terma-syarat.html">Terma dan Syarat</a>,
+    <a href="legal/penafian.html">Penafian</a> dan
+    <a href="legal/dasar-privasi.html">Notis Privasi</a>.
+  </div>
+</footer>
+
+<!-- ══ LIGHTBOX SIJIL ══════════════════════════════════════ -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Paparan imej" hidden>
+  <div class="lb__bar">
+    <span class="lb__count" id="lb-count"></span>
+    <button class="lb__x" type="button" id="lb-close" aria-label="Tutup paparan imej">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+
+  <div class="lb__stage">
+    <button class="lb__nav" type="button" id="lb-prev" aria-label="Sijil sebelumnya">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
+    </button>
+    <span class="lb__frame"><img class="lb__img" id="lb-img" src="" alt=""></span>
+    <button class="lb__nav" type="button" id="lb-next" aria-label="Sijil seterusnya">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
+    </button>
+  </div>
+
+  <p class="lb__cap"><b id="lb-title"></b><span id="lb-meta"></span></p>
+</div>
+
+<a class="fab" href="https://wa.me/60102790458" aria-label="Hubungi kami di WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.8.8-.9 1.9-.2 3.1a10 10 0 0 0 4.3 4.1c1.6.7 2.5.6 3.2.4.5-.2 1.2-.8 1.3-1.3.1-.4.1-.8 0-.9z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'), n=document.getElementById('nav');
+  if(b&&n){
+    b.addEventListener('click',function(){
+      var open=n.classList.toggle('is-open');
+      b.setAttribute('aria-expanded',String(open));
+      b.setAttribute('aria-label',open?'Tutup menu':'Buka menu');
+    });
+  }
+
+  var pairs=[['btn-produk','panel-produk'],['btn-ejen','panel-ejen']]
+    .map(function(p){return {btn:document.getElementById(p[0]),panel:document.getElementById(p[1])};})
+    .filter(function(p){return p.btn&&p.panel;});
+  if(!pairs.length) return;
+
+  // Panel navigasi: klik sahaja untuk buka/tutup (tiada hover)
+  function setOpen(target,open){
+    pairs.forEach(function(p){
+      var on = open && p===target;
+      p.panel.setAttribute('data-open',String(on));
+      p.btn.setAttribute('aria-expanded',String(on));
+    });
+  }
+  function closeAll(){setOpen(null,false);}
+
+  pairs.forEach(function(p){
+    p.btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      setOpen(p, p.btn.getAttribute('aria-expanded')!=='true');
+    });
+    p.panel.addEventListener('click',function(e){e.stopPropagation();});
+  });
+
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Escape') return;
+    var open=pairs.filter(function(p){return p.panel.getAttribute('data-open')==='true';})[0];
+    if(open){closeAll(); open.btn.focus();}
+  });
+})();
+
+// Lightbox sijil — papar salinan penuh, boleh dilayari dengan papan kekunci
+(function(){
+  var lb=document.getElementById('lightbox');
+  var grid=document.getElementById('certs');
+  if(!lb) return;
+
+  var certs=grid?[].slice.call(grid.querySelectorAll('.cert')):[];
+  var solos=[].slice.call(document.querySelectorAll('.lb-open'));
+  if(!certs.length&&!solos.length) return;
+  var btns=certs;
+  var img=document.getElementById('lb-img'), title=document.getElementById('lb-title'),
+      meta=document.getElementById('lb-meta'), count=document.getElementById('lb-count'),
+      xBtn=document.getElementById('lb-close'), prev=document.getElementById('lb-prev'), next=document.getElementById('lb-next');
+  var i=0, opener=null;
+
+  function show(n){
+    i=(n+btns.length)%btns.length;
+    var b=btns[i], d=b.dataset;
+    img.src=d.full; img.width=d.w; img.height=d.h;
+    img.alt=b.querySelector('img').alt;
+    title.textContent=d.title; meta.textContent=d.meta;
+    count.textContent=(i+1)+' / '+btns.length;
+  }
+  function open(list,n,from){
+    btns=list;
+    var many=list.length>1;
+    prev.hidden=next.hidden=count.hidden=!many;
+    opener=from||null;
+    show(n);
+    lb.hidden=false; lb.classList.add('is-open');
+    document.body.classList.add('lb-lock');
+    xBtn.focus();
+  }
+  function close(){
+    lb.classList.remove('is-open'); lb.hidden=true;
+    document.body.classList.remove('lb-lock');
+    img.src='';
+    if(opener){opener.focus(); opener=null;}
+  }
+
+  certs.forEach(function(b,n){ b.addEventListener('click',function(){open(certs,n,b);}); });
+  solos.forEach(function(b){ b.addEventListener('click',function(){open([b],0,b);}); });
+  xBtn.addEventListener('click',close);
+  prev.addEventListener('click',function(){show(i-1);});
+  next.addEventListener('click',function(){show(i+1);});
+  // klik pada latar (bukan imej atau butang) menutup paparan
+  lb.addEventListener('click',function(e){
+    if(e.target.closest('.lb__img,.lb__nav,.lb__x,.lb__cap')) return;
+    close();
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden) return;
+    if(e.key==='Escape'){e.preventDefault(); close();}
+    else if(e.key==='ArrowLeft'&&btns.length>1){e.preventDefault(); show(i-1);}
+    else if(e.key==='ArrowRight'&&btns.length>1){e.preventDefault(); show(i+1);}
+    else if(e.key==='Tab'){
+      // kekalkan fokus di dalam dialog
+      var f=[xBtn,prev,next].filter(function(el){return !el.hidden;});
+      var at=f.indexOf(document.activeElement);
+      e.preventDefault();
+      f[(at + (e.shiftKey?-1:1) + f.length) % f.length].focus();
+    }
+  });
+
+  // leret pada peranti sentuh
+  var x0=null;
+  lb.addEventListener('touchstart',function(e){x0=e.changedTouches[0].clientX;},{passive:true});
+  lb.addEventListener('touchend',function(e){
+    if(x0===null) return;
+    var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>60&&btns.length>1) show(i+(dx<0?1:-1));
+    x0=null;
+  },{passive:true});
+})();
+
+// Susunan rawak kad liputan media pada setiap muat semula.
+// Guna sifat `order` (bukan alih nod) supaya iframe YouTube tidak dimuat semula.
+// Kad besar (.mcard--lead) kekal di kedudukan pertama; jubin terakhir diberi
+// .mcard--wide supaya merentang penuh dan baris akhir grid tidak tirus.
+(function(){
+  var grid=document.getElementById('mgrid');
+  if(!grid) return;
+  var rest=[].slice.call(grid.querySelectorAll('.mcard:not(.mcard--lead)'));
+  if(!rest.length) return;
+  var lead=grid.querySelector('.mcard--lead');
+  if(lead) lead.style.order='0';
+
+  for(var i=rest.length-1;i>0;i--){            // Fisher–Yates
+    var j=Math.floor(Math.random()*(i+1)), t=rest[i]; rest[i]=rest[j]; rest[j]=t;
+  }
+
+  // Jubin terakhir merentang penuh, jadi ia mesti kad bergambar — iframe video
+  // pada jubin melintang akan berkotak hitam kerana nisbahnya tidak 16:9.
+  var last=rest.length-1;
+  if(!rest[last].classList.contains('mcard--p')){
+    for(var k=last-1;k>=0;k--){
+      if(rest[k].classList.contains('mcard--p')){
+        var tmp=rest[last]; rest[last]=rest[k]; rest[k]=tmp; break;
+      }
+    }
+  }
+
+  rest.forEach(function(c,n){c.classList.remove('mcard--wide'); c.style.order=String(n+1);});
+  rest[last].classList.add('mcard--wide');
+})();
+
+// Jubin video: poster diklik → iframe YouTube dimuat & dimainkan di tempatnya.
+// Embed tidak dimuat semasa halaman dibuka, jadi tiada enam iframe pihak ketiga.
+(function(){
+  var grid=document.getElementById('mgrid');
+  if(!grid) return;
+  grid.addEventListener('click',function(e){
+    var hit=e.target.closest('.mcard__hit[data-yt]');
+    if(!hit) return;
+    // biarkan klik tengah / ctrl / cmd buka YouTube dalam tab baharu seperti biasa
+    if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
+    e.preventDefault();
+    var id=hit.dataset.yt, card=hit.closest('.mcard');
+    var f=document.createElement('iframe');
+    f.className='mcard__embed';
+    // Tanpa autoplay=1: permintaan main automatik dalam embed dibalas
+    // YouTube dengan tapisan “Sign in to confirm you're not a bot”.
+    /* youtube.com (bukan -nocookie): domain nocookie tidak dapat melihat
+       sesi YouTube penonton, jadi embednya dibalas dengan tapisan
+       "Sign in to confirm you're not a bot". */
+    f.src='https://www.youtube.com/embed/'+id+'?rel=0&playsinline=1';
+    f.title=hit.getAttribute('aria-label')||'Video KRS Travel';
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    f.allowFullscreen=true;
+    hit.remove();
+    card.appendChild(f);
+  });
+})();
+
+// Kiraan pencapaian — dihormati jika pengguna memilih kurang animasi
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var els=[].slice.call(document.querySelectorAll('[data-count]'));
+  if(!els.length||reduce||!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var el=en.target, end=parseInt(el.dataset.count,10), sfx=el.dataset.suffix||'', t0=null;
+      io.unobserve(el);
+      requestAnimationFrame(function step(ts){
+        if(!t0) t0=ts;
+        var k=Math.min((ts-t0)/1100,1);
+        el.textContent=Math.round(end*(1-Math.pow(1-k,3)))+sfx;
+        if(k<1) requestAnimationFrame(step);
+      });
+    });
+  },{threshold:.4});
+  els.forEach(function(el){el.textContent='0'+(el.dataset.suffix||''); io.observe(el);});
+})();
+</script>
+
+
+<script>
+/* ── Jaring keselamatan YouTube ──────────────────────────────
+   Setiap kad video mendapat pautan keluar ke youtube.com. Jika
+   embed dibalas dengan tapisan "Sign in to confirm you're not a
+   bot" (keputusan YouTube mengikut sesi/kuki penonton), pautan ini
+   tetap boleh diklik di atas iframe. */
+(function(){
+  var MARK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 4.9 12 4.9 12 4.9s-7 0-8.9.5A3 3 0 0 0 1 7.5C.5 9.4.5 12 .5 12s0 2.6.5 4.5a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.5.5-4.5s0-2.6-.5-4.5M9.8 15.4V8.6l5.9 3.4z"/></svg>';
+  [].slice.call(document.querySelectorAll('.mcard__hit[data-yt],.ytfac[data-yt]')).forEach(function(b){
+    var id=b.getAttribute('data-yt');
+    /* Langkau kad contoh dalam komen/templat yang belum ada id betul */
+    if(!id||!/^[\w-]{6,}$/.test(id)) return;
+    var host=b.parentNode;
+    if(!host||host.querySelector(':scope > .ytesc')) return;
+    host.classList.add('ythost');
+    var a=document.createElement('a');
+    a.className='ytesc';
+    a.href='https://www.youtube.com/watch?v='+id;
+    a.target='_blank'; a.rel='noopener noreferrer';
+    a.innerHTML=MARK+' Tonton di YouTube<span class="sr"> — buka dalam tab baharu</span>';
+    host.appendChild(a);
+  });
+})();
+</script>
+
+
+<script>
+/* ── Fasad video: poster diklik → iframe YouTube dimuat di tempatnya ──
+   Sebelum klik tiada apa-apa dimuat daripada YouTube, jadi tiada kuki
+   pihak ketiga semasa halaman dibuka. data-yt-params membawa parameter
+   tambahan (cth. start=3); data-yt-class memberi kelas pada iframe. */
+(function(){
+  [].slice.call(document.querySelectorAll('.ytfac[data-yt]')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var host=b.parentNode;
+      if(!host||host.querySelector('iframe')) return;
+      var extra=(b.getAttribute('data-yt-params')||'').trim();
+      var f=document.createElement('iframe');
+      f.className=b.getAttribute('data-yt-class')||'';
+      /* Tanpa autoplay=1 — permintaan main automatik dalam embed dibalas
+         YouTube dengan tapisan "Sign in to confirm you're not a bot". */
+      f.src='https://www.youtube.com/embed/'+b.getAttribute('data-yt')
+            +'?rel=0&playsinline=1'+(extra?'&'+extra:'');
+      f.title=b.getAttribute('aria-label')||'Video KRS Travel';
+      f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+      f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+      f.setAttribute('allowfullscreen','');
+      host.appendChild(f);
+      b.hidden=true;
+    });
+  });
+})();
+
+/* Pelayar melompat ke #id sebelum imej 'lazy' di atasnya sempat menempah
+   tingginya, jadi pautan ke sasaran jauh di bawah halaman boleh tersasar
+   pada muatan pertama (cache kosong). Daratkan sekali lagi selepas 'load'
+   — kecuali pengguna sudah menatal sendiri sementara menunggu. */
+(function(){
+  var id = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+  if(!id) return;
+  var ditatal = false;
+  function tanda(){ ditatal = true; }
+  ['wheel','touchstart','keydown'].forEach(function(ev){
+    window.addEventListener(ev, tanda, {passive:true, once:true});
+  });
+  window.addEventListener('load', function(){
+    if(ditatal) return;
+    var el = document.getElementById(id);
+    if(!el) return;
+    setTimeout(function(){
+      var sasar = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+      if(Math.abs(el.getBoundingClientRect().top - sasar) > 4) el.scrollIntoView();
+    }, 0);
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var box=document.getElementById('util-count'),num=document.getElementById('util-count-num');
+  if(!box||!num)return;
+  var hit='1';
+  try{ if(sessionStorage.getItem('krs-counted'))hit='0'; else sessionStorage.setItem('krs-counted','1'); }catch(e){}
+  fetch('/counter.php?hit='+hit,{cache:'no-store'})
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(d){
+      if(!d||typeof d.count!=='number')return;
+      num.textContent=d.count.toLocaleString('ms-MY');
+      box.hidden=false;
+    })
+    .catch(function(){});
+})();
+</script>
+</body>
+</html>
